@@ -1,4 +1,4 @@
-# Billionbrains Garage Ventures Limited (GROWW) - 05 Dec 2026, 15:21 IST
+# Billionbrains Garage Ventures Limited (GROWW) - 05 Dec 2026, 19:55 IST
 **Why it is on the watchlist:** Score 6.8: 3M +27%, 6M +27%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -20,10 +20,7 @@ Billionbrains Garage Ventures Limited develops a direct-to-customer digital inve
 **Management:** Mr. Lalit  Keshre - CEO & Whole Time Director; Mr. Ishan  Bansal - CFO & Whole-Time Director; Mr. Harsh  Jain - COO & Whole-Time Director; Mr. Neeraj  Singh - CTO & Whole-Time Director; Kunalraj Singh Chhabra - Head of Investor Relations; Mr. Ashutosh Ashok Naik - Chief Compliance Officer
 **Valuation:** PE 56.25233 | P/B 12.907998 | ROE 0.28331 | D/E 0.661 | Analyst target 235.83333
 
-## New headlines this run (4)
-- [general] [Billionbrains Garage Ventures ESOP Grant December 2026 - Kalkine India](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSl9CdVI3Y1BoRDF6bXdQZDQydEtqYkRHcWlRSWo1bXhQcDNSaEVXdTVLcUdHM0R4NFVuNlFKTXVjdk01d3p2TEpISmNrU2JHZF9VTW1zUkllek5pbFliakh5bVNudlBhZkd0Snpsc3FlY3Q1YmdwMDRGR0ZVNnFoMTB1eTVjR3J3LW1HZ05mdS0xU09LUm5DbUNncEk2aVJVMXhrMEtDOGZkRGdyWlE4TG9XRndkdzY2TW1xNllGUnZOWTVOaXBJTHRCLWNqdVFqX0Rv?oc=5) - Kalkine India
-- [products] [Internet Fund VI cuts Groww stake to 2.35% after selling 17 crore shares - scanx.trade](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSHlkWHVZa25iRmdyR0N2MV9JcXU3TEdpeFg5OUlLSFpzd0UtWDF6MU9WZFcwZFBiZXBKRWF3UHFrNFFVMzZKNm5LM2JqRExSRFRpLS05a0p1cnBTZnc3Z01fUFpYUFV3Z0k3Wmx0dm1EUzE0NjBHdVRTamdDcEstUjZDcks0UTJaU1A3aVd6Rm9CdkNQZjhRNmszT2lNVTNpelFwS1JjZ2VQNHc4M1FDSXVHOTh5YW5zWEVN?oc=5) - scanx.trade
-- [products] [Groww Shares Hit All-Time High, Jump 18% in Just 3 Sessions - Univest](https://news.google.com/rss/articles/CBMiekFVX3lxTE5XaHN2R1drdDJoNGFoTzZyMWNkeHREOHRMWnRDczdhb0FNSERPTk03cFFPM2JDcEdXSVF4Wjk5aHhMSnkwZVY3UHNORGZIUDczbXBZQkhxRGh6bzFLQVRUbzJQNllCZFFTemJzaU1LQWhFN0hlTDlFV0RR?oc=5) - Univest
-- [results] [Fractal Analytics Limited (FRACTAL.NS) stock price, news, quote and history - Yahoo Finance Singapore](https://news.google.com/rss/articles/CBMiWkFVX3lxTE56X1J3UUphUmk5VFFRemZfWm5wNjlSN0c1Q3Q0ZUZXZENyUEtsbndIZ1ZvQWRUYmQ1aEUxYXhQTFRrb2FXeWY3RWx6NFBsdEpxcFdhcDhsRkZtZw?oc=5) - Yahoo Finance Singapore
+## New headlines this run (1)
+- [results] [Indian Energy Exchange Limited (IEX.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiVEFVX3lxTE96LU9mUTVHMXhUdWtkNHlDMlpHQ3BlRF9FUUZMWUhqTU81bnAxUmFNdmlRMU5ucFpJQmNyazRRZGYzODg0ZTVhYW1sUzJ0TXZmYV9nMw?oc=5) - Yahoo! Finance Canada
 
 _Automated research, not financial advice._
