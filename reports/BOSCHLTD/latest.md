@@ -1,4 +1,4 @@
-# Bosch Limited (BOSCHLTD) - 06 Dec 2026, 15:53 IST
+# Bosch Limited (BOSCHLTD) - 06 Dec 2026, 19:49 IST
 **Why it is on the watchlist:** Score 9.9: 3M +14%, 6M +47%, fundamentals +3, news +2
 
 ## Signal: **BUY**

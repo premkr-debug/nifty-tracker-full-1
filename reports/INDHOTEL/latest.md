@@ -1,4 +1,4 @@
-# The Indian Hotels Company Limited (INDHOTEL) - 06 Dec 2026, 15:53 IST
+# The Indian Hotels Company Limited (INDHOTEL) - 06 Dec 2026, 19:49 IST
 **Why it is on the watchlist:** Score 6.9: 3M +24%, 6M +38%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -27,8 +27,9 @@ The Indian Hotels Company Limited, together with its subsidiaries, owns, operate
 **Management:** Mr. Puneet  Chhatwal - MD, CEO & Executive Director; Mr. Ankur  Dalwani - Executive VP & CFO; Mr. Rajendra  Misra - Executive VP & General Counsel; Ms. Melisa  Alva - Senior VP, Compliance Officer & Company Secretary; Ms. Deepika  Rao - Executive Vice President of Select Service Business & Corporate Communications; Mr. Prabhat S. Verma - Chief People Officer
 **Valuation:** PE 58.32904 | P/B 9.452972 | ROE 0.16541 | D/E 22.018 | Analyst target 889.2069
 
-## New headlines this run (2)
-- [general] [Sandeep Raghav Brings 25 Years of Proven Excellence to Taj - Today’s Traveller](https://news.google.com/rss/articles/CBMid0FVX3lxTE9Gc05seXNSY05vM1VpMmJKYmpwYV81QXdYOU9aOHhZYkhCbkFTV3ZtcGZSQ0FiSkVKN1BmZ29sajRlbXVtQ1M1SGV5RmgtTnMzdG9TTDREY3VDOGt2dkF5NTNlcmpWZFBudzBLazBfS1JPYVRBcXdJ?oc=5) - Today’s Traveller
-- [general] [Business Revival Expenses Allowable Despite Substantial Decline in Turnover: ITAT Delhi - TaxGuru](https://news.google.com/rss/articles/CBMirwFBVV95cUxOaDdPbGswaklMRGJtV1JTQ1VrNndBUXBWUE9HQW9qN1hSdUl5UDZCdFFSX1JSOERkN3RLMnVRU0V4eVBEUmpzVkR5UGFKenZFQlhhc005N2tyMjlwZ2NveXBET1FtU1RkMkRfSnhzOXRubzBZYl9nNzQwdXpUcnNneTIzTGhZR0NCT2VQRTNQeWJuVWl2MnBQdFBKMFhfLUhLd0VIalBpRXRISjRjMWYw?oc=5) - TaxGuru
+## New headlines this run (3)
+- [general] [IHCL Signs Vivanta Hotel at Bhogapuram International Airport - https://safariindia.com/](https://news.google.com/rss/articles/CBMic0FVX3lxTE9TcEpsZmVvLWFOeTJhRmVLb0hDMzRJVXJ1LVBUMWtfY2kzR0VvOU1SZUpuMlpkRmdWTTBMSHI3b1dZNWdGblpTWmJMTGtnTzR0MnZDUWUwYTc3RVQyTUpudUhMMkZkd2wtRkpVNngwczVYN2M?oc=5) - https://safariindia.com/
+- [general] [Taj Falaknuma Palace goes solar: What’s being built at Hyderabad’s iconic heritage hotel? - NewsMeter](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdzg4MVJXaUVHRjA5ejhBcl9DaExxR0tYdTdxS2ZjT3V0UG1YcUVNMEdsVmI1cngwcDEwUWtfYWR3NlJlWGxmYi15QmlGVWYzQzhRTUZ1RDJ5UmlwTTFnM1NXSko4VDVZTlZjLU5wX1RKc0xNenEtSmdGOW1FYU05N3l4eFNNaEtLcUVOTWNCYkdXTXVDTEFXbGNYU2M2OURiYS1Vb1F3emFFOFdpWTZNUl9VMmdpSkZNeGNfSHRjNnM?oc=5) - NewsMeter
+- [products] [IHCL Advances Sustainability Efforts With Solar Power Plant At - The Indian Hotels Company Limited (IHCL)](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNmxYanZMc1hhYUVxajBNNXRQeGlNQ3IybWQ5aWpac09fSV9vekl6R2RieFFhSHprWXoxbm1QMld2bk93UEkxZ3dGLUR2NEQ4UkFscTBMSXFfVkQ5ZFo3MjFFZTg5MDljZW5fVHV2cmFiUVQzTWpWblNoZ1NocG15VWlPZGo5Rlp6eWEzRjN0VlVyV2p5a1c2Um1CbXBJbjZrUXRESTQ1M1dzZnhYOXlwMGQ2SVFmYmx5WWJtOEtvNGxnR1NIVjdpWg?oc=5) - The Indian Hotels Company Limited (IHCL)
 
 _Automated research, not financial advice._

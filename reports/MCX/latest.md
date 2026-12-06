@@ -1,4 +1,4 @@
-# Multi Commodity Exchange of India Limited (MCX) - 06 Dec 2026, 15:53 IST
+# Multi Commodity Exchange of India Limited (MCX) - 06 Dec 2026, 19:49 IST
 **Why it is on the watchlist:** Score 6.9: 3M +25%, 6M +42%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -26,8 +26,6 @@ Multi Commodity Exchange of India Limited, a commodity derivatives exchange, pro
 **Management:** Ms. Praveena  Rai - MD, CEO & Director; Mr. Chandresh  Shah - Chief Financial Officer; Mr. Sunil Gianchand Batra - Chief Technology Officer; Mr. Manoj  Jain - Executive Director of Regulatory, Compliance, Risk Management & Investor Grievances & Director; Ms. Kavita  Shrivastav - Chief Human Resources Officer; Mr. Dalvani Ganapathi Praveen - Chief Risk Officer
 **Valuation:** PE 70.93841 | P/B 21.035105 | ROE 0.44389 | D/E 0.182 | Analyst target 3950.0
 
-## New headlines this run (2)
-- [management_regulatory] [MCX Share Price - Upstox](https://news.google.com/rss/articles/CBMicEFVX3lxTE4tNG50TjYyTkZtSWhSQUVVLVdOZGFHQWE4LUxHREdiRGIzYWp4WHlWU2VhOGpSblBXSFNDT1FJU3JqWjdXTDVWQWhILXJJY09ULVI0S1FNUWdIWHB5VnlBbkRiU0FMVFhQMVlhQ2N0T0w?oc=5) - Upstox
-- [management_regulatory] [MCX to host Kotak Midcap Conference analyst meet on Nov 27 - scanx.trade](https://news.google.com/rss/articles/CBMirgFBVV95cUxOMmdxeXNHQmlhUllocDY5MDhfWTdxeHBaczBHMWYxWWJLc1ZMUGZDMUpDcGlMWE1yOVdwZGVWcWlNdGRQWXlnWENWLWdCWFNNdFBsYnNrWndjWGZoa25ZSnBRMFdOOEkzRW5PRkp4aUViRlFqaHhleVpYLUEyQ0UyWEpteUVBS3NramN2VGJxbjdYY19Ob2t4dHVtZThQUi1Tckh5MG5USE9xc0hjZGc?oc=5) - scanx.trade
+## New headlines this run (0)
 
 _Automated research, not financial advice._
