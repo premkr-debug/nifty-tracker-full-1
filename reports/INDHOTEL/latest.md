@@ -1,4 +1,4 @@
-# The Indian Hotels Company Limited (INDHOTEL) - 06 Dec 2026, 08:03 IST
+# The Indian Hotels Company Limited (INDHOTEL) - 06 Dec 2026, 10:03 IST
 **Why it is on the watchlist:** Score 6.9: 3M +24%, 6M +38%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -28,6 +28,6 @@ The Indian Hotels Company Limited, together with its subsidiaries, owns, operate
 **Valuation:** PE 58.32904 | P/B 9.452972 | ROE 0.16541 | D/E 22.018 | Analyst target 889.2069
 
 ## New headlines this run (1)
-- [general] [IHCL and Ambuja Neotia Open AltAir House – SeleQtions Hotels in Kolkata and Siliguri - https://safariindia.com/](https://news.google.com/rss/articles/CBMia0FVX3lxTE5pXzhaUDlHbEVRRjBoRWxyT3BZWl9JcUl5OXhKamlWYzZ1TzB2N1Bxb1dob2xaNzJBSV9rcnFxdGdoWmJ3SUl0NnRRS0RMMkJlQS1MZk5MdkxJNDNlT25pWjFrRWlMMF8xV1BN?oc=5) - https://safariindia.com/
+- [general] [Elevate Campuses Limited: Target Price Consensus and Analysts Recommendations | ELEVATE | INE147X01013 - www.marketscreener.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxQMVRKMW91UzFQeWRpcUJ5LUdVR3p1SkRuM0lPb1d3ODB1RVRmOVJXYWpHRVdQSVZiUWNUdVU5S2g1bDNBX2NFWk90bktSNEZiVExZeFlQWDUxTHBjUVNBVzBnNmRjTWlmaVNNdzBHeDAyczlITktiVVViWWdaak9jTDh2bDBkcHloSU01bGlfNVEzQQ?oc=5) - www.marketscreener.com
 
 _Automated research, not financial advice._

@@ -1,4 +1,4 @@
-# Billionbrains Garage Ventures Limited (GROWW) - 06 Dec 2026, 08:03 IST
+# Billionbrains Garage Ventures Limited (GROWW) - 06 Dec 2026, 10:03 IST
 **Why it is on the watchlist:** Score 6.8: 3M +27%, 6M +27%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -20,7 +20,6 @@ Billionbrains Garage Ventures Limited develops a direct-to-customer digital inve
 **Management:** Mr. Lalit  Keshre - CEO & Whole Time Director; Mr. Ishan  Bansal - CFO & Whole-Time Director; Mr. Harsh  Jain - COO & Whole-Time Director; Mr. Neeraj  Singh - CTO & Whole-Time Director; Kunalraj Singh Chhabra - Head of Investor Relations; Mr. Ashutosh Ashok Naik - Chief Compliance Officer
 **Valuation:** PE 56.25233 | P/B 12.907998 | ROE 0.28331 | D/E 0.661 | Analyst target 235.83333
 
-## New headlines this run (1)
-- [general] [Robinhood Markets Inc (7KY.MU) Seasonal returns chart - Yahoo Finance Australia](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BcENlLXhfenRkdEZ1VnJYQXdLMjFRVXoweFBoU05WMUNpRjRFYUtLMmF1a0ZoaDdPSk52R280dWNwTlc2T09jMmtWZkdLXzBRTWpTdnhCZjlhUGFrT2hxSG1KX0I?oc=5) - Yahoo Finance Australia
+## New headlines this run (0)
 
 _Automated research, not financial advice._
