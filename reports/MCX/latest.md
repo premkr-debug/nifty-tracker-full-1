@@ -1,4 +1,4 @@
-# Multi Commodity Exchange of India Limited (MCX) - 05 Dec 2026, 19:55 IST
+# Multi Commodity Exchange of India Limited (MCX) - 06 Dec 2026, 08:03 IST
 **Why it is on the watchlist:** Score 6.9: 3M +25%, 6M +42%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -27,6 +27,6 @@ Multi Commodity Exchange of India Limited, a commodity derivatives exchange, pro
 **Valuation:** PE 70.93841 | P/B 21.035105 | ROE 0.44389 | D/E 0.182 | Analyst target 3950.0
 
 ## New headlines this run (1)
-- [deals] [Brokerage Charges - Equity Pricing Plan Overview - ICICI Direct](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9QMzZncnc2R2Q5aGNOZWZlYnllMEJEaHBZTmxhUGMxWXp3R3o0LTdTbThfSndyY3hLZUNRSGJIYy1nRC1WQmk1QU83S2pPZw?oc=5) - ICICI Direct
+- [products] [MCX to host Macquarie Capital analyst meeting on Nov 27, 2026 - scanx.trade](https://news.google.com/rss/articles/CBMisAFBVV95cUxNTmRoa0ZCVGYzUDh3aGw2U3ZxM2pwdDRleWZONEFLUzB0LUVyYVloMlV4ZWRoV0EzeFl4YVVQd0lMejJFZTFJcnc1UmJrOVI2ZER4U0hBdGF1VjRhcEE2Si1fcUY2TXU2LUFFYVlTTlBMOS1veVI4ejNld3JaeHdxQ2VsMkNiaC1rUWFzMmY4TmFjdEFhS3RsUTZ4cDJGWmlYUlBZQ2RKVUVOZzZwUUNhRA?oc=5) - scanx.trade
 
 _Automated research, not financial advice._

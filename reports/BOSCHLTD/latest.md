@@ -1,4 +1,4 @@
-# Bosch Limited (BOSCHLTD) - 05 Dec 2026, 19:55 IST
+# Bosch Limited (BOSCHLTD) - 06 Dec 2026, 08:03 IST
 **Why it is on the watchlist:** Score 9.9: 3M +14%, 6M +47%, fundamentals +3, news +2
 
 ## Signal: **BUY**
@@ -28,6 +28,6 @@ Bosch Limited engages in the manufacture and trading of automotive products in I
 **Valuation:** PE 57.769672 | P/B 20.771173 | ROE 0.23295 | D/E 2.68 | Analyst target 53133.6
 
 ## New headlines this run (1)
-- [results] [Bosch Shares Surge 9% to Record ₹53,600: How 1 Share Could Turn Into 20 After Stock Split and Bonus Issue - NiftyTrader](https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ2VueFc2ZjFpajhteUhHT1hWLTk5N2xfT2w5SVJuMUpQcmRsOXJFV1VDX3gwTWU0YTJIdTJET25Td0ZOMENEOTRwRXlTQnZxRDFlR1BLTzdlbElVSnhqZU5IRWt0U2piRHc4QmRrb0M3NkpNZzZiTUFmYi1EWWlfYkpwaHBwakk?oc=5) - NiftyTrader
+- [general] [Bosch to declare remote e-voting results on December 17, 2026 - Business Upturn](https://news.google.com/rss/articles/CBMiowFBVV95cUxNNWNvcVZJcE05RDExMnNrMGJNajdodXIwMmtvNnJuRDQ3RjZVdV9RNmJBcDVNNDBLdmY2UTIxOWw1Tm5SM3h1MTBZaFdTbVhxQ3ozM1dsUnNWeU1YNHA2bGRXOHFpU3NUYjN3azFqYU40YXllandzdWljTFhLYkZ1ZlNOQzVQcVd2cnRmVmc3WUJYS0xCby1aNzkzNE5BLTdQalZz?oc=5) - Business Upturn
 
 _Automated research, not financial advice._

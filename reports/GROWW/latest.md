@@ -1,4 +1,4 @@
-# Billionbrains Garage Ventures Limited (GROWW) - 05 Dec 2026, 19:55 IST
+# Billionbrains Garage Ventures Limited (GROWW) - 06 Dec 2026, 08:03 IST
 **Why it is on the watchlist:** Score 6.8: 3M +27%, 6M +27%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -21,6 +21,6 @@ Billionbrains Garage Ventures Limited develops a direct-to-customer digital inve
 **Valuation:** PE 56.25233 | P/B 12.907998 | ROE 0.28331 | D/E 0.661 | Analyst target 235.83333
 
 ## New headlines this run (1)
-- [results] [Indian Energy Exchange Limited (IEX.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiVEFVX3lxTE96LU9mUTVHMXhUdWtkNHlDMlpHQ3BlRF9FUUZMWUhqTU81bnAxUmFNdmlRMU5ucFpJQmNyazRRZGYzODg0ZTVhYW1sUzJ0TXZmYV9nMw?oc=5) - Yahoo! Finance Canada
+- [general] [Robinhood Markets Inc (7KY.MU) Seasonal returns chart - Yahoo Finance Australia](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BcENlLXhfenRkdEZ1VnJYQXdLMjFRVXoweFBoU05WMUNpRjRFYUtLMmF1a0ZoaDdPSk52R280dWNwTlc2T09jMmtWZkdLXzBRTWpTdnhCZjlhUGFrT2hxSG1KX0I?oc=5) - Yahoo Finance Australia
 
 _Automated research, not financial advice._

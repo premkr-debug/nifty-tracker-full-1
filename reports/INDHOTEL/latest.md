@@ -1,4 +1,4 @@
-# The Indian Hotels Company Limited (INDHOTEL) - 05 Dec 2026, 19:55 IST
+# The Indian Hotels Company Limited (INDHOTEL) - 06 Dec 2026, 08:03 IST
 **Why it is on the watchlist:** Score 6.9: 3M +24%, 6M +38%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -27,8 +27,7 @@ The Indian Hotels Company Limited, together with its subsidiaries, owns, operate
 **Management:** Mr. Puneet  Chhatwal - MD, CEO & Executive Director; Mr. Ankur  Dalwani - Executive VP & CFO; Mr. Rajendra  Misra - Executive VP & General Counsel; Ms. Melisa  Alva - Senior VP, Compliance Officer & Company Secretary; Ms. Deepika  Rao - Executive Vice President of Select Service Business & Corporate Communications; Mr. Prabhat S. Verma - Chief People Officer
 **Valuation:** PE 58.32904 | P/B 9.452972 | ROE 0.16541 | D/E 22.018 | Analyst target 889.2069
 
-## New headlines this run (2)
-- [general] [Ankit Bagga Elevated to MS Chief Operating Officer at Ericsson - https://hrtoday.in/](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNER4X0NSSm9iVzhrWmx1SXdGcnFPUTdEZk8wMzB4ZHJyTjV0a01zMktNZXk1ZmlyRzhDYkk3UlJidlFVUHQzRlYzQkMtdFNIN05MZVlZYmxYZ1Y0enFqSlU5OWdCbHhXZGQyMWNIWlVNRVAxMjZoeXdVZjJxNk1WWkZwRVNvUU4tMEE?oc=5) - https://hrtoday.in/
-- [products] [IHCL Reports Q1 FY2027 Financial Results with Revenue Growth - https://safariindia.com/](https://news.google.com/rss/articles/CBMic0FVX3lxTE5uUmhtUGpYQXhhU01fc0xKcE5xOHpzaUdWblMzdFE0ZUNmcHBHem1jeDc2S0RDNjNTQkxPbXBLT29uZlVxQWIyWWxXMG9wSmNTcExReGwwTE1QNy1OUUNPZFRfaVlDVFZFVGxUaHJvYVZzaUU?oc=5) - https://safariindia.com/
+## New headlines this run (1)
+- [general] [IHCL and Ambuja Neotia Open AltAir House – SeleQtions Hotels in Kolkata and Siliguri - https://safariindia.com/](https://news.google.com/rss/articles/CBMia0FVX3lxTE5pXzhaUDlHbEVRRjBoRWxyT3BZWl9JcUl5OXhKamlWYzZ1TzB2N1Bxb1dob2xaNzJBSV9rcnFxdGdoWmJ3SUl0NnRRS0RMMkJlQS1MZk5MdkxJNDNlT25pWjFrRWlMMF8xV1BN?oc=5) - https://safariindia.com/
 
 _Automated research, not financial advice._
