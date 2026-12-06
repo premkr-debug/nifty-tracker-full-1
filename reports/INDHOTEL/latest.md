@@ -1,4 +1,4 @@
-# The Indian Hotels Company Limited (INDHOTEL) - 06 Dec 2026, 13:56 IST
+# The Indian Hotels Company Limited (INDHOTEL) - 06 Dec 2026, 15:53 IST
 **Why it is on the watchlist:** Score 6.9: 3M +24%, 6M +38%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -27,6 +27,8 @@ The Indian Hotels Company Limited, together with its subsidiaries, owns, operate
 **Management:** Mr. Puneet  Chhatwal - MD, CEO & Executive Director; Mr. Ankur  Dalwani - Executive VP & CFO; Mr. Rajendra  Misra - Executive VP & General Counsel; Ms. Melisa  Alva - Senior VP, Compliance Officer & Company Secretary; Ms. Deepika  Rao - Executive Vice President of Select Service Business & Corporate Communications; Mr. Prabhat S. Verma - Chief People Officer
 **Valuation:** PE 58.32904 | P/B 9.452972 | ROE 0.16541 | D/E 22.018 | Analyst target 889.2069
 
-## New headlines this run (0)
+## New headlines this run (2)
+- [general] [Sandeep Raghav Brings 25 Years of Proven Excellence to Taj - Today’s Traveller](https://news.google.com/rss/articles/CBMid0FVX3lxTE9Gc05seXNSY05vM1VpMmJKYmpwYV81QXdYOU9aOHhZYkhCbkFTV3ZtcGZSQ0FiSkVKN1BmZ29sajRlbXVtQ1M1SGV5RmgtTnMzdG9TTDREY3VDOGt2dkF5NTNlcmpWZFBudzBLazBfS1JPYVRBcXdJ?oc=5) - Today’s Traveller
+- [general] [Business Revival Expenses Allowable Despite Substantial Decline in Turnover: ITAT Delhi - TaxGuru](https://news.google.com/rss/articles/CBMirwFBVV95cUxOaDdPbGswaklMRGJtV1JTQ1VrNndBUXBWUE9HQW9qN1hSdUl5UDZCdFFSX1JSOERkN3RLMnVRU0V4eVBEUmpzVkR5UGFKenZFQlhhc005N2tyMjlwZ2NveXBET1FtU1RkMkRfSnhzOXRubzBZYl9nNzQwdXpUcnNneTIzTGhZR0NCT2VQRTNQeWJuVWl2MnBQdFBKMFhfLUhLd0VIalBpRXRISjRjMWYw?oc=5) - TaxGuru
 
 _Automated research, not financial advice._
