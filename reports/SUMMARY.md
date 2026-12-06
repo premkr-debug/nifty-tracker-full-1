@@ -1,4 +1,4 @@
-# Summary - 06 Dec 2026, 10:03 IST
+# Summary - 06 Dec 2026, 13:56 IST
 
 Ranked best -> weakest:
 
@@ -7,5 +7,5 @@ Ranked best -> weakest:
 | BOSCHLTD | 53995    | BUY      | BUY      |    10   |      2 |     0 |
 | UNOMINDA |  1409    | BUY      | BUY      |     8   |      2 |     0 |
 | GROWW    |   241.09 | BUY      | BUY      |     8   |      2 |     0 |
-| INDHOTEL |   905.85 | BUY      | BUY      |     6.5 |      2 |     1 |
+| INDHOTEL |   905.85 | BUY      | BUY      |     6.5 |      2 |     0 |
 | MCX      |  4112.3  | BUY      | BUY      |     5   |      2 |     0 |
