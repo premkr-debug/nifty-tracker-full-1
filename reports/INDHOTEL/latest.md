@@ -1,16 +1,16 @@
-# The Indian Hotels Company Limited (INDHOTEL) - 07 Dec 2026, 08:08 IST
+# The Indian Hotels Company Limited (INDHOTEL) - 07 Dec 2026, 10:16 IST
 **Why it is on the watchlist:** Score 6.9: 3M +24%, 6M +38%, fundamentals +3, news +0
 
 ## Signal: **BUY**
 Score +6.5 (technical +3, fundamental +3, news -1 x1.5, institutional/market +2)  Confidence: low (no AI analysis)
 
-**Price:** Rs905.85  | 1M +6.7% | 3M +24.5% | 1Y +23.8% | 3Y +110.7%
-**Yearly returns:** {'year_-1_to_-0': 23.8, 'year_-2_to_-1': -8.2}  | Max drawdown 3Y -36% | RSI 55
+**Price:** Rs897.0  | 1M +2.5% | 3M +22.5% | 1Y +21.1% | 3Y +108.1%
+**Yearly returns:** {'year_-1_to_-0': 21.1, 'year_-2_to_-1': -7.6}  | Max drawdown 3Y -36% | RSI 53
 **Trend:** price above 200-DMA; 52W range Rs568-921
 
 ## Institutional & market signals
-_Market:_ Nifty 25699 (3M +7.5%) | India VIX 15.1 | FII net last 5 sessions Rs-456 cr, DII Rs743 cr
-**Relative strength vs Nifty (3M):** +17.0 pts
+_Market:_ Nifty 25695 (3M +7.6%) | India VIX 15.3 | FII net last 5 sessions Rs-456 cr, DII Rs743 cr
+**Relative strength vs Nifty (3M):** +14.9 pts
 **Ownership:** insiders 39.4%, institutions 36.6%
 **Promoter holding:** 38.12% (+0.00 pts since Dec 2025)
 - Filing (03-Dec-2026 16:57:47): Updates - The Indian Hotels Company Limited has informed the Exchange regarding 'Intimation to the holders of physical shares to furnish KYC details'.
@@ -25,10 +25,8 @@ _Market:_ Nifty 25699 (3M +7.5%) | India VIX 15.1 | FII net last 5 sessions Rs-4
 The Indian Hotels Company Limited, together with its subsidiaries, owns, operates, and manages hotels, palaces and resorts in India and internationally. It operates through two segments: Hotel Services and Air and Institutional Catering. The company operates hotels under the Taj, Claridges Collection, SeleQtions, Atmanan, Brij, Tajsats, GATEWAY, Vivanta, Ginger, Tree of Life, amã Stays & Trails, Qmin, and Taj Sats brand names. It also provides trails, stays, restaurants, bars, clubs, spas, salons, food and beverages, and boutique services. The Indian Hotels Company Limited was founded in 1868 and is headquartered in Mumbai, India.
 
 **Management:** Mr. Puneet  Chhatwal - MD, CEO & Executive Director; Mr. Ankur  Dalwani - Executive VP & CFO; Mr. Rajendra  Misra - Executive VP & General Counsel; Ms. Melisa  Alva - Senior VP, Compliance Officer & Company Secretary; Ms. Deepika  Rao - Executive Vice President of Select Service Business & Corporate Communications; Mr. Prabhat S. Verma - Chief People Officer
-**Valuation:** PE 58.32904 | P/B 9.452972 | ROE 0.16541 | D/E 22.018 | Analyst target 889.2069
+**Valuation:** PE 57.75918 | P/B 9.360619 | ROE 0.16541 | D/E 22.018 | Analyst target 889.2069
 
-## New headlines this run (2)
-- [products] [Radisson Hotel Group Signs 10 New Hotels in India and Nepal - Indian Retailer](https://news.google.com/rss/articles/CBMiswFBVV95cUxPLWctR2pmNDhIZjFtei1xbkNCeHJoNWJwMG91MExnUGRWZDNyTFlndzFLT0dtbkFpckZPVGVfUEtRbUZIRWhBX2xjN3ZzMzJqSXVhZ3JGeU5PNEM4em5ZX1o4MFZMcFcxc2FBMkRuTm9lb25jRVhlREpraGgxcVpwM2RTdG1sb2JhenN3TlBZRGtKV2JmRnpnVEtxeVpzVEZMdUd4TjBEVVZpMnhqY0FkSVBNbw?oc=5) - Indian Retailer
-- [results] [Chalet Hotels (NSEI:CHALET) Stock Forecast & Analyst Predictions - Simply Wall St](https://news.google.com/rss/articles/CBMikgFBVV95cUxQTEwxempXQUFkN1JBNjh2ZGxiNGVNdFE0Si1sRTlmUFBxV0JQTjlFWVlVXzNIemFrUGxTak8yZDA5R0RDTEl1bmVBMVptejJCbmgzai1vUFlISUtkaG92eXk0SjFJTC1rVFhQS200SU9PdzVNTk9CTk9RZGl4QzNFTFo2OEJ6N3dKc3NFVFlTMDU3QQ?oc=5) - Simply Wall St
+## New headlines this run (0)
 
 _Automated research, not financial advice._
