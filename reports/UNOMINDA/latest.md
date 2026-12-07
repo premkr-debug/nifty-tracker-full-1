@@ -1,4 +1,4 @@
-# Uno Minda Limited (UNOMINDA) - 07 Dec 2026, 16:15 IST
+# Uno Minda Limited (UNOMINDA) - 07 Dec 2026, 20:11 IST
 **Why it is on the watchlist:** Score 9.8: 3M +14%, 6M +30%, fundamentals +3, news +2
 
 ## Signal: **BUY**
@@ -9,7 +9,7 @@ Score +7.0 (technical +3, fundamental +3, news +0 x1.5, institutional/market +1)
 **Trend:** price above 200-DMA; 52W range Rs1012-1430
 
 ## Institutional & market signals
-_Market:_ Nifty 25921 (3M +8.6%) | India VIX 15.1 | FII net last 5 sessions Rs-456 cr, DII Rs743 cr
+_Market:_ Nifty 25921 (3M +8.6%) | India VIX 15.1 | FII net last 5 sessions Rs227 cr, DII Rs4,088 cr
 **Relative strength vs Nifty (3M):** +3.3 pts
 **Ownership:** insiders 68.5%, institutions 19.9%
 **Promoter holding:** 68.36% (-0.05 pts since Dec 2025)

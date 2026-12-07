@@ -1,4 +1,4 @@
-# The Indian Hotels Company Limited (INDHOTEL) - 07 Dec 2026, 16:15 IST
+# The Indian Hotels Company Limited (INDHOTEL) - 07 Dec 2026, 20:11 IST
 **Why it is on the watchlist:** Score 6.9: 3M +24%, 6M +38%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -9,7 +9,7 @@ Score +5.0 (technical +3, fundamental +3, news -2 x1.5, institutional/market +2)
 **Trend:** price above 200-DMA; 52W range Rs568-921
 
 ## Institutional & market signals
-_Market:_ Nifty 25921 (3M +8.6%) | India VIX 15.1 | FII net last 5 sessions Rs-456 cr, DII Rs743 cr
+_Market:_ Nifty 25921 (3M +8.6%) | India VIX 15.1 | FII net last 5 sessions Rs227 cr, DII Rs4,088 cr
 **Relative strength vs Nifty (3M):** +15.3 pts
 **Ownership:** insiders 39.4%, institutions 36.6%
 **Promoter holding:** 38.12% (+0.00 pts since Dec 2025)
@@ -27,8 +27,7 @@ The Indian Hotels Company Limited, together with its subsidiaries, owns, operate
 **Management:** Mr. Puneet  Chhatwal - MD, CEO & Executive Director; Mr. Ankur  Dalwani - Executive VP & CFO; Mr. Rajendra  Misra - Executive VP & General Counsel; Ms. Melisa  Alva - Senior VP, Compliance Officer & Company Secretary; Ms. Deepika  Rao - Executive Vice President of Select Service Business & Corporate Communications; Mr. Prabhat S. Verma - Chief People Officer
 **Valuation:** PE 58.396656 | P/B 9.46393 | ROE 0.16541 | D/E 22.018 | Analyst target 889.2069
 
-## New headlines this run (2)
-- [general] [Taj Falaknuma Palace commissions 550 kWp solar power plant in Hyderabad - Hotelier India](https://news.google.com/rss/articles/CBMisgFBVV95cUxPczZmSG81aTdzWXhyTEw0amdSZmJvM3pDRVlMNDdlQzJOVnJVNlp3WTR5ODJydFM4VWNNelFLZlJxMlZFWGlmVnFnckd3WHBubHAtckhzSENvZ1lURHJYYVYxSG5nLU1Ycmt3b1ZEYUpDS2MwTF9XOS1paDZTNTczR3RIU3VsWXVtSHBqaFRJUEZwOHQ0cG5JeWdVbm0xN1o2WWNmcXBpSm5raFcxT084WldB?oc=5) - Hotelier India
-- [general] [OYO IPO opens Dec 11: From price band to risks, here's all you need to know - Business Standard](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTU13VkhDbl9SYUI4MWFZR1h2Y0ptMTdnWFo0TXFoVjd2R19rdTQ1ZE92RFVrcE5wLVdCUWIzQko3S3RDd0tGcGRmZUlBM3ljakVZSElNaXhQdktxb0RTM2VzZmFGSTJRNGtzVW01cGcwUDRSaEpMbEViY1F3M0o4OHBBU0ozWGs0MklEZm0zOTF1dTJLUm5HeWhxeE9Odlh5V0FNcTZldWE1ZUhyMEpsNmpWZWM1NzI2SzU0RlhwMTZocFkyX2dJY1NqTzZPajkzRU9kYmxSTdIB3AFBVV95cUxQc3hyUXBuUEtaUTlJcG1ocUdWVi1EeUZ2T3piMXc2QWZ6cHFoYlU4VC02S2JLMDIxZjlHNkxRQXhkQlJLcVEyTXpsWHgxdThoWkhmLVlHS3RoNUNDcXFUUGxDRTA3YW1Ra1JaNS1EY3dhVjdEY3ZOSU9CODc0NVFta2VyNXlOVkZSNGtWX3dFTzVjb0N6elZ6eDhhOVMwY05FVXZ5aTQ3azFpUHVYU01aUzdlblhBYmNjNUE5b0tTRmlMSDhsU2FBRnZoWVBia2FUbVdwMzBXRUE1NTdK?oc=5) - Business Standard
+## New headlines this run (1)
+- [general] [IHCL Brings Renewable Energy to Hyderabad’s Taj Falaknuma Palace - Soul Of Hospitality](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTllCSGxrOUdBSU1IU1AxZk9FUjdua3N0MEhIa2Z3Y3ZDb2xSbUM3VjVVRzRXd045elR6UmlmMFVDT19CY3dfeEQzSmQyTHEydFJTRjMyaG9PWGZNWkFzTm1QUE1qNXplZDVaeUhSRUdQQllzQk52N1ZPVVVUa01jVjREUW50TGJrMnUxTURNN1VPNzZ0ODY0WWVXQ1E5S1BOZEQzTEdvS2xKYjBGdV8wR2xSX2VFRkJ6Nkpn?oc=5) - Soul Of Hospitality
 
 _Automated research, not financial advice._
