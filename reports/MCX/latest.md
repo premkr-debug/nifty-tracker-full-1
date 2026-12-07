@@ -1,4 +1,4 @@
-# Multi Commodity Exchange of India Limited (MCX) - 06 Dec 2026, 19:49 IST
+# Multi Commodity Exchange of India Limited (MCX) - 07 Dec 2026, 08:08 IST
 **Why it is on the watchlist:** Score 6.9: 3M +25%, 6M +42%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -26,6 +26,7 @@ Multi Commodity Exchange of India Limited, a commodity derivatives exchange, pro
 **Management:** Ms. Praveena  Rai - MD, CEO & Director; Mr. Chandresh  Shah - Chief Financial Officer; Mr. Sunil Gianchand Batra - Chief Technology Officer; Mr. Manoj  Jain - Executive Director of Regulatory, Compliance, Risk Management & Investor Grievances & Director; Ms. Kavita  Shrivastav - Chief Human Resources Officer; Mr. Dalvani Ganapathi Praveen - Chief Risk Officer
 **Valuation:** PE 70.93841 | P/B 21.035105 | ROE 0.44389 | D/E 0.182 | Analyst target 3950.0
 
-## New headlines this run (0)
+## New headlines this run (1)
+- [deals] [Angel One Share Price - Live NSE: ANGELONE Stock Price & Chart - Upstox](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pSV9qdVFkR09ZUGFyN2dmeG9QRUhtc1MtM1dwVzY1ZGJiQ0dCd0trTVhzWE9kTlZXWFh4UHdGUDBrVFVSbEdFTXdRczlrX19ETnB4NzVuY2ZGSjdFVUNmbXFoU0wzdVE?oc=5) - Upstox
 
 _Automated research, not financial advice._

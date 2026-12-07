@@ -1,4 +1,4 @@
-# Billionbrains Garage Ventures Limited (GROWW) - 06 Dec 2026, 19:49 IST
+# Billionbrains Garage Ventures Limited (GROWW) - 07 Dec 2026, 08:08 IST
 **Why it is on the watchlist:** Score 6.8: 3M +27%, 6M +27%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -20,6 +20,9 @@ Billionbrains Garage Ventures Limited develops a direct-to-customer digital inve
 **Management:** Mr. Lalit  Keshre - CEO & Whole Time Director; Mr. Ishan  Bansal - CFO & Whole-Time Director; Mr. Harsh  Jain - COO & Whole-Time Director; Mr. Neeraj  Singh - CTO & Whole-Time Director; Kunalraj Singh Chhabra - Head of Investor Relations; Mr. Ashutosh Ashok Naik - Chief Compliance Officer
 **Valuation:** PE 56.25233 | P/B 12.907998 | ROE 0.28331 | D/E 0.661 | Analyst target 235.83333
 
-## New headlines this run (0)
+## New headlines this run (3)
+- [general] [Groww Q2FY27 Results: MTF book to grow ₹600-700 crore per quarter - scanx.trade](https://news.google.com/rss/articles/CBMitwFBVV95cUxOTmdwU3BTbFdsWUkyY2VqM0Y5ckJfd1p6QnRuSmxRaW9NOWlTVUx4UmVpNjZZWTlIYnBER2xyeUZMQmFmREV3X2UyZkpHUFl6UHlyejlRVkZPamZqanlxSm5HQ0RpU29jeHMtNk5uaWlzZUNubTVqbkM1UVRHRFFDak1SWndBWlN1dlF2QlZwSWxlYUZlQURJY0plajhmekloelZFaFFPbnpXRHM0OWlnMW9LWXdIakE?oc=5) - scanx.trade
+- [general] [Guotai Junan Securities Co Ltd (153A.DU) stock major holders - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiYEFVX3lxTE43RElVclNCWkl1V2hXSXpsMU5vZkxNdEYzRk1taU1IQVFSaXhBWTFCeXBpVU9xOGl0RUppTkZzSlBEQXFtdFNTUUtNOWlOLVExeC1GOXM3bTVDNXVNWHpWVA?oc=5) - Yahoo Finance UK
+- [deals] [Guotai Junan Securities Co Ltd (153A.DU) options chain - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzVVdnMk9fZzlVNEtUcW9ZMmlIbGRqZG5xaVB2d29YUEFoUFZKMFNiOG5wNFNDYkl0c2ZyY242WGQ1UW1UUFllTEJZLWY5WWdTUm5nNDV4TG9ZN0NWczZUMw?oc=5) - Yahoo Finance UK
 
 _Automated research, not financial advice._
