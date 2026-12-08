@@ -1,4 +1,4 @@
-# Multi Commodity Exchange of India Limited (MCX) - 08 Dec 2026, 16:00 IST
+# Multi Commodity Exchange of India Limited (MCX) - 08 Dec 2026, 20:09 IST
 **Why it is on the watchlist:** Score 6.9: 3M +25%, 6M +42%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -9,7 +9,7 @@ Score +4.0 (technical +3, fundamental +3, news -2 x1.5, institutional/market +1)
 **Trend:** price above 200-DMA; 52W range Rs1968-4116
 
 ## Institutional & market signals
-_Market:_ Nifty 25935 (3M +8.5%) | India VIX 14.4 | FII net last 5 sessions Rs227 cr, DII Rs4,088 cr
+_Market:_ Nifty 25935 (3M +8.5%) | India VIX 14.4 | FII net last 5 sessions Rs-10,003 cr, DII Rs18,967 cr | Market caution: BUY bar raised by 1
 **Relative strength vs Nifty (3M):** +17.1 pts
 **Ownership:** insiders 15.0%, institutions 56.4%
 **Promoter holding:** 0.00% (+0.00 pts since Mar 2018)
@@ -25,6 +25,7 @@ Multi Commodity Exchange of India Limited, a commodity derivatives exchange, pro
 **Management:** Ms. Praveena  Rai - MD, CEO & Director; Mr. Chandresh  Shah - Chief Financial Officer; Mr. Sunil Gianchand Batra - Chief Technology Officer; Mr. Manoj  Jain - Executive Director of Regulatory, Compliance, Risk Management & Investor Grievances & Director; Ms. Kavita  Shrivastav - Chief Human Resources Officer; Mr. Dalvani Ganapathi Praveen - Chief Risk Officer
 **Valuation:** PE 71.014496 | P/B 21.054031 | ROE 0.44389 | D/E 0.182 | Analyst target 3950.0
 
-## New headlines this run (0)
+## New headlines this run (1)
+- [general] [BSE Limited (BSE.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1LdFRtM1NDSmZkcXlWeS1IaENDSjE5d1JSNGZWRzk5aG56LTM5YlpLME9sbEVydVJ4YTNJUTllM01HOFRON3Zkc3VQakg0clNfU0IzYQ?oc=5) - Yahoo! Finance Canada
 
 _Automated research, not financial advice._

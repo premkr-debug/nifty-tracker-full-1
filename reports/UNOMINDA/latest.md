@@ -1,4 +1,4 @@
-# Uno Minda Limited (UNOMINDA) - 08 Dec 2026, 16:00 IST
+# Uno Minda Limited (UNOMINDA) - 08 Dec 2026, 20:09 IST
 **Why it is on the watchlist:** Score 9.8: 3M +14%, 6M +30%, fundamentals +3, news +2
 
 ## Signal: **BUY**
@@ -9,7 +9,7 @@ Score +7.0 (technical +3, fundamental +3, news +0 x1.5, institutional/market +1)
 **Trend:** price above 200-DMA; 52W range Rs1012-1433
 
 ## Institutional & market signals
-_Market:_ Nifty 25935 (3M +8.5%) | India VIX 14.4 | FII net last 5 sessions Rs227 cr, DII Rs4,088 cr
+_Market:_ Nifty 25935 (3M +8.5%) | India VIX 14.4 | FII net last 5 sessions Rs-10,003 cr, DII Rs18,967 cr | Market caution: BUY bar raised by 1
 **Relative strength vs Nifty (3M):** +6.1 pts
 **Ownership:** insiders 68.5%, institutions 19.9%
 **Promoter holding:** 68.36% (-0.05 pts since Dec 2025)
@@ -26,6 +26,7 @@ Uno Minda Limited, together with its subsidiaries, manufactures and supplies aut
 **Management:** Mr. Ravi  Mehra ACS, FCA - MD & Whole Time Director; Mr. Sunil  Bohra C.A. - Group Chief Financial Officer; Mr. Amit Kumar Jain - Group Chief Technology Officer & CEO - 4W EV; Mr. Parna  Ghosh - Group Chief Information Officer & Data Protection Officer; Ankur  Modi - Head of Treasury, Investor Relations & Corporate Communications; Mr. Tarun Kumar Srivastava - Compliance Officer & Company Secretary
 **Valuation:** PE 62.823326 | P/B 11.119991 | ROE 0.19396 | D/E 37.171 | Analyst target 1426.1578
 
-## New headlines this run (0)
+## New headlines this run (1)
+- [general] [Accord Transformer & Switchgear Secures Orders Worth ₹1.76 Crore from Uno Minda and Sunsure Energy | EquityBulls - Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE50cVVXRFpyR3gyZ2k0aGg4YWJYMHJjczBVWW9seXl4YjJtM3p6T1ZWdl93V0xEZ09ud2NB?oc=5) - Howl.Link
 
 _Automated research, not financial advice._

@@ -1,4 +1,4 @@
-# Bosch Limited (BOSCHLTD) - 08 Dec 2026, 16:00 IST
+# Bosch Limited (BOSCHLTD) - 08 Dec 2026, 20:09 IST
 **Why it is on the watchlist:** Score 9.9: 3M +14%, 6M +47%, fundamentals +3, news +2
 
 ## Signal: **BUY**
@@ -9,7 +9,7 @@ Score +8.0 (technical +2, fundamental +2, news +2 x1.5, institutional/market +1)
 **Trend:** price above 200-DMA; 52W range Rs28557-56475
 
 ## Institutional & market signals
-_Market:_ Nifty 25935 (3M +8.5%) | India VIX 14.4 | FII net last 5 sessions Rs227 cr, DII Rs4,088 cr
+_Market:_ Nifty 25935 (3M +8.5%) | India VIX 14.4 | FII net last 5 sessions Rs-10,003 cr, DII Rs18,967 cr | Market caution: BUY bar raised by 1
 **Relative strength vs Nifty (3M):** +12.1 pts
 **Ownership:** insiders 70.7%, institutions 18.3%
 **Promoter holding:** 70.54% (+0.00 pts since Dec 2025)
