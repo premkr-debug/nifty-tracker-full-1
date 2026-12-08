@@ -1,15 +1,15 @@
-# Uno Minda Limited (UNOMINDA) - 07 Dec 2026, 20:11 IST
+# Uno Minda Limited (UNOMINDA) - 08 Dec 2026, 08:09 IST
 **Why it is on the watchlist:** Score 9.8: 3M +14%, 6M +30%, fundamentals +3, news +2
 
 ## Signal: **BUY**
-Score +7.0 (technical +3, fundamental +3, news +0 x1.5, institutional/market +1)  Confidence: low (no AI analysis)
+Score +6.0 (technical +3, fundamental +3, news +0 x1.5, institutional/market +0)  Confidence: low (no AI analysis)
 
 **Price:** Rs1419.9  | 1M +6.4% | 3M +11.9% | 1Y +8.9% | 3Y +118.4%
 **Yearly returns:** {'year_-1_to_-0': 8.9, 'year_-2_to_-1': 22.1}  | Max drawdown 3Y -32% | RSI 61
 **Trend:** price above 200-DMA; 52W range Rs1012-1430
 
 ## Institutional & market signals
-_Market:_ Nifty 25921 (3M +8.6%) | India VIX 15.1 | FII net last 5 sessions Rs227 cr, DII Rs4,088 cr
+_Market:_ Nifty 25921 (3M +8.6%) | India VIX 15.0 | FII net last 5 sessions Rs227 cr, DII Rs4,088 cr
 **Relative strength vs Nifty (3M):** +3.3 pts
 **Ownership:** insiders 68.5%, institutions 19.9%
 **Promoter holding:** 68.36% (-0.05 pts since Dec 2025)
@@ -18,7 +18,6 @@ _Market:_ Nifty 25921 (3M +8.6%) | India VIX 15.1 | FII net last 5 sessions Rs22
 - Filing (23-Nov-2026 18:09:09): Analysts/Institutional Investor Meet/Con. Call Updates - Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 - Schedule of Analyst/Institutional Investor meetings
 - Filing (13-Nov-2026 18:15:14): Copy of Newspaper Publication - UNO Minda Limited has informed the Exchange about Copy of Newspaper Publication
 - Filing (11-Nov-2026 15:15:24): Analysts/Institutional Investor Meet/Con. Call Updates - UNO Minda Limited has informed the Exchange about Transcript of Earnings Call held on November 05, 2026
-**Latest quarter YoY:** revenue +38%, net profit +38%
 **Next earnings:** 2027-02-04
 
 ## Company

@@ -1,15 +1,15 @@
-# Bosch Limited (BOSCHLTD) - 07 Dec 2026, 20:11 IST
+# Bosch Limited (BOSCHLTD) - 08 Dec 2026, 08:09 IST
 **Why it is on the watchlist:** Score 9.9: 3M +14%, 6M +47%, fundamentals +3, news +2
 
 ## Signal: **BUY**
-Score +9.0 (technical +2, fundamental +2, news +2 x1.5, institutional/market +2)  Confidence: low (no AI analysis)
+Score +8.0 (technical +2, fundamental +2, news +2 x1.5, institutional/market +1)  Confidence: low (no AI analysis)
 
 **Price:** Rs56300.0  | 1M +7.3% | 3M +19.8% | 1Y +56.9% | 3Y +168.8%
 **Yearly returns:** {'year_-1_to_-0': 56.9, 'year_-2_to_-1': 5.1}  | Max drawdown 3Y -33% | RSI 87
 **Trend:** price above 200-DMA; 52W range Rs28557-56300
 
 ## Institutional & market signals
-_Market:_ Nifty 25921 (3M +8.6%) | India VIX 15.1 | FII net last 5 sessions Rs227 cr, DII Rs4,088 cr
+_Market:_ Nifty 25921 (3M +8.6%) | India VIX 15.0 | FII net last 5 sessions Rs227 cr, DII Rs4,088 cr
 **Relative strength vs Nifty (3M):** +11.2 pts
 **Ownership:** insiders 70.7%, institutions 18.3%
 **Promoter holding:** 70.54% (+0.00 pts since Dec 2025)
@@ -18,7 +18,6 @@ _Market:_ Nifty 25921 (3M +8.6%) | India VIX 15.1 | FII net last 5 sessions Rs22
 - Filing (04-Dec-2026 14:46:58): Updates - Bosch Limited has informed the Exchange regarding 'Attached is the clarification letter submitted by the Company to BSE about the announcement of the Voting res
 - Filing (02-Dec-2026 15:53:06): Analysts/Institutional Investor Meet/Con. Call Updates - Bosch Limited has informed the Exchange about Schedule of meet
 - Filing (27-Nov-2026 12:48:52): Record Date - Bosch Limited has informed the Exchange that Record date for the purpose of Bonus & Split/Subdivision  is 23-Dec-2026.
-**Latest quarter YoY:** revenue +28%, net profit +19%
 **Next earnings:** 2027-02-05
 
 ## Company
@@ -27,7 +26,8 @@ Bosch Limited engages in the manufacture and trading of automotive products in I
 **Management:** Mr. Sandeep  Nelamangala - Joint MD, President of Bosch Mobility India & Whole Time Executive Director; Mr. Guruprasad  Mudlapur - MD, CTO & Whole Time Executive Director; Ms. Karin Gabriele Gilges - Executive VP of Finance & Administration; Dr. Hueseyin  Oezmeral - Executive Vice President of Manufacturing & Quality; Mr. Raman Kumar Singh - Senior Vice President -HR; Chindal  Cheong - Vice President
 **Valuation:** PE 60.23581 | P/B 21.657877 | ROE 0.23295 | D/E 2.68 | Analyst target 53133.6
 
-## New headlines this run (1)
-- [general] [Poojaa Precision Engg. Limited (PPEL.BO) Balance Sheet - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDOHhDVG1NelNsZTR4THJuSXJvclhzY0MtSkp3X0xIRnVZVUpmbUg2aFBiNU81aHQ0cXlZWjRGMnZJZDZrb2dTbG1MTUhxOGR1VXA5UWYzUUN3R3ZsYy0zZk5HSUxmVTB0?oc=5) - Yahoo! Finance Canada
+## New headlines this run (2)
+- [deals] [Bombay High Court Allows Waiver of Interest Under Section 234C of Income Tax Act Due to COVID-19 Pandemic Impact on Advance Tax Estimation. The court held that the Chief Commissioner must reconsider the waiver application, considering the pandemi - Lawtext](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Sbmh3cXBiMk10UVpKalRpNUJ1T3J1UVkxVUpQLVd4UE1nNU1QT3hFbmNRekxTc2FmdXlPdVo2SEY0ZjdsMkM2alN6WlIxZ1BIVHhr?oc=5) - Lawtext
+- [products] [Bosch Ltd Sets 23 December Record Date for 3:1 Bonus Issue - Multibagg AI](https://news.google.com/rss/articles/CBMipAFBVV95cUxOTEwwY0dEcEh1NEJ3Ty02aDk4QWlGdkVyVHN3TzV4ZEY1LVJkVGRHVmFheTdqcVlSWWtTREkyWGZsd3VBbmxGWDhWSmZ1RjhrR2tSRngwV2o0d3RKT2JwSXJUcTZaZUhfZGNxb080d1MxTzFMdEFHTU5rSjh4Z2Q4LTVkOXdPc0lmY0NHZHJNZWdwNWlWVEFRdEtYWU41Nkd3djJoNA?oc=5) - Multibagg AI
 
 _Automated research, not financial advice._
