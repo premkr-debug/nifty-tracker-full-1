@@ -1,4 +1,4 @@
-# Billionbrains Garage Ventures Limited (GROWW) - 08 Dec 2026, 20:09 IST
+# Billionbrains Garage Ventures Limited (GROWW) - 09 Dec 2026, 08:13 IST
 **Why it is on the watchlist:** Score 6.8: 3M +27%, 6M +27%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -19,6 +19,7 @@ Billionbrains Garage Ventures Limited develops a direct-to-customer digital inve
 **Management:** Mr. Lalit  Keshre - CEO & Whole Time Director; Mr. Ishan  Bansal - CFO & Whole-Time Director; Mr. Harsh  Jain - COO & Whole-Time Director; Mr. Neeraj  Singh - CTO & Whole-Time Director; Kunalraj Singh Chhabra - Head of Investor Relations; Mr. Ashutosh Ashok Naik - Chief Compliance Officer
 **Valuation:** PE 55.3014 | P/B 12.689792 | ROE 0.28331 | D/E 0.661 | Analyst target 238.33333
 
-## New headlines this run (0)
+## New headlines this run (1)
+- [general] [Guotai Junan Securities Co Ltd (153A.DU) Company Profile & Facts - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SZms4X1ZhbHFkdlh6RlNiR0N0c2s4Y1R2R1g2TVRpWnFpNnVEQkQ5N25yWlh0MjA1RUhQUnFpUDRaZ2ZKb2ZfU2ZzWENieTRCS3UxZDlhWGN0UlN6dmtqQg?oc=5) - Yahoo! Finance Canada
 
 _Automated research, not financial advice._

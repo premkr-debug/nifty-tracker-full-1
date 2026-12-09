@@ -1,4 +1,4 @@
-# Uno Minda Limited (UNOMINDA) - 08 Dec 2026, 20:09 IST
+# Uno Minda Limited (UNOMINDA) - 09 Dec 2026, 08:13 IST
 **Why it is on the watchlist:** Score 9.8: 3M +14%, 6M +30%, fundamentals +3, news +2
 
 ## Signal: **BUY**
@@ -27,6 +27,6 @@ Uno Minda Limited, together with its subsidiaries, manufactures and supplies aut
 **Valuation:** PE 62.823326 | P/B 11.119991 | ROE 0.19396 | D/E 37.171 | Analyst target 1426.1578
 
 ## New headlines this run (1)
-- [general] [Accord Transformer & Switchgear Secures Orders Worth ₹1.76 Crore from Uno Minda and Sunsure Energy | EquityBulls - Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE50cVVXRFpyR3gyZ2k0aGg4YWJYMHJjczBVWW9seXl4YjJtM3p6T1ZWdl93V0xEZ09ud2NB?oc=5) - Howl.Link
+- [products] [Accord Transformer & Switchgear Secures Orders Worth ₹1.76 Crore from Uno Minda and Sunsure Energy - EquityBulls](https://news.google.com/rss/articles/CBMimwFBVV95cUxOWjdtSVhWTy1XNWFnTTJVQVN0YkdiLU1BdDJJRWo4VTVmdjdoelg0UVE1ZG1IUnpCM2p6dW9tYUNMN25zYUpjdWZuenI1VVpyTzVIemNNaDdoLXRYM1hOdUJhdkNIZTgxNDZmakxoQzlVa0hidlpuRm5nX2dYaTAyak0xMk5EOV8yU0xZSjQ2c0RFajM5N1V3N003NA?oc=5) - EquityBulls
 
 _Automated research, not financial advice._
