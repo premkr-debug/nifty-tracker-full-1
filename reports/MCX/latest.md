@@ -1,16 +1,16 @@
-# Multi Commodity Exchange of India Limited (MCX) - 09 Dec 2026, 14:57 IST
+# Multi Commodity Exchange of India Limited (MCX) - 09 Dec 2026, 16:43 IST
 **Why it is on the watchlist:** Score 6.9: 3M +25%, 6M +42%, fundamentals +3, news +0
 
 ## Signal: **BUY**
 Score +4.0 (technical +3, fundamental +3, news -2 x1.5, institutional/market +1)  Confidence: low (no AI analysis)
 
-**Price:** Rs4115.0  | 1M +16.1% | 3M +23.6% | 1Y +101.8% | 3Y +542.3%
-**Yearly returns:** {'year_-1_to_-0': 101.8, 'year_-2_to_-1': 67.7}  | Max drawdown 3Y -35% | RSI 71
-**Trend:** price above 200-DMA; 52W range Rs1968-4116
+**Price:** Rs4146.9  | 1M +17.0% | 3M +24.5% | 1Y +103.4% | 3Y +547.2%
+**Yearly returns:** {'year_-1_to_-0': 103.4, 'year_-2_to_-1': 67.7}  | Max drawdown 3Y -35% | RSI 72
+**Trend:** price above 200-DMA; 52W range Rs1968-4147
 
 ## Institutional & market signals
-_Market:_ Nifty 25912 (3M +9.0%) | India VIX 14.6 | FII net last 5 sessions Rs-10,003 cr, DII Rs18,967 cr | Market caution: BUY bar raised by 1
-**Relative strength vs Nifty (3M):** +14.6 pts
+_Market:_ Nifty 25963 (3M +9.2%) | India VIX 14.4 | FII net last 5 sessions Rs-10,003 cr, DII Rs18,967 cr | Market caution: BUY bar raised by 1
+**Relative strength vs Nifty (3M):** +15.3 pts
 **Ownership:** insiders 15.0%, institutions 56.4%
 **Promoter holding:** 0.00% (+0.00 pts since Mar 2018)
 - Filing (30-Jun-2016 12:06:00): News Verification - The Exchange has sought clarification from Multi Commodity Exchange of India Limited, with respect to recent news item captioned "CME Group may pick up stake in
@@ -23,7 +23,7 @@ _Market:_ Nifty 25912 (3M +9.0%) | India VIX 14.6 | FII net last 5 sessions Rs-1
 Multi Commodity Exchange of India Limited, a commodity derivatives exchange, provides a platform to facilitate online trading of commodity derivatives in India. The company offers iCOMDEX, a real-time commodity futures price indices; and trades in bullion, base metals, energy, and agricultural commodities. It also provides clearing and settlement services; and data feed subscription and membership services. The company has strategic alliances, consultancy, and collaboration agreements with various exchanges, such as Dalian Commodity Exchange, Taiwan Futures Exchange, Zhengzhou Commodity Exchange, Jakarta Futures Exchange, European Energy Exchange AG, CME Group, and London Metal Exchange. Multi Commodity Exchange of India Limited was incorporated in 2002 and is headquartered in Mumbai, India.
 
 **Management:** Ms. Praveena  Rai - MD, CEO & Director; Mr. Chandresh  Shah - Chief Financial Officer; Mr. Sunil Gianchand Batra - Chief Technology Officer; Mr. Manoj  Jain - Executive Director of Regulatory, Compliance, Risk Management & Investor Grievances & Director; Ms. Kavita  Shrivastav - Chief Human Resources Officer; Mr. Dalvani Ganapathi Praveen - Chief Risk Officer
-**Valuation:** PE 70.233826 | P/B 21.048918 | ROE 0.44389 | D/E 0.182 | Analyst target 3950.0
+**Valuation:** PE 70.77829 | P/B 21.21209 | ROE 0.44389 | D/E 0.182 | Analyst target 3950.0
 
 ## New headlines this run (0)
 
