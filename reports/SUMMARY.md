@@ -1,11 +1,11 @@
-# Summary - 09 Dec 2026, 10:30 IST
+# Summary - 09 Dec 2026, 14:57 IST
 
 Ranked best -> weakest:
 
-| symbol   |   price | signal   | action   |   score |   inst |   new |
-|:---------|--------:|:---------|:---------|--------:|-------:|------:|
-| BOSCHLTD | 56855   | BUY      | BUY      |       8 |      1 |     0 |
-| UNOMINDA |  1418.6 | BUY      | BUY      |       7 |      1 |     0 |
-| GROWW    |   239.1 | BUY      | BUY      |       7 |      1 |     0 |
-| MCX      |  4109.1 | BUY      | BUY      |       4 |      1 |     0 |
-| INDHOTEL |   926.3 | BUY      | BUY      |       4 |      1 |     1 |
+| symbol   |    price | signal   | action   |   score |   inst |   new |
+|:---------|---------:|:---------|:---------|--------:|-------:|------:|
+| BOSCHLTD | 56790    | BUY      | BUY      |       8 |      1 |     1 |
+| UNOMINDA |  1424.9  | BUY      | BUY      |       7 |      1 |     0 |
+| GROWW    |   238.5  | BUY      | BUY      |       7 |      1 |     0 |
+| MCX      |  4115    | BUY      | BUY      |       4 |      1 |     0 |
+| INDHOTEL |   920.35 | BUY      | BUY      |       4 |      1 |     2 |
