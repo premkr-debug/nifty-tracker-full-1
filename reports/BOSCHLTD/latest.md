@@ -1,4 +1,4 @@
-# Bosch Limited (BOSCHLTD) - 10 Dec 2026, 16:37 IST
+# Bosch Limited (BOSCHLTD) - 10 Dec 2026, 20:46 IST
 **Why it is on the watchlist:** Score 9.9: 3M +14%, 6M +47%, fundamentals +3, news +2
 
 ## Signal: **BUY**
@@ -9,7 +9,7 @@ Score +8.0 (technical +2, fundamental +2, news +2 x1.5, institutional/market +1)
 **Trend:** price above 200-DMA; 52W range Rs28557-56900
 
 ## Institutional & market signals
-_Market:_ Nifty 25719 (3M +8.8%) | India VIX 14.5 | FII net last 5 sessions Rs-6,591 cr, DII Rs18,313 cr
+_Market:_ Nifty 25719 (3M +8.8%) | India VIX 14.5 | FII net last 5 sessions Rs-1,605 cr, DII Rs22,257 cr
 **Relative strength vs Nifty (3M):** +7.7 pts
 **Ownership:** insiders 70.7%, institutions 18.4%
 **Promoter holding:** 70.54% (+0.00 pts since Dec 2025)
@@ -26,6 +26,8 @@ Bosch Limited engages in the manufacture and trading of automotive products in I
 **Management:** Mr. Sandeep  Nelamangala - Joint MD, President of Bosch Mobility India & Whole Time Executive Director; Mr. Guruprasad  Mudlapur - MD, CTO & Whole Time Executive Director; Ms. Karin Gabriele Gilges - Executive VP of Finance & Administration; Dr. Hueseyin  Oezmeral - Executive Vice President of Manufacturing & Quality; Mr. Raman Kumar Singh - Senior Vice President -HR; Chindal  Cheong - Vice President
 **Valuation:** PE 60.601536 | P/B 21.857914 | ROE 0.23295 | D/E 2.68 | Analyst target 53133.6
 
-## New headlines this run (0)
+## New headlines this run (2)
+- [products] [Making Every Kilowatt Count in Manufacturing’s Shift to Renewables - Energetica India Magazine](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcU85OGFWNGVsVkt6b1J1S25rWmlBOEhBYkNJcHQ0TXN3LVY4MWZIOGdhY3hPQXpvWHktRnpKdEVINDVZRGlpV3hMN1dDS2ZHa3hUcWFBd2h4d0NvRkkwZGF3VC1rNVMteGxWb1pVNlU4ZjhBVUtmYzkxZUN0aFF4ZUZud05sa0ZmSHcyM2tUb3ZpRDBMZkNROGdyNWVKYV9KaTBUMVBGTEUwT1E?oc=5) - Energetica India Magazine
+- [products] [Top 5 AI Stocks To Buy In India December 2026 - Samco](https://news.google.com/rss/articles/CBMihAFBVV95cUxNd25Nc2NpMTZTeHN1djNmQXF0d0RQN0NXazJDZ3Uxb0J0aGJYMEtMalJqOFBWbzgxdjZQWlRlVDhlbWdtRFg5QzdHbVFCM0REZW5kRzFmdUszNTBndzBhMC1Rd1JhcmxYWVhlRGV2UloyTGgtbG5VUVVkenZkMjdhSUg4di0?oc=5) - Samco
 
 _Automated research, not financial advice._
