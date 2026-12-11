@@ -1,4 +1,4 @@
-# Bosch Limited (BOSCHLTD) - 10 Dec 2026, 20:46 IST
+# Bosch Limited (BOSCHLTD) - 11 Dec 2026, 08:45 IST
 **Why it is on the watchlist:** Score 9.9: 3M +14%, 6M +47%, fundamentals +3, news +2
 
 ## Signal: **BUY**
@@ -27,7 +27,7 @@ Bosch Limited engages in the manufacture and trading of automotive products in I
 **Valuation:** PE 60.601536 | P/B 21.857914 | ROE 0.23295 | D/E 2.68 | Analyst target 53133.6
 
 ## New headlines this run (2)
-- [products] [Making Every Kilowatt Count in Manufacturing’s Shift to Renewables - Energetica India Magazine](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcU85OGFWNGVsVkt6b1J1S25rWmlBOEhBYkNJcHQ0TXN3LVY4MWZIOGdhY3hPQXpvWHktRnpKdEVINDVZRGlpV3hMN1dDS2ZHa3hUcWFBd2h4d0NvRkkwZGF3VC1rNVMteGxWb1pVNlU4ZjhBVUtmYzkxZUN0aFF4ZUZud05sa0ZmSHcyM2tUb3ZpRDBMZkNROGdyNWVKYV9KaTBUMVBGTEUwT1E?oc=5) - Energetica India Magazine
-- [products] [Top 5 AI Stocks To Buy In India December 2026 - Samco](https://news.google.com/rss/articles/CBMihAFBVV95cUxNd25Nc2NpMTZTeHN1djNmQXF0d0RQN0NXazJDZ3Uxb0J0aGJYMEtMalJqOFBWbzgxdjZQWlRlVDhlbWdtRFg5QzdHbVFCM0REZW5kRzFmdUszNTBndzBhMC1Rd1JhcmxYWVhlRGV2UloyTGgtbG5VUVVkenZkMjdhSUg4di0?oc=5) - Samco
+- [products] [Best AI Stocks in India - Investing.com](https://news.google.com/rss/articles/CBMieEFVX3lxTE5LNEtHcE9qRHdqUUxpSHRzQkctQ3dEX1hfMWsyVFM3VS0zczl6TEs3elpSUENLUTRqblJiV2g0ekhGSDdqR0IzVXYtQ01DNlZ1eXlLaHdGYkNUM2tiaDU2X2szZ1dEMHNmUVA1Z052RDZoMjZMVEltQg?oc=5) - Investing.com
+- [products] [Bosch Limited (NSE:BOSCHLTD) Sets 17 December 2026 as Postal Ballot Result Announcement Date - Kalkine Media](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNajFicTlKSkVWU29SWkd1aWJ2dXZaZEJLMTVaRUJmUk1mQ2gxcTM4N1FMREp1QjdOcGM2MmRhZ1NFVDV4S3kyWV9GWm11OW13Rkx1aFplM2hDcXJqWFFiOHVmOVlmbDRQcVNiVUwyV1g2VzVwVWo5UGo4aDN6WU9CTW9seEE1a2VJbEYyTTFHSG9odzhEYXhmS2NwTk1VYlh1QVdjcXdRNVI0WG1McDhkYndKSHpsQ3F1VjFHbGtFTVp2bEc5Um5ZVmczSTI5OF91X0E?oc=5) - Kalkine Media
 
 _Automated research, not financial advice._
