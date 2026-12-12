@@ -1,4 +1,4 @@
-# Multi Commodity Exchange of India Limited (MCX) - 12 Dec 2026, 16:11 IST
+# Multi Commodity Exchange of India Limited (MCX) - 12 Dec 2026, 20:13 IST
 **Why it is on the watchlist:** Score 6.9: 3M +23%, 6M +50%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -25,6 +25,7 @@ Multi Commodity Exchange of India Limited, a commodity derivatives exchange, pro
 **Management:** Ms. Praveena  Rai - MD, CEO & Director; Mr. Chandresh  Shah - Chief Financial Officer; Mr. Sunil Gianchand Batra - Chief Technology Officer; Mr. Manoj  Jain - Executive Director of Regulatory, Compliance, Risk Management & Investor Grievances & Director; Ms. Kavita  Shrivastav - Chief Human Resources Officer; Mr. Dalvani Ganapathi Praveen - Chief Risk Officer
 **Valuation:** PE 70.83836 | P/B 21.005438 | ROE 0.44389 | D/E 0.182 | Analyst target 3950.0
 
-## New headlines this run (0)
+## New headlines this run (1)
+- [general] [Share India Securities approves ₹100 Cr secured NCDs via private placement - scanx.trade](https://news.google.com/rss/articles/CBMiuwFBVV95cUxONlY5LXQtbDlsZ3E2YXprNXBDbW10Q2VrSHQzbGZMaWlTR0R0UVJJdGNIcmwxT3RZMXlWdXA4aC0teVFVeGVySjEyVjUxbzQ4X0hsbWhCNENpZTRnM1VMclUyWndDajdyTmdUbWdRbWFMVzUyY25ha25XaV9BLVZEcXFHb0wwMzJlSWF5bUtEU21SWURXS0FXdnVoYUFBdnRSaXl2aTAwLUJlQVNMd0R4aTB5WHhnUUhMdHVz?oc=5) - scanx.trade
 
 _Automated research, not financial advice._
