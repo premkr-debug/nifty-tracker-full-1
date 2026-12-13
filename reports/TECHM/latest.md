@@ -1,4 +1,4 @@
-# Tech Mahindra Limited (TECHM) - 13 Dec 2026, 14:45 IST
+# Tech Mahindra Limited (TECHM) - 13 Dec 2026, 16:23 IST
 **Why it is on the watchlist:** Score 6.8: 3M +23%, 6M +33%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -26,7 +26,6 @@ Tech Mahindra Limited provides information technology services and solutions in 
 **Management:** Mr. Mohit  Joshi - CEO, MD & Director; Mr. Rohit  Anand - Chief Financial Officer; Mr. Atul  Soneja - Chief Operating Officer; Ms. Ruchie  Khanna - Company Secretary & Compliance Officer; Ms. Pallavi  Katiyar - Chief Information Officer; Kaustubh  Vaidya C.F.A. - Head of Investor Relations
 **Valuation:** PE 30.713596 | P/B 5.7060447 | ROE 0.19186 | D/E 7.249 | Analyst target 932.70514
 
-## New headlines this run (1)
-- [deals] [Tech Mahindra says refinery MTO processing takes 15–90 minutes - Multibagg AI](https://news.google.com/rss/articles/CBMirgFBVV95cUxPNkc2QkJzSkIwMXdDYjY2bEtxWUFvNXlpanNQUS1ZRmx4SlZVOUFFZm1pVDZXaUVqUVRURlRRblBGMVJMQWJpd3MzUDhfdGw1Z2tRVnB2bEVEZnpFbWZGbWs4ZE1aXzlIN210eUxraHRWMWFQVHFYdms3OE5Gb0tpVzdxVklYWjVDcW00eWZUQjJjbzQ1aGxsSHBVZmw5b1hQaWkzMHdEWFlzUTk1ZWc?oc=5) - Multibagg AI
+## New headlines this run (0)
 
 _Automated research, not financial advice._

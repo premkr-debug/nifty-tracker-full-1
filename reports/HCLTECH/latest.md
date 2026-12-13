@@ -1,4 +1,4 @@
-# HCL Technologies Limited (HCLTECH) - 13 Dec 2026, 14:45 IST
+# HCL Technologies Limited (HCLTECH) - 13 Dec 2026, 16:23 IST
 **Why it is on the watchlist:** Score 7.4: 3M +23%, 6M +40%, fundamentals +2, news +1
 
 ## Signal: **BUY**
@@ -26,9 +26,8 @@ HCL Technologies Limited provides IT and business services, engineering, researc
 **Management:** Mr. ChinnaSwamy  VijayaKumar - CEO, MD & Director; Mr. Shiv  Nadar - Founder, Chairman Emeritus & Strategic Advisor to the Board; Mr. Shiv Kumar Walia - Chief Financial Officer; Mr. Vijay Anand Guntur M.B.A., M.Sc. - CTO & Head of Ecosystems; Mr. Avishek  Chattopadhyay - Chief Information Officer; Mr. Ashutosh  Kaushik - Senior Vice President of Global Administration
 **Valuation:** PE 22.098978 | P/B 5.551216 | ROE 0.24648 | D/E 7.905 | Analyst target 1306.7693
 
-## New headlines this run (3)
-- [general] [Shree Ram Proteins (NSE:SRPL) 18th AGM Outcomes: Key Decisions and Resolutions Explained - Kalkine Media](https://news.google.com/rss/articles/CBMiywFBVV95cUxOTHIwako1N2hlbkt6M1liTWFLdXN5SUY1ZUFLLTVRS24tQzZ5MVJlLWo1LU1YeGF6WkFWYjBTY2JTRnpzZU8xUlZlbGp4YXFFbVAweHh2UmU1LW52VGdXY2tic3dQN1QzaGR6NTVNX2pXd0tNLWhEN1NpRkFSV1g3Y1dCMFlRaXA2YVBrRi03N2o1MVlEV0Q0alZ0WVB1di13WjZtUnhTNE9wV1pxamJmS0lvOXhJcl9WU2FvMjFNdEdJZFpVVmdKcUIxSQ?oc=5) - Kalkine Media
-- [deals] [PTC Industries Secures Indian Air Force Order for 1,000 kg Aerial Bomb Prototype Development - Kalkine Media](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWjJfVXhIbFIxbnFhTm01d1JoTEVvZEZGdEp4Z3JhRVJPOXoxS1pWVG9TLTFhaUdLRXFIWm5JYTl3WjhESl81OGFfOUY0dGlGYi1uWks2YS1ubDZnQWc5cTlNUjhwcGxqOUNkT0VHVmhVdDRZRkptNTdWb0JWQW51ZzVFWmttRXUwMjR5QzlnTWRlSmZNTUgtTkt2ZmtEbVdVX2N6MG5zUDNtX2RpMHVBZUV2aUZQdEtyMHlodHBCVVFkQmNHUFlsRzdKZ001cDB6aXN0Yw?oc=5) - Kalkine Media
-- [management_regulatory] [PDS Limited (NSE:PDSL) Reopens SEBI Special Window for Physical Share Transfer and Dematerialisation - Kalkine Media](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNT1JGeXQtQVZDdXZlYVhwaUdGaTRqWi1sVkhqbGVVTjQwRUhnWnpvLVJhSGVYM3Jlb0xNN01PVDc3ajZmSF9MNUkxOGZVeXp3Zk9mcW1HMGk0eUZNZ3pjTkFXM1lMakpWZHhrYjkyLTlFb2JYLUJfMEkwa1I1cVgwODRyb2RHZkszM1FQZ1JqX0FJMC1LNnp6SlI0MGU0aFRlVXp2dVNCVndtcmYtSGd5WjFuUDU2SlRkVGV5eFk1NC1wRThNN01DdmFVVHhZNXVEanZ2UHZQYnBFQUl3?oc=5) - Kalkine Media
+## New headlines this run (2)
+- [general] [SML Mahindra (NSE:SMLMAH) Announces Rights Issue Allotment Details - Kalkine Media](https://news.google.com/rss/articles/CBMirwFBVV95cUxOV0FNX3FtQ2RCZHM3clNRUU04MHQzc2IydFNmNTFlMUJsaUt2NWlXc2F2LXV4YWVjU19aeDJrR3EzS29rX180OGVkZGZPX2FRWUNVNDVpd3lqNXRKbXlNb1pzQjZOekxMZXNCZGZ1bFF2M1EzckItRHIxa1puTUZmVmZmM3dIaTRHdy1TLUQzMVpNSGp0bHdIV0M4cGtFRnhoT0Y0ZlJzRmRUanZsWVdZ?oc=5) - Kalkine Media
+- [general] [HFCL Schedules Two-Day Institutional Investor Plant Visits in Hosur and Hyderabad - Kalkine Media](https://news.google.com/rss/articles/CBMixwFBVV95cUxNd2N1RmdwYVZpRGFaVWxBUk5oVjZvNGp2bUV5andKeUZpVGQ2Q3hmOGw4NF9hbmRoM1UyZ2hXYmF0RTFzcUpNYlYtT0tsaUlHcWxWV01CaXVBU2JKT01rdVBUcENUUnNHRElzc0FTLWxvVWdtem44MVc0NXN1TGVLT0hIRWVIaXZsRldxMlRaT2d5a3ZRZlg1Zm9RWlV4LUtYM3hDRXFXVGVvNHdIMXI1S2ZqV2pDZW91aEx1Zi15TFFGeWl1bkYw?oc=5) - Kalkine Media
 
 _Automated research, not financial advice._
