@@ -1,4 +1,4 @@
-# HCL Technologies Limited (HCLTECH) - 14 Dec 2026, 17:00 IST
+# HCL Technologies Limited (HCLTECH) - 14 Dec 2026, 20:56 IST
 **Why it is on the watchlist:** Score 7.4: 3M +23%, 6M +40%, fundamentals +2, news +1
 
 ## Signal: **BUY**
@@ -9,7 +9,7 @@ Score +7.5 (technical +3, fundamental +2, news +1 x1.5, institutional/market +1)
 **Trend:** price above 200-DMA; 52W range Rs1015-1665
 
 ## Institutional & market signals
-_Market:_ Nifty 25932 (3M +10.5%) | India VIX 15.0 | FII net last 5 sessions Rs-1,593 cr, DII Rs22,786 cr
+_Market:_ Nifty 25932 (3M +10.5%) | India VIX 15.0 | FII net last 5 sessions Rs-535 cr, DII Rs20,254 cr
 **Relative strength vs Nifty (3M):** +16.7 pts
 **Ownership:** insiders 62.8%, institutions 28.1%
 **Promoter holding:** 60.88% (+0.07 pts since Dec 2025)
@@ -27,6 +27,6 @@ HCL Technologies Limited provides IT and business services, engineering, researc
 **Valuation:** PE 22.50333 | P/B 5.4966474 | ROE 0.24648 | D/E 7.905 | Analyst target 1306.7693
 
 ## New headlines this run (1)
-- [management_regulatory] [Skipper Limited Appoints Sushil Kumar Beriwal as CEO of Infra Division Effective December 14, 2026 - Kalkine Media](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVF9ZQzBBd3hmdHc4MHJIQ1k2dWd2RVFCZzlCYVgtSkRvUERIUWlLWktXdENkUlhSbXkyU1Ryd2EwcERXTDgzZ2gzc25rTW96cWZabWtIRGlPSDkwdVJKSGlLMGtNUDRVbFZaYXk5ekliWXh5aUVUNXhOX3VQY1BTTEtQUk1ESGthWF9OY0FpLThTR2N2SDYwS052TExCcTJDQ19IbGVWZkJYMzlFci1OOFBmOTdYTnhFQ2ZSZTFHNUU0NmNXd2s3R1p3NzRaV0VhcEZDZnNDQ3R1Y2My?oc=5) - Kalkine Media
+- [general] [Global Managed Infrastructure Services Market to Reach USD 129.5 Billion by 2033 at 8.5% CAGR | Metastat Insights - openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxQQUNSM1JweGdTajI4UDl2ZVNJN1M2cWk1QlFVRVg4SV9fWlZyQU80aEp6ckt1VFhvbGlSR1AycDRMUU5NMWU4NkdUMXVSUWpjMkpLdngxYkh5UVFNdWQzU3hYOU0xMDVYV3lhZlVIWmNLeUhObnprcDkwRUMtTE83S3RZTDMtcS1ZbEFkRmhadXlqQlJiSFUteFhB?oc=5) - openPR.com
 
 _Automated research, not financial advice._
