@@ -1,4 +1,4 @@
-# Multi Commodity Exchange of India Limited (MCX) - 13 Dec 2026, 20:12 IST
+# Multi Commodity Exchange of India Limited (MCX) - 14 Dec 2026, 08:45 IST
 **Why it is on the watchlist:** Score 6.9: 3M +23%, 6M +50%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -25,8 +25,7 @@ Multi Commodity Exchange of India Limited, a commodity derivatives exchange, pro
 **Management:** Ms. Praveena  Rai - MD, CEO & Director; Mr. Chandresh  Shah - Chief Financial Officer; Mr. Sunil Gianchand Batra - Chief Technology Officer; Mr. Manoj  Jain - Executive Director of Regulatory, Compliance, Risk Management & Investor Grievances & Director; Ms. Kavita  Shrivastav - Chief Human Resources Officer; Mr. Dalvani Ganapathi Praveen - Chief Risk Officer
 **Valuation:** PE 70.83836 | P/B 21.005438 | ROE 0.44389 | D/E 0.182 | Analyst target 3950.0
 
-## New headlines this run (2)
-- [deals] [Multi Commodity Exchange of India (NSEI:MCX) Stock Price - Simply Wall St](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1mbW5DTzVVOXkxaDVtWE9lOEhrRUZJUjhsZGJHZkRfa3hEdy1jU01TTEp4TWQtRFFmWWFkcVQwNmNlSDFGTUlVTkt0X3g?oc=5) - Simply Wall St
-- [deals] [Multi Commodity Exchange Of India Stock Price Forecast. Should You Buy MCX.NS? - StockInvest.us](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBoRlFtdUloYWc0TjBoMVdrMHpEdUt4Z29NT0RPcHZ0SlJsQldFVDBqcHk1cHdzMFhjMHp6U19VNlROSi1CckxEQkpGOA?oc=5) - StockInvest.us
+## New headlines this run (1)
+- [deals] [National Securities Depository Limited (NSDL.BO) company profile and facts - Yahoo Finance - Yahoo Finance Singapore](https://news.google.com/rss/articles/CBMiYEFVX3lxTE91bFRIN0VENmkzNEdVQncweU40WV9PMFlVMks5MnprMVh3UDBFSUd2VE5IakZVclg4T2VvMVlsTENQQVl6aEFSMDVDN25EcDFLbHQ5WFlNYXBGVTlRY1RjaQ?oc=5) - Yahoo Finance Singapore
 
 _Automated research, not financial advice._
