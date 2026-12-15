@@ -1,16 +1,16 @@
-# Billionbrains Garage Ventures Limited (GROWW) - 15 Dec 2026, 08:43 IST
+# Billionbrains Garage Ventures Limited (GROWW) - 15 Dec 2026, 10:42 IST
 **Why it is on the watchlist:** Score 6.7: 3M +20%, 6M +22%, fundamentals +3, news +0
 
 ## Signal: **BUY**
 Score +7.0 (technical +3, fundamental +3, news +0 x1.5, institutional/market +1)  Confidence: low (no AI analysis)
 
-**Price:** Rs233.9  | 1M +4.0% | 3M +19.4% | 1Y +54.7% | 3Y +69.9%
-**Yearly returns:** {'year_-1_to_-0': 54.7}  | Max drawdown 3Y -24% | RSI 73
+**Price:** Rs233.29  | 1M +3.7% | 3M +16.5% | 1Y +53.8% | 3Y +69.4%
+**Yearly returns:** {'year_-1_to_-0': 53.8}  | Max drawdown 3Y -24% | RSI 71
 **Trend:** price above 200-DMA; 52W range Rs143-241
 
 ## Institutional & market signals
-_Market:_ Nifty 25932 (3M +10.5%) | India VIX 15.0 | FII net last 5 sessions Rs-535 cr, DII Rs20,254 cr
-**Relative strength vs Nifty (3M):** +9.0 pts
+_Market:_ Nifty 25863 (3M +10.5%) | India VIX 14.9 | FII net last 5 sessions Rs-535 cr, DII Rs20,254 cr
+**Relative strength vs Nifty (3M):** +6.0 pts
 **Ownership:** insiders 41.1%, institutions 44.4%
 **Promoter holding:** 27.13% (-0.68 pts since Dec 2025)
 - Filing (04-Dec-2026 12:27:08): ESOP/ESOS/ESPS - Billionbrains Garage Ventures Limited has informed the Exchange regarding Grant of 52295  Options under Billionbrains Garage Ventures Limited Employee Stock Opt
@@ -23,7 +23,7 @@ _Market:_ Nifty 25932 (3M +10.5%) | India VIX 15.0 | FII net last 5 sessions Rs-
 Billionbrains Garage Ventures Limited develops a direct-to-customer digital investment platform that provides wealth creation opportunities through multiple financial products and services in India. Its platform Groww, allows users to invest in and trade stocks, including cash, intraday, and IPO; equity and commodity derivatives; bonds; mutual funds; margin trading facility; exchange traded funds; personal loans, loan against securities; and other products. The company also offers Groww Lite, a secure, lightweight, web-based trading platform accessible on both desktop and mobile browsers; as well as Groww Charts, a mobile charting platform that helps users trade smarter. In addition, it provides content, such as financial literacy resources, news, and information through Groww Digest, blogs and newsletters. Billionbrains Garage Ventures Limited was founded in 2016 and is based in Bengaluru, India.
 
 **Management:** Mr. Lalit  Keshre - CEO & Whole Time Director; Mr. Ishan  Bansal - CFO & Whole-Time Director; Mr. Harsh  Jain - COO & Whole-Time Director; Mr. Neeraj  Singh - CTO & Whole-Time Director; Kunalraj Singh Chhabra - Head of Investor Relations; Mr. Ashutosh Ashok Naik - Chief Compliance Officer
-**Valuation:** PE 55.165096 | P/B 12.54021 | ROE 0.28331 | D/E 0.661 | Analyst target 238.33333
+**Valuation:** PE 54.507004 | P/B 12.507505 | ROE 0.28331 | D/E 0.661 | Analyst target 238.33333
 
 ## New headlines this run (0)
 
