@@ -1,4 +1,4 @@
-# Tech Mahindra Limited (TECHM) - 15 Dec 2026, 16:36 IST
+# Tech Mahindra Limited (TECHM) - 15 Dec 2026, 20:40 IST
 **Why it is on the watchlist:** Score 6.8: 3M +23%, 6M +33%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -9,7 +9,7 @@ Score +7.0 (technical +3, fundamental +3, news +0 x1.5, institutional/market +1)
 **Trend:** price above 200-DMA; 52W range Rs644-963
 
 ## Institutional & market signals
-_Market:_ Nifty 25901 (3M +10.7%) | India VIX 14.2 | FII net last 5 sessions Rs-535 cr, DII Rs20,254 cr
+_Market:_ Nifty 25901 (3M +10.7%) | India VIX 14.2 | FII net last 5 sessions Rs10,764 cr, DII Rs2,899 cr
 **Relative strength vs Nifty (3M):** +14.7 pts
 **Ownership:** insiders 37.3%, institutions 42.3%
 **Promoter holding:** 34.95% (-0.02 pts since Mar 2026)
@@ -26,6 +26,8 @@ Tech Mahindra Limited provides information technology services and solutions in 
 **Management:** Mr. Mohit  Joshi - CEO, MD & Director; Mr. Rohit  Anand - Chief Financial Officer; Mr. Atul  Soneja - Chief Operating Officer; Ms. Ruchie  Khanna - Company Secretary & Compliance Officer; Ms. Pallavi  Katiyar - Chief Information Officer; Kaustubh  Vaidya C.F.A. - Head of Investor Relations
 **Valuation:** PE 30.954458 | P/B 5.7230644 | ROE 0.19186 | D/E 7.249 | Analyst target 932.70514
 
-## New headlines this run (0)
+## New headlines this run (2)
+- [general] [India stocks, rupee, swaps, call at close - marketscreener.com](https://news.google.com/rss/articles/CBMilgFBVV95cUxPc3VFcUlBd3NnUWZVRmtENXptenJKQUR4eXJTaXVKQVhlNl95X2hLblZCSWFHT3ZaLWw1d3MxMG9PcmV5bGFENHduOWlXRUl0S0FYZ1ZrSk83WnE0Tk5YakxzUWVHM0ZDRGFqQ01aNXlHUTNHOWF6V3EwUFlpSGpJbVl4SXZPc29MZFBsODAza2tWNUJmNWc?oc=5) - marketscreener.com
+- [general] [Infosys Limited (INFY.NS) stock price, news, quote and history - Yahoo Finance Singapore](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfLWo5cnFUclhnTHhFUkYwSms4ck5rVEZDSmY2SFJpVHZoRjhnWGxfOG9HOE5nRVhZNWxTbkxyZVFsX2M4MFE0SkRWNDBycUlGM0g1RGJR?oc=5) - Yahoo Finance Singapore
 
 _Automated research, not financial advice._

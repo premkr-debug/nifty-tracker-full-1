@@ -1,4 +1,4 @@
-# HCL Technologies Limited (HCLTECH) - 15 Dec 2026, 16:36 IST
+# HCL Technologies Limited (HCLTECH) - 15 Dec 2026, 20:40 IST
 **Why it is on the watchlist:** Score 7.4: 3M +23%, 6M +40%, fundamentals +2, news +1
 
 ## Signal: **BUY**
@@ -9,7 +9,7 @@ Score +6.0 (technical +3, fundamental +2, news +0 x1.5, institutional/market +1)
 **Trend:** price above 200-DMA; 52W range Rs1015-1665
 
 ## Institutional & market signals
-_Market:_ Nifty 25901 (3M +10.7%) | India VIX 14.2 | FII net last 5 sessions Rs-535 cr, DII Rs20,254 cr
+_Market:_ Nifty 25901 (3M +10.7%) | India VIX 14.2 | FII net last 5 sessions Rs10,764 cr, DII Rs2,899 cr
 **Relative strength vs Nifty (3M):** +17.2 pts
 **Ownership:** insiders 62.8%, institutions 28.0%
 **Promoter holding:** 60.88% (+0.07 pts since Dec 2025)
@@ -26,9 +26,7 @@ HCL Technologies Limited provides IT and business services, engineering, researc
 **Management:** Mr. ChinnaSwamy  VijayaKumar - CEO, MD & Director; Mr. Shiv  Nadar - Founder, Chairman Emeritus & Strategic Advisor to the Board; Mr. Shiv Kumar Walia - Chief Financial Officer; Mr. Vijay Anand Guntur M.B.A., M.Sc. - CTO & Head of Ecosystems; Mr. Avishek  Chattopadhyay - Chief Information Officer; Mr. Ashutosh  Kaushik - Senior Vice President of Global Administration
 **Valuation:** PE 22.618732 | P/B 5.524835 | ROE 0.24648 | D/E 7.905 | Analyst target 1306.7693
 
-## New headlines this run (3)
-- [general] [HCL Technologies HCLTECH B.Tech BITS Pilani TechBee Program - Kalkine India](https://news.google.com/rss/articles/CBMixwFBVV95cUxOOXUyUmM0bl9LNWRMYkhMYjNjTWpsbXh6TUtKT3RORmxNMzBEWDgtQkpsX2FvOF9PUHlEbWVuSjA5eEc3SWx3YVBDbmkyNVk1aU84SURRdkZ1SXM1TnJvZzhVME5rSFJEWDN0RzVNbjdqZ1d1RFRLdmlEX29ueENtUlpKcDdWWlV6elNIbWs3UWsyOVh0MU5lT0tVY0VTVGVPaG9NUkw0RFpjM2JyektqVzJxcWRTZFdPM05NUkpKMGh3QllQbkg4?oc=5) - Kalkine India
-- [general] [HCLTech and BITS Pilani WILP deepen partnership to offer higher education programs for HCLTech’s TechBee early career initiative | EquityBulls - Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE5zQzBvNU5QUnpxQno2WFJzT1ZHY0I5eUZBWm5ES0M5NDZycFQ1ald4M3Zjanp2SnE4RVFB?oc=5) - Howl.Link
-- [deals] [HCL Technologies partners with BITS Pilani to enhance education for TechBee initiative - Business Upturn](https://news.google.com/rss/articles/CBMixgFBVV95cUxQbEJWUkc5ME16NlVaN29jdk9vMlNqS1JsdG5HRXVyTlpHVFFwcnVkMWJMcHRIMHd3cXRVX1djejZ6dDVSTEN2YlQ4OUNNdjBJeUJFd1NzVVFtMmZtdjJzWnNuVXFnVzh1MHh1dnpJdmpLcXA2bG1NWXgtZ0Q2djJLOUdwSGV6QllSUnk4dkoxUm02WFVCRWxpUzlBM2NaZGxEQl9FMGN5SnBiMVdNQmJ3UjRjVnZmZHBWSUJmcXdtaXRkV0d1R2c?oc=5) - Business Upturn
+## New headlines this run (1)
+- [general] [Infosys Limited (INFY.NS) stock price, news, quote and history - Yahoo Finance Singapore](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfLWo5cnFUclhnTHhFUkYwSms4ck5rVEZDSmY2SFJpVHZoRjhnWGxfOG9HOE5nRVhZNWxTbkxyZVFsX2M4MFE0SkRWNDBycUlGM0g1RGJR?oc=5) - Yahoo Finance Singapore
 
 _Automated research, not financial advice._
