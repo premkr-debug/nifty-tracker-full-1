@@ -1,4 +1,4 @@
-# HCL Technologies Limited (HCLTECH) - 14 Dec 2026, 20:56 IST
+# HCL Technologies Limited (HCLTECH) - 15 Dec 2026, 08:43 IST
 **Why it is on the watchlist:** Score 7.4: 3M +23%, 6M +40%, fundamentals +2, news +1
 
 ## Signal: **BUY**
@@ -26,7 +26,12 @@ HCL Technologies Limited provides IT and business services, engineering, researc
 **Management:** Mr. ChinnaSwamy  VijayaKumar - CEO, MD & Director; Mr. Shiv  Nadar - Founder, Chairman Emeritus & Strategic Advisor to the Board; Mr. Shiv Kumar Walia - Chief Financial Officer; Mr. Vijay Anand Guntur M.B.A., M.Sc. - CTO & Head of Ecosystems; Mr. Avishek  Chattopadhyay - Chief Information Officer; Mr. Ashutosh  Kaushik - Senior Vice President of Global Administration
 **Valuation:** PE 22.50333 | P/B 5.4966474 | ROE 0.24648 | D/E 7.905 | Analyst target 1306.7693
 
-## New headlines this run (1)
-- [general] [Global Managed Infrastructure Services Market to Reach USD 129.5 Billion by 2033 at 8.5% CAGR | Metastat Insights - openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxQQUNSM1JweGdTajI4UDl2ZVNJN1M2cWk1QlFVRVg4SV9fWlZyQU80aEp6ckt1VFhvbGlSR1AycDRMUU5NMWU4NkdUMXVSUWpjMkpLdngxYkh5UVFNdWQzU3hYOU0xMDVYV3lhZlVIWmNLeUhObnprcDkwRUMtTE83S3RZTDMtcS1ZbEFkRmhadXlqQlJiSFUteFhB?oc=5) - openPR.com
+## New headlines this run (6)
+- [general] [Aerospace Digital Thread Market Vantage Matrix 2026 - Platform Leadership, Lifecycle Integration and AI Innovation - SNS Insider](https://news.google.com/rss/articles/CBMihgFBVV95cUxNSDkxd3RPSktSR3J4TlkxeVludVlLQTJITzNpdVMzNjdSZHZwam5GYzd1X2JTdWdIWmxvaHF2alNZT2FYYnlVM1FJRkJWVUhKNHN5VjF2SjVoWE1IREt5c0J2eWMyOUpkQ0FMQkwxTnVGenFrX2pyQ0JNbHhra1gyeFh0Wkd5QQ?oc=5) - SNS Insider
+- [general] [Tata Consultancy Services Limited (TCS.NS) stock price, news, quote and history - Yahoo Finance Australia](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWdmdOZjZMMXdyaFpFaVUwSzlid08zSng2ZzZZNnA3eG1LS2xpQnF6anhfbDhiaUFjZ2VMZ3dldnRGSUlONGN2SUtENk9nQ2E5TDhseA?oc=5) - Yahoo Finance Australia
+- [products] [ACME Solar (NSE:ACMESOLAR) Expands BESS Capacity at Rajasthan FDRE Project: Latest Commissioning Update - Kalkine Media](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQUlQTlk0dG9IemdRTkFDM0hIWE9XWG5KbkMyRXlUNE1jZ1BUcGJfRC1KdDJmZURtemx0RVhEWU9IZDN6T25vbHJPOE1IUUhCVXZWck5zdTUxY3NvdlNsbkpCS0ZjRFdSc2JCZlVtREJsQ2dXb0FXMUtDN2VHUE5DTXdDT2FkaDRPMWhZUUI4WkY3b3ByamQ4N1R6X2NWMzREWEkxdmd4LVRBcWVxeExPMUdzV2p4WHpXS0dSTUZ2TkpQcGxrNDZlR2FkUG9ocEZmYnBmdzQ5UG1URUYzMEI4?oc=5) - Kalkine Media
+- [management_regulatory] [SEBI Grants Listing Exemption to Tieramet Limited Under Composite Scheme: Bhagyanagar India (NSE:BHAGYANGR) Update - Kalkine Media](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPV3BfcHMtZG95NmY2VWdjNXF2MWF5WmF3aFlJSi1DbjZadDJ0MmlXNTRYc1QyeFM5OHNtdjNqckozLVJJTDBBbnBhc2dteFJoRTZWVzVzLWlBbWRwYlFsNG5TTmZtUXZJc0NOQkdjLU40Tzh2SXVqVVpMYl93VVdWQlNrNzMwVGdrWjdLeFdhbTFNYmFiOXVVbmhCUVBSZkpPR1FsczdmLWp2ek1SZHltS0Ewcml6YnI3YU9zMEZTM3dWN3BxcU9jcEZ5eG9tRE96a283U28yWGN5cWRIbzZ1aFNMWHVudGl0TDJmRHFB?oc=5) - Kalkine Media
+- [results] [KCP Limited (NSE:KCP) Reports H1 FY27 Financial Results and CFO Resignation Announcement - Kalkine Media](https://news.google.com/rss/articles/CBMizAFBVV95cUxNcUl3cURIbEJ5aHpvdmtzWUxTeWY1SnhPZUJWMkJYcldtcXJmVGo5bnYyY1ZvMGY5Z0pWVHI0N1BENjlHdTg2LXFlU0NoTUxvRnlCZVRjVHUyTHRQa19aTEhaQ2RxRTRGbVZYTzRaTmtCd3ZKNVAyMmREMllIYTZWSkEwRllQWXhDM3VlRTByZTdBNzVtRS1MR214NnN3RWhMT3Y4SEhnWWtLUV9Hc29zZTZVbDlvcW5jbUZGRUE0Tkk5a2tPVUlFNGF1STE?oc=5) - Kalkine Media
+- [results] [Sun Pharmaceutical Industries Limited (SUNPHARMA.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0SFg1cUYzVVBWT19FYVBESDBQTkc1UmdzZkhjeDlFUkRZV0ZRYWpHc2hsQ20xdzhyZjBFY0pxRHZJckN2ckxJMUxfZ1JPdHR4R1l0TFJ6N1I3SHhm?oc=5) - Yahoo! Finance Canada
 
 _Automated research, not financial advice._
