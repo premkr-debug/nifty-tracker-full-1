@@ -1,16 +1,16 @@
-# HCL Technologies Limited (HCLTECH) - 15 Dec 2026, 20:40 IST
+# HCL Technologies Limited (HCLTECH) - 16 Dec 2026, 07:50 IST
 **Why it is on the watchlist:** Score 7.4: 3M +23%, 6M +40%, fundamentals +2, news +1
 
-## Signal: **BUY**
-Score +6.0 (technical +3, fundamental +2, news +0 x1.5, institutional/market +1)  Confidence: low (no AI analysis)
+## Signal: **HOLD**
+Score +1.5 (technical -3, fundamental +3, news +1 x1.5, institutional/market +0)  Confidence: low (no AI analysis)
 
-**Price:** Rs1528.8  | 1M +10.4% | 3M +27.9% | 1Y -5.3% | 3Y +14.3%
-**Yearly returns:** {'year_-1_to_-0': -5.3, 'year_-2_to_-1': -7.6}  | Max drawdown 3Y -45% | RSI 64
-**Trend:** price above 200-DMA; 52W range Rs1015-1665
+**Price:** Rsnan  | 1M +nan% | 3M +nan% | 1Y +nan% | 3Y +nan%
+**Yearly returns:** {'year_-1_to_-0': nan, 'year_-2_to_-1': -7.6}  | Max drawdown 3Y -45% | RSI nan
+**Trend:** price below 200-DMA; 52W range Rs1015-1665
 
 ## Institutional & market signals
-_Market:_ Nifty 25901 (3M +10.7%) | India VIX 14.2 | FII net last 5 sessions Rs10,764 cr, DII Rs2,899 cr
-**Relative strength vs Nifty (3M):** +17.2 pts
+_Market:_ Nifty 25932 (3M +10.5%) | India VIX 15.0 | FII net last 5 sessions Rs10,764 cr, DII Rs2,899 cr
+**Relative strength vs Nifty (3M):** +nan pts
 **Ownership:** insiders 62.8%, institutions 28.0%
 **Promoter holding:** 60.88% (+0.07 pts since Dec 2025)
 - Filing (15-Dec-2026 14:04:53): Updates - HCL Technologies Limited has informed the Exchange regarding Release    HCLTech and BITS Pilani WILP deepen partnership to offer higher education programs for H
@@ -26,7 +26,10 @@ HCL Technologies Limited provides IT and business services, engineering, researc
 **Management:** Mr. ChinnaSwamy  VijayaKumar - CEO, MD & Director; Mr. Shiv  Nadar - Founder, Chairman Emeritus & Strategic Advisor to the Board; Mr. Shiv Kumar Walia - Chief Financial Officer; Mr. Vijay Anand Guntur M.B.A., M.Sc. - CTO & Head of Ecosystems; Mr. Avishek  Chattopadhyay - Chief Information Officer; Mr. Ashutosh  Kaushik - Senior Vice President of Global Administration
 **Valuation:** PE 22.618732 | P/B 5.524835 | ROE 0.24648 | D/E 7.905 | Analyst target 1306.7693
 
-## New headlines this run (1)
-- [general] [Infosys Limited (INFY.NS) stock price, news, quote and history - Yahoo Finance Singapore](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfLWo5cnFUclhnTHhFUkYwSms4ck5rVEZDSmY2SFJpVHZoRjhnWGxfOG9HOE5nRVhZNWxTbkxyZVFsX2M4MFE0SkRWNDBycUlGM0g1RGJR?oc=5) - Yahoo Finance Singapore
+## New headlines this run (4)
+- [general] [Tata Consultancy Services Limited (TCS.NS) stock price, news, quote and history - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZM0ZGSE1yV0ZoNjVJTXJQbGt6NzJmQ2ZndVJJcEItdEZ5cGpOTWx4WVNyZlpqNGQ2cmNfNkhldHNrSWduZ1AtdEVvcEZ2SU9xbnlocQ?oc=5) - Yahoo Finance UK
+- [products] [Fineotex Chemical (NSE:FCL): CrudeChem Technologies Expands Collaboration with Baker Hughes into New Specialty Chemical Segments - Kalkine Media](https://news.google.com/rss/articles/CBMigAJBVV95cUxQeW4zeXdTTk4zSkpqWmZTWFZBM0UyUXVyY3RfaHpzQzhValZ5Rkt6Qy1GSUo4cEExVE5taHB5RmgzTGxwdVBPN0NVdTdxQTEtQmd1V2hRNjB6c0JjdTF0NzlIN3pFSlY1SktBR0s1cmFKcHNUYlFhX2dUVHNuUnkxc1FackhZUGVpaXBfMnotd3N1ZklwZG9HQVRiY1Nkb1FBdlh4dzNSMDhQM1RxM0luX3Y3ckh1ZllpeVpNUS1DYTRyRWlUd0h4TkozOGlHdlFoRHhORWJiY0M0N0R1RDcxVTZXd3dRLUFnMUw3alBvSWl1endjQWhuU3JWbW54aS1J?oc=5) - Kalkine Media
+- [results] [Tata Consultancy Services Limited (TCS.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BSy16NndZSGpmME05RXVyV2lZLTVNYjAwZUpqWkFkemk3bWdJUGM1STlteGM0Z2tfc2pzMjR5SGR3eVRZRm5XNzhoNUdyWWxYSHhnVw?oc=5) - Yahoo! Finance Canada
+- [results] [Infosys Limited (INFY) stock price, news, quote and history - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBROWo5dURCUW84aUNVY0VxNl9ZSXFVSVBibGlTQ1ZmN19WX2xiTnJvSUxNbnJBVWdQQ2dXcWRtWEZWaGptY0tRWUxJRFpNaF8zUkE?oc=5) - Yahoo Finance UK
 
 _Automated research, not financial advice._
