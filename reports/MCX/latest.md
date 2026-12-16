@@ -1,4 +1,4 @@
-# Multi Commodity Exchange of India Limited (MCX) - 16 Dec 2026, 15:50 IST
+# Multi Commodity Exchange of India Limited (MCX) - 16 Dec 2026, 19:47 IST
 **Why it is on the watchlist:** Score 6.9: 3M +23%, 6M +50%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -9,8 +9,8 @@ Score +7.0 (technical +3, fundamental +3, news +0 x1.5, institutional/market +1)
 **Trend:** price above 200-DMA; 52W range Rs1968-4147
 
 ## Institutional & market signals
-_Market:_ Nifty 25667 (3M +9.7%) | India VIX 14.6 | FII net last 5 sessions Rs10,764 cr, DII Rs2,899 cr
-**Relative strength vs Nifty (3M):** +14.9 pts
+_Market:_ Nifty 25667 (3M +11.0%) | India VIX 14.6 | FII net last 5 sessions Rs9,336 cr, DII Rs3,127 cr
+**Relative strength vs Nifty (3M):** +13.6 pts
 **Ownership:** insiders 15.0%, institutions 56.8%
 **Promoter holding:** 0.00% (+0.00 pts since Mar 2018)
 - Filing (30-Jun-2016 12:06:00): News Verification - The Exchange has sought clarification from Multi Commodity Exchange of India Limited, with respect to recent news item captioned "CME Group may pick up stake in

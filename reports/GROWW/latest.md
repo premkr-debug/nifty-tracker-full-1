@@ -1,4 +1,4 @@
-# Billionbrains Garage Ventures Limited (GROWW) - 16 Dec 2026, 15:50 IST
+# Billionbrains Garage Ventures Limited (GROWW) - 16 Dec 2026, 19:47 IST
 **Why it is on the watchlist:** Score 6.7: 3M +20%, 6M +22%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -9,8 +9,8 @@ Score +7.0 (technical +3, fundamental +3, news +0 x1.5, institutional/market +1)
 **Trend:** price above 200-DMA; 52W range Rs143-241
 
 ## Institutional & market signals
-_Market:_ Nifty 25667 (3M +9.7%) | India VIX 14.6 | FII net last 5 sessions Rs10,764 cr, DII Rs2,899 cr
-**Relative strength vs Nifty (3M):** +9.6 pts
+_Market:_ Nifty 25667 (3M +11.0%) | India VIX 14.6 | FII net last 5 sessions Rs9,336 cr, DII Rs3,127 cr
+**Relative strength vs Nifty (3M):** +8.3 pts
 **Ownership:** insiders 41.1%, institutions 45.4%
 **Promoter holding:** 27.13% (-0.68 pts since Dec 2025)
 - Filing (15-Dec-2026 20:22:07): Acquisition - Billionbrains Garage Ventures Limited has informed the Exchange about Acquisition of further shares by Groww Invest Tech Private Limited, a wholly owned subsidi
@@ -25,7 +25,6 @@ Billionbrains Garage Ventures Limited develops a direct-to-customer digital inve
 **Management:** Mr. Lalit  Keshre - CEO & Whole Time Director; Mr. Ishan  Bansal - CFO & Whole-Time Director; Mr. Harsh  Jain - COO & Whole-Time Director; Mr. Neeraj  Singh - CTO & Whole-Time Director; Kunalraj Singh Chhabra - Head of Investor Relations; Mr. Ashutosh Ashok Naik - Chief Compliance Officer
 **Valuation:** PE 55.079437 | P/B 12.638859 | ROE 0.28331 | D/E 0.661 | Analyst target 238.33333
 
-## New headlines this run (1)
-- [general] [Ashiana Ispat operations suspended; Rs 14.32 crore NPA loans - Multibagg AI](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWlphZmZfMExnQWM3MHlYMEtkVVFMRGJfekc3YjQxR0YzaDYxTm9VaFRCQ0dhTWE4TlREb1Z6bWFCMHdubklCck5RX2w2YVJQdjdxT0RvcTZWUTVnOEVPdllmR01ZYTZmWkdHM3E1c3lTWnVTSUNFWFdNRUdpSzA2cGhUSjJpcnhSOE5JTjg0amtMM2M3R0F6YXU2QkF4UFJzTzhEUlVFM24?oc=5) - Multibagg AI
+## New headlines this run (0)
 
 _Automated research, not financial advice._

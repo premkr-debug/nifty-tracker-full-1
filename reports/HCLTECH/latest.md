@@ -1,4 +1,4 @@
-# HCL Technologies Limited (HCLTECH) - 16 Dec 2026, 15:50 IST
+# HCL Technologies Limited (HCLTECH) - 16 Dec 2026, 19:47 IST
 **Why it is on the watchlist:** Score 7.4: 3M +23%, 6M +40%, fundamentals +2, news +1
 
 ## Signal: **BUY**
@@ -9,8 +9,8 @@ Score +7.5 (technical +3, fundamental +2, news +1 x1.5, institutional/market +1)
 **Trend:** price above 200-DMA; 52W range Rs1015-1665
 
 ## Institutional & market signals
-_Market:_ Nifty 25667 (3M +9.7%) | India VIX 14.6 | FII net last 5 sessions Rs10,764 cr, DII Rs2,899 cr
-**Relative strength vs Nifty (3M):** +8.0 pts
+_Market:_ Nifty 25667 (3M +11.0%) | India VIX 14.6 | FII net last 5 sessions Rs9,336 cr, DII Rs3,127 cr
+**Relative strength vs Nifty (3M):** +6.6 pts
 **Ownership:** insiders 62.8%, institutions 28.3%
 **Promoter holding:** 60.88% (+0.07 pts since Dec 2025)
 - Filing (15-Dec-2026 14:04:53): Updates - HCL Technologies Limited has informed the Exchange regarding Release    HCLTech and BITS Pilani WILP deepen partnership to offer higher education programs for H
@@ -26,6 +26,8 @@ HCL Technologies Limited provides IT and business services, engineering, researc
 **Management:** Mr. ChinnaSwamy  VijayaKumar - CEO, MD & Director; Mr. Shiv  Nadar - Founder, Chairman Emeritus & Strategic Advisor to the Board; Mr. Shiv Kumar Walia - Chief Financial Officer; Mr. Vijay Anand Guntur M.B.A., M.Sc. - CTO & Head of Ecosystems; Mr. Avishek  Chattopadhyay - Chief Information Officer; Mr. Ashutosh  Kaushik - Senior Vice President of Global Administration
 **Valuation:** PE 21.63042 | P/B 5.2834306 | ROE 0.24648 | D/E 7.905 | Analyst target 1306.7693
 
-## New headlines this run (0)
+## New headlines this run (2)
+- [general] [HCL Technologies Limited (HCLTECH.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiWkFVX3lxTE96THNSRDNGNXYyRlhWbldxMkpoMy1OYmlxakpKRGVJN21VeGVvdnhpUy1XVWd3WGF5NUc0cTVhR0c3UzhZY01xYk9Ua2pheW5IbjlZbnpVS1Jodw?oc=5) - Yahoo! Finance Canada
+- [general] [Tata Consultancy Services Limited (TCS.BO) stock price, news, quote and history - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nbWhGS0pQMTRLajQtckN3RGY3eUowZS1EdlVUWjAyNFRMMjZ2R0dodWg3QTMwZGZwMWhKWWdSU2F2T0VQVFlYRHJHbTBKbzNwMVgwag?oc=5) - Yahoo Finance UK
 
 _Automated research, not financial advice._

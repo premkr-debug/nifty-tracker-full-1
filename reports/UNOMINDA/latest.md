@@ -1,4 +1,4 @@
-# Uno Minda Limited (UNOMINDA) - 16 Dec 2026, 15:50 IST
+# Uno Minda Limited (UNOMINDA) - 16 Dec 2026, 19:47 IST
 **Why it is on the watchlist:** Score 6.7: 3M +14%, 6M +31%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -9,8 +9,8 @@ Score +8.5 (technical +3, fundamental +3, news +1 x1.5, institutional/market +1)
 **Trend:** price above 200-DMA; 52W range Rs1012-1452
 
 ## Institutional & market signals
-_Market:_ Nifty 25667 (3M +9.7%) | India VIX 14.6 | FII net last 5 sessions Rs10,764 cr, DII Rs2,899 cr
-**Relative strength vs Nifty (3M):** +14.6 pts
+_Market:_ Nifty 25667 (3M +11.0%) | India VIX 14.6 | FII net last 5 sessions Rs9,336 cr, DII Rs3,127 cr
+**Relative strength vs Nifty (3M):** +13.2 pts
 **Ownership:** insiders 68.5%, institutions 20.4%
 **Next earnings:** 2027-02-04
 
@@ -20,7 +20,6 @@ Uno Minda Limited, together with its subsidiaries, manufactures and supplies aut
 **Management:** Mr. Ravi  Mehra ACS, FCA - MD & Whole Time Director; Mr. Sunil  Bohra C.A. - Group Chief Financial Officer; Mr. Amit Kumar Jain - Group Chief Technology Officer & CEO - 4W EV; Mr. Parna  Ghosh - Group Chief Information Officer & Data Protection Officer; Ankur  Modi - Head of Treasury, Investor Relations & Corporate Communications; Mr. Tarun Kumar Srivastava - Compliance Officer & Company Secretary
 **Valuation:** PE 62.60208 | P/B 11.182847 | ROE 0.19396 | D/E 37.171 | Analyst target 1436.8948
 
-## New headlines this run (1)
-- [results] [Autoline Industries Limited (AUTOIND.NS) Seasonal returns chart - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiakFVX3lxTFBwRW11elpLSjZJbExkdXlYMXRTNlJENTZhRmJaNjJNWGYzWUUzYXR4V2xzcHlKVG84TEhGTUs5VDFTZExDOW5vN2hlY29fX0dvUlNKWFg3WUR6VUdQTlJIc09faW5WQ2VjaUE?oc=5) - Yahoo Finance UK
+## New headlines this run (0)
 
 _Automated research, not financial advice._
