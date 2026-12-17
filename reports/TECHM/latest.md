@@ -1,16 +1,16 @@
-# Tech Mahindra Limited (TECHM) - 16 Dec 2026, 19:47 IST
+# Tech Mahindra Limited (TECHM) - 17 Dec 2026, 07:46 IST
 **Why it is on the watchlist:** Score 6.8: 3M +23%, 6M +33%, fundamentals +3, news +0
 
-## Signal: **BUY**
-Score +7.0 (technical +3, fundamental +3, news +0 x1.5, institutional/market +1)  Confidence: low (no AI analysis)
+## Signal: **HOLD**
+Score +0.0 (technical -3, fundamental +3, news +0 x1.5, institutional/market +0)  Confidence: low (no AI analysis)
 
-**Price:** Rs945.0  | 1M +7.3% | 3M +20.9% | 1Y +25.2% | 3Y +61.3%
-**Yearly returns:** {'year_-1_to_-0': 25.2, 'year_-2_to_-1': -6.9}  | Max drawdown 3Y -29% | RSI 54
-**Trend:** price above 200-DMA; 52W range Rs644-963
+**Price:** Rsnan  | 1M +nan% | 3M +nan% | 1Y +nan% | 3Y +nan%
+**Yearly returns:** {'year_-1_to_-0': nan, 'year_-2_to_-1': -6.9}  | Max drawdown 3Y -29% | RSI nan
+**Trend:** price below 200-DMA; 52W range Rs644-963
 
 ## Institutional & market signals
-_Market:_ Nifty 25667 (3M +11.0%) | India VIX 14.6 | FII net last 5 sessions Rs9,336 cr, DII Rs3,127 cr
-**Relative strength vs Nifty (3M):** +9.9 pts
+_Market:_ Nifty 25901 (3M +10.7%) | India VIX 14.2 | FII net last 5 sessions Rs9,336 cr, DII Rs3,127 cr
+**Relative strength vs Nifty (3M):** +nan pts
 **Ownership:** insiders 37.3%, institutions 42.7%
 **Promoter holding:** 34.95% (-0.02 pts since Mar 2026)
 - Filing (11-Dec-2026 14:27:22): General Updates - Tech Mahindra Limited has informed the Exchange about Transfer of Equity Shares from Tech Mahindra ESOP Trust to Stock Option grantees
@@ -26,11 +26,7 @@ Tech Mahindra Limited provides information technology services and solutions in 
 **Management:** Mr. Mohit  Joshi - CEO, MD & Director; Mr. Rohit  Anand - Chief Financial Officer; Mr. Atul  Soneja - Chief Operating Officer; Ms. Ruchie  Khanna - Company Secretary & Compliance Officer; Ms. Pallavi  Katiyar - Chief Information Officer; Kaustubh  Vaidya C.F.A. - Head of Investor Relations
 **Valuation:** PE 30.523256 | P/B 5.643341 | ROE 0.19186 | D/E 7.249 | Analyst target 932.70514
 
-## New headlines this run (5)
-- [general] [HCL Technologies Limited (HCLTECH.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiWkFVX3lxTE96THNSRDNGNXYyRlhWbldxMkpoMy1OYmlxakpKRGVJN21VeGVvdnhpUy1XVWd3WGF5NUc0cTVhR0c3UzhZY01xYk9Ua2pheW5IbjlZbnpVS1Jodw?oc=5) - Yahoo! Finance Canada
-- [general] [Tata Consultancy Services Limited (TCS.BO) stock price, news, quote and history - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nbWhGS0pQMTRLajQtckN3RGY3eUowZS1EdlVUWjAyNFRMMjZ2R0dodWg3QTMwZGZwMWhKWWdSU2F2T0VQVFlYRHJHbTBKbzNwMVgwag?oc=5) - Yahoo Finance UK
-- [general] [Top 10 Best IT Companies In India In 2027 - Inventiva](https://news.google.com/rss/articles/CBMigwFBVV95cUxNX0ZIXzFwc0FFV0hTX3N3N1JkOUJUT3BfZWo0bFJRV2JUT3lVT2hYUEJPLXZqU21NTWNobEUxQUdiel95VXBabU5WTWdnRERBY3I2dlRhNEpSUnVtTEptQm1vZ3BlRlJMXzBfRkltX3plNlhJWW80NURCb092RU90YjZtbw?oc=5) - Inventiva
-- [general] [Top 10 Best IT Support Companies In India In 2027 - Inventiva](https://news.google.com/rss/articles/CBMijgFBVV95cUxNWXlnNWNKZTNxaFRGSHNZaDVkVTI3RGYzSTlxd0lLZ1JzUk8zSmFldTdIZGJPZEVrV2ZybFh3bFdRNzJfTlU5ODJpTVFDVFR5XzJFbnVkcG53UWNNSjZISC0zcElpTHlWbmUyRmJXTjB0eWo3T2l4cUFKb2w3RWVHZjJWb0xtaUNFMVJxNTl3?oc=5) - Inventiva
-- [general] [Top 10 Best IT Infrastructure Companies In India In 2027 - www.inventiva.co.in](https://news.google.com/rss/articles/CBMilwFBVV95cUxONlpxZWRwdnBEUnNxeGV6R2ZVTURNMllTdldreDd0UUFfb1p2RE16dEpNQnM2aUJudEdYU3BGQ1RtTDdDVllQRFFHSFktcW5yQllNb0ltNU1Tc1RpemhELTdhaE9lWmFzVUc3bVNzQTJZeVZ2Y3FMMEtwaHdhY3VRTWlNLURLRTlSTFhkbEU3c2dsR1prZkJR?oc=5) - www.inventiva.co.in
+## New headlines this run (1)
+- [products] [Best AI Stocks in India - Investing.com](https://news.google.com/rss/articles/CBMieEFVX3lxTE5LNEtHcE9qRHdqUUxpSHRzQkctQ3dEX1hfMWsyVFM3VS0zczl6TEs3elpSUENLUTRqblJiV2g0ekhGSDdqR0IzVXYtQ01DNlZ1eXlLaHdGYkNUM2tiaDU2X2szZ1dEMHNmUVA1Z052RDZoMjZMVEltQg?oc=5) - Investing.com
 
 _Automated research, not financial advice._

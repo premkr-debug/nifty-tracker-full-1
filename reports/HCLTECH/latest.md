@@ -1,16 +1,16 @@
-# HCL Technologies Limited (HCLTECH) - 16 Dec 2026, 19:47 IST
+# HCL Technologies Limited (HCLTECH) - 17 Dec 2026, 07:46 IST
 **Why it is on the watchlist:** Score 7.4: 3M +23%, 6M +40%, fundamentals +2, news +1
 
-## Signal: **BUY**
-Score +7.5 (technical +3, fundamental +2, news +1 x1.5, institutional/market +1)  Confidence: low (no AI analysis)
+## Signal: **HOLD**
+Score +1.5 (technical -3, fundamental +3, news +1 x1.5, institutional/market +0)  Confidence: low (no AI analysis)
 
-**Price:** Rs1462.0  | 1M +7.8% | 3M +17.7% | 1Y -7.7% | 3Y +10.5%
-**Yearly returns:** {'year_-1_to_-0': -7.7, 'year_-2_to_-1': -7.6}  | Max drawdown 3Y -45% | RSI 49
-**Trend:** price above 200-DMA; 52W range Rs1015-1665
+**Price:** Rsnan  | 1M +nan% | 3M +nan% | 1Y +nan% | 3Y +nan%
+**Yearly returns:** {'year_-1_to_-0': nan, 'year_-2_to_-1': -7.6}  | Max drawdown 3Y -45% | RSI nan
+**Trend:** price below 200-DMA; 52W range Rs1015-1665
 
 ## Institutional & market signals
-_Market:_ Nifty 25667 (3M +11.0%) | India VIX 14.6 | FII net last 5 sessions Rs9,336 cr, DII Rs3,127 cr
-**Relative strength vs Nifty (3M):** +6.6 pts
+_Market:_ Nifty 25901 (3M +10.7%) | India VIX 14.2 | FII net last 5 sessions Rs9,336 cr, DII Rs3,127 cr
+**Relative strength vs Nifty (3M):** +nan pts
 **Ownership:** insiders 62.8%, institutions 28.3%
 **Promoter holding:** 60.88% (+0.07 pts since Dec 2025)
 - Filing (15-Dec-2026 14:04:53): Updates - HCL Technologies Limited has informed the Exchange regarding Release    HCLTech and BITS Pilani WILP deepen partnership to offer higher education programs for H
@@ -26,8 +26,9 @@ HCL Technologies Limited provides IT and business services, engineering, researc
 **Management:** Mr. ChinnaSwamy  VijayaKumar - CEO, MD & Director; Mr. Shiv  Nadar - Founder, Chairman Emeritus & Strategic Advisor to the Board; Mr. Shiv Kumar Walia - Chief Financial Officer; Mr. Vijay Anand Guntur M.B.A., M.Sc. - CTO & Head of Ecosystems; Mr. Avishek  Chattopadhyay - Chief Information Officer; Mr. Ashutosh  Kaushik - Senior Vice President of Global Administration
 **Valuation:** PE 21.63042 | P/B 5.2834306 | ROE 0.24648 | D/E 7.905 | Analyst target 1306.7693
 
-## New headlines this run (2)
-- [general] [HCL Technologies Limited (HCLTECH.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiWkFVX3lxTE96THNSRDNGNXYyRlhWbldxMkpoMy1OYmlxakpKRGVJN21VeGVvdnhpUy1XVWd3WGF5NUc0cTVhR0c3UzhZY01xYk9Ua2pheW5IbjlZbnpVS1Jodw?oc=5) - Yahoo! Finance Canada
-- [general] [Tata Consultancy Services Limited (TCS.BO) stock price, news, quote and history - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nbWhGS0pQMTRLajQtckN3RGY3eUowZS1EdlVUWjAyNFRMMjZ2R0dodWg3QTMwZGZwMWhKWWdSU2F2T0VQVFlYRHJHbTBKbzNwMVgwag?oc=5) - Yahoo Finance UK
+## New headlines this run (3)
+- [deals] [Pace Digitek Secures Rs 1,074 Crore Coal India BESS Contract: What It Means for the Company - Kalkine Media](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNck1ZY2hDd1phX1ZMZV8zbndNeVhSTW5xcjgzSzEydVFjTVl1Z1pkNjRQOVpRZ1liaWJmT3ZOTWl5VzY3TGUyNTk4ZjZGdUp2cmVwTVJvQnVLbHZaLU9NdnRoaTJQS3Zib3VYUFlydy11SWZPdEhfMnp3ZXpYaTNMX3ozcm9sZjVwUU5IZHlPUExUSzIxNE5PSDFlRmhTdWhTV2JHb1lJTXg3Rmt1dFIwek9XbzJQdkFvel9LckRKbURuc1oxTWp5TnNkc0pVeTIybVE?oc=5) - Kalkine Media
+- [deals] [Ajax Engineering (NSE:AJAXENGG) Acquires 100% Stake in Veerya Attachments: Strategic Expansion Explained - Kalkine Media](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcUhGUWxuNUFXMjJVeUZpbGtsWEJIYkhsdFN1RUE0WWRxZEdBZ0tabkRVRjI4TnVXdktxNjJ1UHQ5YnhnYV93Y0NLUFBMbTc4NzdNN2w5dDJWVkRsV0tkSFRFZzZHSDBoT2xNRmlGeXBtd0NuamFFM3NDZGNDMzhJWS1kREkwd2hqQUdRYzJKbVd3Vjc1WDRyY2w5ZDRNMmVpanhpMXlLVGc3M184Z2FSYzNWdTc4Z2c1c0lhVGs3cDdDbUlkLTdDb3c2SngwQncxdHdDR2h0Yk9UUjJ6SllZ?oc=5) - Kalkine Media
+- [management_regulatory] [Pilani Investment (NSE:PILANIINVS) Announces SEBI-Mandated Special Window for Physical Share Transfer and Dematerialisation - Kalkine Media](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOdkRnY2VBdVo5RUJxTk1XWlBuSzhSeUZ4dHdTQS1tZGZSZmlYWW1JbFJsaVdaUUh6TFktNEl5Y0I1d2JjQUgtYVlmWXBwc09kOGdsUjdobW1qRzBDSURYaC1VaDhnTmJXYjJLWWRKVlMzeVZfdWt0RUN6bG1OMUdnRGpRR0NBYkVTUTlxU0F6YzBxQmJEaVVoTG15cGpkeUotTUhlRkdqSFlDQzBTNWt6V0pKMHE2Z0dZNDdkSDJReXJZUFRjbjkzTzV2NllRelV4TktfY0wxcDVBRnBFMThCUHZ2TS1OSlhzN0h4NTE3TGo5LTRYUXo0SU1sWQ?oc=5) - Kalkine Media
 
 _Automated research, not financial advice._
