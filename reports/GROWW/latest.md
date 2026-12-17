@@ -1,4 +1,4 @@
-# Billionbrains Garage Ventures Limited (GROWW) - 17 Dec 2026, 15:44 IST
+# Billionbrains Garage Ventures Limited (GROWW) - 17 Dec 2026, 19:46 IST
 **Why it is on the watchlist:** Score 6.7: 3M +20%, 6M +22%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -9,7 +9,7 @@ Score +7.0 (technical +3, fundamental +3, news +0 x1.5, institutional/market +1)
 **Trend:** price above 200-DMA; 52W range Rs143-241
 
 ## Institutional & market signals
-_Market:_ Nifty 25660 (3M +10.5%) | India VIX 14.1 | FII net last 5 sessions Rs9,336 cr, DII Rs3,127 cr
+_Market:_ Nifty 25660 (3M +10.5%) | India VIX 14.2 | FII net last 5 sessions Rs5,823 cr, DII Rs533 cr
 **Relative strength vs Nifty (3M):** +13.9 pts
 **Ownership:** insiders 41.1%, institutions 45.4%
 **Promoter holding:** 27.13% (-0.68 pts since Dec 2025)
