@@ -1,16 +1,16 @@
-# Uno Minda Limited (UNOMINDA) - 18 Dec 2026, 09:46 IST
+# Uno Minda Limited (UNOMINDA) - 18 Dec 2026, 13:50 IST
 **Why it is on the watchlist:** Score 6.7: 3M +14%, 6M +31%, fundamentals +3, news +0
 
 ## Signal: **BUY**
-Score +9.5 (technical +3, fundamental +3, news +1 x1.5, institutional/market +2)  Confidence: low (no AI analysis)
+Score +8.5 (technical +3, fundamental +3, news +1 x1.5, institutional/market +1)  Confidence: low (no AI analysis)
 
-**Price:** Rs1401.8  | 1M +1.2% | 3M +16.3% | 1Y +13.8% | 3Y +112.3%
-**Yearly returns:** {'year_-1_to_-0': 13.8, 'year_-2_to_-1': 12.7}  | Max drawdown 3Y -32% | RSI 52
+**Price:** Rs1372.5  | 1M -0.9% | 3M +13.9% | 1Y +11.4% | 3Y +107.8%
+**Yearly returns:** {'year_-1_to_-0': 11.4, 'year_-2_to_-1': 12.7}  | Max drawdown 3Y -32% | RSI 47
 **Trend:** price above 200-DMA; 52W range Rs1012-1452
 
 ## Institutional & market signals
-_Market:_ Nifty 25585 (3M +9.9%) | India VIX 14.2 | FII net last 5 sessions Rs5,823 cr, DII Rs533 cr
-**Relative strength vs Nifty (3M):** +6.4 pts
+_Market:_ Nifty 25755 (3M +10.7%) | India VIX 13.6 | FII net last 5 sessions Rs5,823 cr, DII Rs533 cr
+**Relative strength vs Nifty (3M):** +3.2 pts
 **Ownership:** insiders 68.5%, institutions 20.4%
 **Latest quarter YoY:** revenue +38%, net profit +38%
 **Next earnings:** 2027-02-04
@@ -19,7 +19,7 @@ _Market:_ Nifty 25585 (3M +9.9%) | India VIX 14.2 | FII net last 5 sessions Rs5,
 Uno Minda Limited, together with its subsidiaries, manufactures and supplies auto components and systems in India and internationally. It provides alloy wheels, automotive switches, horns, infotainment systems, speakers, socket assemblies, fuel hoses, sensors, actuators, controllers, telematics and connected solutions, alternate fuel systems, air filtration systems, canisters, seat head rest and arm rests, luggage boards, automotive wireless chargers, seat recliner mechanism, multi-mode drive switches, USB chargers, wheel covers, seat belts, shifters, cameras, air ducts and washer bottles, EA pads, spoilers, steering wheels with air bags, body sealings, fuel caps, and brake hoses. The company also offers automotive seats, switches and lights, heated grips, customized switches, die casting components, batteries, handle bar assemblies, combined braking systems, relays, and noise supressor caps; off board chargers, and battery management products; combination switches, lamps, traction motors, motor controllers, and intelligent transport systems; and lever combinations, DC converters, smart plugs, and FNR switches. It also offers sunroofs, blow molded parts, vehicle control unit, and telematics. In addition, the company provides products for 4 wheelers, 2/3 wheelers, 2 and 3-wheeler EVs, off road, and commercial vehicles. Further, it sells its products to original equipment manufacturers. The company was formerly known as Minda Industries Limited and changed its name to Uno Minda
 
 **Management:** Mr. Ravi  Mehra ACS, FCA - MD & Whole Time Director; Mr. Sunil  Bohra C.A. - Group Chief Financial Officer; Mr. Amit Kumar Jain - Group Chief Technology Officer & CEO - 4W EV; Mr. Parna  Ghosh - Group Chief Information Officer & Data Protection Officer; Ankur  Modi - Head of Treasury, Investor Relations & Corporate Communications; Mr. Tarun Kumar Srivastava - Compliance Officer & Company Secretary
-**Valuation:** PE 61.455505 | P/B 10.877882 | ROE 0.19396 | D/E 37.171 | Analyst target 1436.8948
+**Valuation:** PE 60.17098 | P/B 10.650516 | ROE 0.19396 | D/E 37.171 | Analyst target 1436.8948
 
 ## New headlines this run (0)
 
