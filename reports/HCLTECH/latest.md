@@ -1,4 +1,4 @@
-# HCL Technologies Limited (HCLTECH) - 18 Dec 2026, 15:44 IST
+# HCL Technologies Limited (HCLTECH) - 18 Dec 2026, 19:45 IST
 **Why it is on the watchlist:** Score 7.4: 3M +23%, 6M +40%, fundamentals +2, news +1
 
 ## Signal: **BUY**
@@ -9,7 +9,7 @@ Score +9.0 (technical +3, fundamental +2, news +2 x1.5, institutional/market +1)
 **Trend:** price above 200-DMA; 52W range Rs1015-1665
 
 ## Institutional & market signals
-_Market:_ Nifty 25729 (3M +10.6%) | India VIX 13.4 | FII net last 5 sessions Rs5,823 cr, DII Rs533 cr
+_Market:_ Nifty 25729 (3M +10.6%) | India VIX 13.4 | FII net last 5 sessions Rs10,393 cr, DII Rs-890 cr
 **Relative strength vs Nifty (3M):** +5.4 pts
 **Ownership:** insiders 62.8%, institutions 28.3%
 **Promoter holding:** 60.88% (+0.07 pts since Dec 2025)
@@ -27,8 +27,10 @@ HCL Technologies Limited provides IT and business services, engineering, researc
 **Management:** Mr. ChinnaSwamy  VijayaKumar - CEO, MD & Director; Mr. Shiv  Nadar - Founder, Chairman Emeritus & Strategic Advisor to the Board; Mr. Shiv Kumar Walia - Chief Financial Officer; Mr. Vijay Anand Guntur M.B.A., M.Sc. - CTO & Head of Ecosystems; Mr. Avishek  Chattopadhyay - Chief Information Officer; Mr. Ashutosh  Kaushik - Senior Vice President of Global Administration
 **Valuation:** PE 21.395178 | P/B 5.2259707 | ROE 0.24648 | D/E 7.905 | Analyst target 1306.7693
 
-## New headlines this run (2)
-- [general] [Tata Consultancy Services Limited (TCS.NS) stock price, news, quote and history - Yahoo Finance Singapore](https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yZG1MMUJWTjQzeUxZdV9QMF90azdyZlhNOTctMFZTMTYyRVhVWlZKbDFRenlSZXN2aEpLWTRkVHlROVpBNmpZYWZ5V3EwZ2FQU2loLQ?oc=5) - Yahoo Finance Singapore
-- [general] [India stocks, rupee, bonds, swaps, call at 10: 00 a.m. IST - www.marketscreener.com](https://news.google.com/rss/articles/CBMilAJBVV95cUxNblBKaktIV0VHcFI3cVFfOWNuUUFON2pyQ3lab0V5MUp4QWFUQ2RobDE0MmNKVXZoMVFvSTJidnR2c3dCTDJGbjR4S3RTcDY1VTlrNnp6QjB4bktDdVZVUDBud3hBOVloQ2xScUxlOS13a2MwX2hYRjlXUkVWVm5lbGFnQ3g5UWIzcTU0RDBTdkY0ZHV5X2R4bTJid2lTMW44dGNRY2VqUHRGQ2Z6cEs3VWNDMkxtYmR5U3pLX28wMGtMMFdLRDF3YXBlcFJUTFAwcVNLRXFEMVRqNHBqei1RVURTMGJ6VXpEXzRUNF9RbjlJNWh6Ums2Q2pGUzRubkczNl9TYWhWNXVCUW9Mb29yN0xYRUM?oc=5) - www.marketscreener.com
+## New headlines this run (4)
+- [general] [Dynamatic Technologies Finalizes UAV Vertical Slump Sale to Subsidiary Dynauton Limited - Kalkine Media](https://news.google.com/rss/articles/CBMizwFBVV95cUxQdkNKWDgxc1EwS1g3eTlJMDNkclZqVHFGd2FCQlhMa2ZZVnQ5NEpyN2hpZ2Zwakw2cEJUdkZvcmYtUkgtbXFDSmtBMW5SWTd1V2I4S1ZueUVKZUQtUG1YX0JLX21oOERraVRWX0FySkQxb1Z1V214WmVjTTQ5eTVfMnJFZ0dzNjJicFdMMGNhSnp6eUZwZEFCU1hiZEJ2OVpVbE9LTnFBQUgtYmxkV2F6dE94Q0htbksydTh4bUpva0JLYWtSOHNnaUNlYVJlaTQ?oc=5) - Kalkine Media
+- [general] [Indian shares open lower as rising crude prices weigh - www.marketscreener.com](https://news.google.com/rss/articles/CBMilgJBVV95cUxQa2xuR0RwNGNPTHZtcVJHZlAyS21sT1pIMGRxakhUQ1RZR3U0WnE4UE82TVZzQ2R2M1NRVUUtOUpTbUE0Z3Jra19fMzZGOUdzNkxSaGV2MlA3N2VpaXdoVHFrcXZmaHpGMGV1aGU0Q0Rrb0sxeGlReFhNYTZmM2xNeXk4NWRRSnE4RnFIcFN1OWJyQTc5VmlhUTN2a09vS1hBd2VXMVVqWngxa2tBRFZNVjA1VmJLd21ILTVqNlJtUnpySXlLWGc2RHBWT004NXNldmtmZk83dzlHSDNSV2xsUHQxSS1jelQ5NXRiNXNGcmJhb0lhVjQ0VGVRT05fcFZoVnZ0dFVGaWJvWUZDVWlUMkRZdjFqdw?oc=5) - www.marketscreener.com
+- [general] [Tribhovandas Bhimji Zaveri (NSE:TBZ) Announces Transfer of Shares to IEPF Due to Unclaimed Dividends - Kalkine Media](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNY3U1MjlQUXBUcGwySFhxNmtCRE9TNV9mVllHTE92Q0VpeWE0ZDF4M1pDdXNzVVZyN05jcGJ0RUw4T1htZVZlaU5YeUxEQVR1WW9xTFE5N1pIUm9jMjZxMG83bHA5a0VPS3cxMHkwTVZrMlVUQ0NHS0NUelJYa2NpN044dkRwVXBKSkR6OTBqZ0ExWGE4NlJRb0Q0cWIyOWVZMEl2WElfS2lXRFJwUTdvOGoyZkJwV1dlSUFLdVdNS1cySnlmVzJ1Yng1NTZJVlNncGF0endpZDFCUEZS?oc=5) - Kalkine Media
+- [deals] [SEBI's Attachment Sale of SecureKloud Technologies Promoter Shares: Key Details and Implications - Kalkine Media](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQ1B5bGtPakhDRTVhbEJMakY3T21BSzQ3Ym56S2xIY2VpcVpzcElSU1BjZ2pSRDk1WDFxYXpGdVZNNEdWbGs2QUUxbl92QWluVTdtVC1kY3VsODZ4Wmpsc0RJV3ZxU2dkMnVjc2VLaVJpTlpVVFpkeTNtNm1iXzFBZEVXSnotUFBTcThXSFVkcE0wekwxYjQyc3hnaFJ1ckZBMzljRjhrME91ZWRIQVJzZzc1emwtVmRoLWE0dlJTZnprdVZMTHFZQVJPaGc3QVQxTVlPUUczYjg?oc=5) - Kalkine Media
 
 _Automated research, not financial advice._

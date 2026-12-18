@@ -1,4 +1,4 @@
-# Tech Mahindra Limited (TECHM) - 18 Dec 2026, 15:44 IST
+# Tech Mahindra Limited (TECHM) - 18 Dec 2026, 19:45 IST
 **Why it is on the watchlist:** Score 6.8: 3M +23%, 6M +33%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -9,7 +9,7 @@ Score +5.5 (technical +3, fundamental +3, news -1 x1.5, institutional/market +1)
 **Trend:** price above 200-DMA; 52W range Rs644-963
 
 ## Institutional & market signals
-_Market:_ Nifty 25729 (3M +10.6%) | India VIX 13.4 | FII net last 5 sessions Rs5,823 cr, DII Rs533 cr
+_Market:_ Nifty 25729 (3M +10.6%) | India VIX 13.4 | FII net last 5 sessions Rs10,393 cr, DII Rs-890 cr
 **Relative strength vs Nifty (3M):** +13.6 pts
 **Ownership:** insiders 37.3%, institutions 42.7%
 **Promoter holding:** 34.95% (-0.02 pts since Mar 2026)
@@ -27,8 +27,9 @@ Tech Mahindra Limited provides information technology services and solutions in 
 **Management:** Mr. Mohit  Joshi - CEO, MD & Director; Mr. Rohit  Anand - Chief Financial Officer; Mr. Atul  Soneja - Chief Operating Officer; Ms. Ruchie  Khanna - Company Secretary & Compliance Officer; Ms. Pallavi  Katiyar - Chief Information Officer; Kaustubh  Vaidya C.F.A. - Head of Investor Relations
 **Valuation:** PE 30.883959 | P/B 5.737695 | ROE 0.19186 | D/E 7.249 | Analyst target 932.70514
 
-## New headlines this run (2)
-- [general] [Tata Consultancy Services Limited (TCS.NS) stock price, news, quote and history - Yahoo Finance Singapore](https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yZG1MMUJWTjQzeUxZdV9QMF90azdyZlhNOTctMFZTMTYyRVhVWlZKbDFRenlSZXN2aEpLWTRkVHlROVpBNmpZYWZ5V3EwZ2FQU2loLQ?oc=5) - Yahoo Finance Singapore
-- [general] [Indian shares open muted as elevated crude prices to weigh - marketscreener.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxPMVdrcXRoT2xnckVJN0pmZjgxQ0FCRGJUcDd5NXNYVWZJZVo0TWREeVB0MHRIcEY4bGFWVVRiMDBBaU5YNGpES19pZkJ0M3EwSWgtN1M2ZHVGM2JXVEJCeUtJNGpna2RFajVqQnl6eC10Z1hpcE5VZEdvS2Y0RXV0TVFYdDM0YzAyNXNpOGcyUjJtaVN5eFRfRmFPNjdlUmRUTHpscVctMXd6LUNaSHF3ZQ?oc=5) - marketscreener.com
+## New headlines this run (3)
+- [general] [India stocks, rupee, swaps, call at close - www.marketscreener.com](https://news.google.com/rss/articles/CBMiggJBVV95cUxOWUpETHE1RGk1N0xsaDVQd0tIRGRxYklFdGdVVWF1WjFrUjJZY204SjZESzBlMWE1QTRTanBJc1RHLWMxc1BUMVN0dU9mTEVuX0NmeTJBcF9MTkZzS2dGQmFHaXJYWVY4bmN4Y2I2NnAydGJBQ3BLSXdoV2ZBVXRERW5Nb3VYcnhXQmtURWlMWVk2SXM4TWdBejZtdHZLYUxlVnlMOUFOMUtPOWZNN3h2WE9Pa1RWazNuNUNWWGlGR1MySUxjVzNDakNPNTk5MHRrd0syLTF3MFJYUFRhUkxzS2Y3YlB1OXUxQmlpckpITnQ2QmFPeXJoQkdiS3BvSmlpQUE?oc=5) - www.marketscreener.com
+- [general] [Tata Consultancy Services Limited (TCS.NS) stock price, news, quote and history - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZM0ZGSE1yV0ZoNjVJTXJQbGt6NzJmQ2ZndVJJcEItdEZ5cGpOTWx4WVNyZlpqNGQ2cmNfNkhldHNrSWduZ1AtdEVvcEZ2SU9xbnlocQ?oc=5) - Yahoo Finance UK
+- [deals] [Wipro Limited (WIPRO.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MeVdWQ21kRnZNeUZmZFFNaTUwYVppS3V1SE1hWG5hdGhrR2FXTlVnNnltaHhRRzlKZUgxamN5UzdjNHZ0OTUxRVduZThYTnN3N1JrbDlxUQ?oc=5) - Yahoo! Finance Canada
 
 _Automated research, not financial advice._

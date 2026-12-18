@@ -1,4 +1,4 @@
-# Uno Minda Limited (UNOMINDA) - 18 Dec 2026, 15:44 IST
+# Uno Minda Limited (UNOMINDA) - 18 Dec 2026, 19:45 IST
 **Why it is on the watchlist:** Score 6.7: 3M +14%, 6M +31%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -9,7 +9,7 @@ Score +8.5 (technical +3, fundamental +3, news +1 x1.5, institutional/market +1)
 **Trend:** price above 200-DMA; 52W range Rs1012-1452
 
 ## Institutional & market signals
-_Market:_ Nifty 25729 (3M +10.6%) | India VIX 13.4 | FII net last 5 sessions Rs5,823 cr, DII Rs533 cr
+_Market:_ Nifty 25729 (3M +10.6%) | India VIX 13.4 | FII net last 5 sessions Rs10,393 cr, DII Rs-890 cr
 **Relative strength vs Nifty (3M):** +3.7 pts
 **Ownership:** insiders 68.5%, institutions 20.5%
 **Latest quarter YoY:** revenue +38%, net profit +38%
@@ -21,6 +21,7 @@ Uno Minda Limited, together with its subsidiaries, manufactures and supplies aut
 **Management:** Mr. Ravi  Mehra ACS, FCA - MD & Whole Time Director; Mr. Sunil  Bohra C.A. - Group Chief Financial Officer; Mr. Amit Kumar Jain - Group Chief Technology Officer & CEO - 4W EV; Mr. Parna  Ghosh - Group Chief Information Officer & Data Protection Officer; Ankur  Modi - Head of Treasury, Investor Relations & Corporate Communications; Mr. Tarun Kumar Srivastava - Compliance Officer & Company Secretary
 **Valuation:** PE 60.36826 | P/B 10.685435 | ROE 0.19396 | D/E 37.171 | Analyst target 1436.8948
 
-## New headlines this run (0)
+## New headlines this run (1)
+- [results] [Uno Minda UNOMINDA Trading Window Closed Jan 2027 - Kalkine India](https://news.google.com/rss/articles/CBMixAFBVV95cUxQUElRUjdkcW1xR2tYeUZuSXRjU09MWmZxaXVQRDNTNkFoQ1R5Y082TEVtb2NrV3hlTk9uVmd1eG5LT0dJaWRTdHZGbkZmc2d6dHNBaEZWRzRhS2lMT1NBOHpHRElfdkpUNU1uNjZJSWFxQlg5ZE4tcVpZNldTVHVTNjRJQ2ZsTkkzekJUaWcxcjhyNjV5QlhDOE5RSUR4TWpua3NYOHo3SkcyZDBXaHA2VWEyRFE2WC16Sk10ZjVnWm1XN09m?oc=5) - Kalkine India
 
 _Automated research, not financial advice._
