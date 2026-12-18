@@ -1,16 +1,16 @@
-# HCL Technologies Limited (HCLTECH) - 17 Dec 2026, 19:46 IST
+# HCL Technologies Limited (HCLTECH) - 18 Dec 2026, 07:45 IST
 **Why it is on the watchlist:** Score 7.4: 3M +23%, 6M +40%, fundamentals +2, news +1
 
-## Signal: **BUY**
-Score +3.5 (technical +3, fundamental +2, news -1 x1.5, institutional/market +0)  Confidence: low (no AI analysis)
+## Signal: **HOLD**
+Score +1.5 (technical -3, fundamental +3, news +1 x1.5, institutional/market +0)  Confidence: low (no AI analysis)
 
-**Price:** Rs1433.5  | 1M +6.6% | 3M +15.4% | 1Y -10.0% | 3Y +8.3%
-**Yearly returns:** {'year_-1_to_-0': -10.0, 'year_-2_to_-1': -10.6}  | Max drawdown 3Y -45% | RSI 51
-**Trend:** price above 200-DMA; 52W range Rs1015-1665
+**Price:** Rsnan  | 1M +nan% | 3M +nan% | 1Y +nan% | 3Y +nan%
+**Yearly returns:** {'year_-1_to_-0': nan, 'year_-2_to_-1': -10.6}  | Max drawdown 3Y -45% | RSI nan
+**Trend:** price below 200-DMA; 52W range Rs1015-1665
 
 ## Institutional & market signals
-_Market:_ Nifty 25660 (3M +10.5%) | India VIX 14.2 | FII net last 5 sessions Rs5,823 cr, DII Rs533 cr
-**Relative strength vs Nifty (3M):** +4.9 pts
+_Market:_ Nifty 25667 (3M +11.0%) | India VIX 14.6 | FII net last 5 sessions Rs5,823 cr, DII Rs533 cr
+**Relative strength vs Nifty (3M):** +nan pts
 **Ownership:** insiders 62.8%, institutions 28.3%
 **Promoter holding:** 60.88% (+0.07 pts since Dec 2025)
 - Filing (15-Dec-2026 14:04:53): Updates - HCL Technologies Limited has informed the Exchange regarding Release    HCLTech and BITS Pilani WILP deepen partnership to offer higher education programs for H
@@ -18,6 +18,7 @@ _Market:_ Nifty 25660 (3M +10.5%) | India VIX 14.2 | FII net last 5 sessions Rs5
 - Filing (02-Dec-2026 16:13:48): Updates - HCL Technologies Limited has informed the Exchange regarding Release   "HCLFoundation and NIUA join hands to strengthen urban water resilience".
 - Filing (01-Dec-2026 18:01:36): Updates - HCL Technologies Limited has informed the Exchange regarding Release    HCLTech named 2026 AWS Industry Partner of the Year for Auto and Manufacturing .
 - Filing (01-Dec-2026 17:43:41): Updates - HCL Technologies Limited has informed the Exchange regarding 'Intimation of Participation by the Company in Investor Conferences'.
+**Latest quarter YoY:** revenue +12%, net profit +nan%
 **Next earnings:** 2027-01-11
 
 ## Company
@@ -26,8 +27,7 @@ HCL Technologies Limited provides IT and business services, engineering, researc
 **Management:** Mr. ChinnaSwamy  VijayaKumar - CEO, MD & Director; Mr. Shiv  Nadar - Founder, Chairman Emeritus & Strategic Advisor to the Board; Mr. Shiv Kumar Walia - Chief Financial Officer; Mr. Vijay Anand Guntur M.B.A., M.Sc. - CTO & Head of Ecosystems; Mr. Avishek  Chattopadhyay - Chief Information Officer; Mr. Ashutosh  Kaushik - Senior Vice President of Global Administration
 **Valuation:** PE 21.20876 | P/B 5.180436 | ROE 0.24648 | D/E 7.905 | Analyst target 1306.7693
 
-## New headlines this run (2)
-- [management_regulatory] [Subex Limited's SEBI Fine Waiver Request Denied by BSE: Details and Investor Impact - Kalkine Media](https://news.google.com/rss/articles/CBMixwFBVV95cUxPd0d1TjBiY3lkUk9EcHZ2MGVrbTdpMTFHSnFmTl82QlFZeFRkUEw5WmxNUjZNSXNLUDNkc2xnRnZIUVdrTFJHZnh6cjVXbm5KV0VEMThGOGE3RWgxbDc1dElBdnB1VHhmaXpaQTdqMURvNVlIUzJwbDFLZXdNb0pUWUFYVkZXRjR5dUJrbnlVRFk4ckZGUkZReTNlQ2JXV3F5YTRTVjhIdXVtVGdCdTV3SHBwQUNtSDlfSTRER2htTlN1X1FDRmR3?oc=5) - Kalkine Media
-- [management_regulatory] [Aether Industries Limited (NSE:AETHER) Reports Unsolicited ESG Rating of 64.9 Without Company Engagement - Kalkine Media](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdmNuNGJUcjgwcEtZUGVBOFJ6WE00RE9ieGVybXFFZ3V0SW5heFVFai1QdFdBcmY2ZVlzc2lSeVJJT3c4NEJXN3pNSmZyTzBFaG4yS1dMZkw3MWtpSzhrSEdZblFOZ0RTX2dTNDhOY2hubHJkdjdnTHZ5VnRHaXFVV2R3ZmtPS0sxXzdJbGhKQlpOWjhPLWFJNWlDVGxzcUwxVWUzQklQRG5fTkhCQzdpcFBSc0dGM1BxNkhPZlh6SXlmRGEtell0QktVS2xZNklLLTBOZi00eTRIandjU3ZhWg?oc=5) - Kalkine Media
+## New headlines this run (1)
+- [general] [Systematic Technologies (NSE:SYSTMTXC) Files Newspaper Publication Regarding Third-Party Bank Auctions - Kalkine Media](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVEQzMWFhYkhpV3M3X2ZPY1B0a0RPQXpGdjJ3bE5kRUJWbUlMVmpTODNTTk8zVFlTUkNIMUdyeTBpN2trUUJnR1JJeVVjb2d0cmdwemxkWWV4YXluRklXMjRaUklOcVZVbXE5UHM5dDhMak5LWHYtcVRvYVA0dkRpVVhQeGhmaXpEMnB6aHFhNUhIWFlzVl8yRmpydGFJdktobE1vTWtmVnlrV2gwWU5NRVBOamtxeHAyZFRwNzdqRGFVWEpqa0dKTTc2RnB6ZGlPSDNKSG9PamhGcXVUaXpv?oc=5) - Kalkine Media
 
 _Automated research, not financial advice._
