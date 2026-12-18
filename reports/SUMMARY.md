@@ -1,11 +1,11 @@
-# Summary - 18 Dec 2026, 07:45 IST
+# Summary - 18 Dec 2026, 09:46 IST
 
 Ranked best -> weakest:
 
 | symbol   |   price | signal   | action   |   score |   inst |   new |
 |:---------|--------:|:---------|:---------|--------:|-------:|------:|
-| UNOMINDA |     nan | HOLD     | HOLD     |     2.5 |      1 |     1 |
-| HCLTECH  |     nan | HOLD     | HOLD     |     1.5 |      0 |     1 |
-| GROWW    |     nan | HOLD     | HOLD     |     1   |      1 |     0 |
-| TECHM    |     nan | HOLD     | HOLD     |     0   |      0 |     3 |
-| MCX      |     nan | HOLD     | HOLD     |     0   |      0 |     1 |
+| UNOMINDA | 1401.8  | BUY      | BUY      |     9.5 |      2 |     0 |
+| GROWW    |  240.36 | BUY      | BUY      |     8   |      2 |     0 |
+| TECHM    |  940.2  | BUY      | BUY      |     7   |      1 |     0 |
+| MCX      | 4018.1  | BUY      | BUY      |     7   |      1 |     0 |
+| HCLTECH  | 1419    | BUY      | BUY      |     6.5 |      0 |     3 |
