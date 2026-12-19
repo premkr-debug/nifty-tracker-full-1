@@ -1,4 +1,4 @@
-# Gujarat Fluorochemicals Limited (FLUOROCHEM) - 19 Dec 2026, 09:39 IST
+# Gujarat Fluorochemicals Limited (FLUOROCHEM) - 19 Dec 2026, 13:32 IST
 **Why it is on the watchlist:** Score 3.9: 3M +22%, 6M +51%, fundamentals +0, news +0
 
 ## Signal: **HOLD**
@@ -19,9 +19,8 @@ _Market:_ Nifty 25729 (3M +10.6%) | India VIX 13.4 | FII net last 5 sessions Rs1
 Gujarat Fluorochemicals Limited engages in the manufacture and trading of refrigerant gases, fluorochemicals, fluoropolymers, battery chemicals, wind energy, and renewable energy solutions in India, Europe, the United States, and internationally. It provides caustic soda, carbon tetrachloride, chlorine, methylene di chloride, hydrochloric acid, sodium hydrogen sulphate, hydrogen gas, fluorspar, chloroform, and anhydrous hydrogen chloride. The company offers its products under the INOFLON, FLUONOX, INOFLAR, INOLUB, and Refron brands. It provides its products to agrochemicals, pharmaceuticals, battery materials, and other sectors. It also engages in design, develop, manufacture, export, import, assemble, fit, repair, convert, over-haul, alter, maintain, and improve all types of semiconductor devices, integrated circuits, electronic components, software, devices, technologies, equipment and appliances, and electronic devices. In addition, the company provides PTFE, micro powders, PVDF, FEP, FKM, and PPA; and battery chemicals, including lithium hexafluorophosphate, electrolyte formulations, PVDF and PTFE binders, LFP cathode active material, and additives. The company was formerly known as Inox Fluorochemicals Limited and changed its name to Gujarat Fluorochemicals Limited in July 2019. The company was incorporated in 1987 and is headquartered in Noida, India. Gujarat Fluorochemicals Limited operates as a subsidiary of Inox Leasing and Finance Limited.
 
 **Management:** Mr. Vivek Kumar Jain - Chairman & MD; Mr. Niraj Kishore Agnihotri - Whole-Time Director; Dr. Bir  Kapoor - Deputy MD & Non-Independent Director; Mr. Manoj  Agrawal - Chief Financial Officer; Mr. Anil V Killarikar - Chief Operations Officer; Mr. Vitthal Genbhau Gund - CTO & President-R&D
-**Valuation:** PE 91.19369 | P/B 7.3438125 | ROE 0.08299 | D/E 26.223 | Analyst target 5061.706
+**Valuation:** PE 90.90909 | P/B 7.320894 | ROE 0.08299 | D/E 26.223 | Analyst target 5061.706
 
-## New headlines this run (1)
-- [products] [Global Manufacturing Awards 2026 - ET Manufacturing](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaDhXTS1ORGRVRkQ4NWJ1TUN4bzUyTnlzVmJETTJSc3dXZkNLa1paSGJGZmswbGNRZURjX3FTY1J6QWd4NmItR0xHMWU2dG55LW5GWDdRdXExUXlVallYaDg0RXFfWTMzazNqbU5sVWtndDVnMG9XR3dHanZNcWFfNXE1VGV2emdfUXBpLVh0aFR6SHFPeVVNNTB5X3AyWGlQWXlOM25zMzNfQ2VVR3VsUEktczRsUTRiNG54bFZneklWSk81a184REF4SkhzdzZJTUVYeHJXc2l2bndXaHdoVmxn?oc=5) - ET Manufacturing
+## New headlines this run (0)
 
 _Automated research, not financial advice._
