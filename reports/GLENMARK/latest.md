@@ -1,4 +1,4 @@
-# Glenmark Pharmaceuticals Limited (GLENMARK) - 19 Dec 2026, 13:32 IST
+# Glenmark Pharmaceuticals Limited (GLENMARK) - 19 Dec 2026, 15:30 IST
 **Why it is on the watchlist:** Score 4.0: 3M +37%, 6M +54%, fundamentals +0, news +0
 
 ## Signal: **HOLD**
@@ -11,7 +11,7 @@ Score +1.0 (technical +2, fundamental -1, news +0 x1.5, institutional/market +0)
 ## Institutional & market signals
 _Market:_ Nifty 25729 (3M +10.6%) | India VIX 13.4 | FII net last 5 sessions Rs10,393 cr, DII Rs-890 cr
 **Relative strength vs Nifty (3M):** +23.8 pts
-**Ownership:** insiders 48.8%, institutions 26.4%
+**Ownership:** insiders 48.8%, institutions 26.5%
 **Promoter holding:** 46.65% (+0.00 pts since Dec 2025)
 - Filing (17-Dec-2026 08:50:20): General Updates - Glenmark Pharmaceuticals Limited has informed the Exchange about General Updates - U.S. FDA issues  Study May Proceed  notification for ISB 2301
 - Filing (13-Dec-2026 04:03:18): Press Release - Glenmark Pharmaceuticals Limited has informed the Exchange regarding a press release dated December 13, 2026, titled "Ichnos Glenmark Innovation (IGI) Announces
@@ -27,9 +27,7 @@ Glenmark Pharmaceuticals Limited, together with its subsidiaries, research, deve
 **Management:** Mr. Glenn Mario Saldanha - Chairman, MD & CEO; Mr. Anurag  Mantri - Global CFO & Executive Director; Ms. Cherylann Maria Pinto B.Pharm - Executive Director of Corporate Services & Executive Director; Mr. Alind  Sharma - President & Chief Human Resources Officer; Mr. Ulhas R. Dhuppad - President & Head of Global Pharmaceutical Development; Mr. Indrajit  Bose - President & Chief Quality Officer
 **Valuation:** PE 64.020905 | P/B 8.171654 | ROE 0.13958 | D/E 12.553 | Analyst target 2945.0908
 
-## New headlines this run (3)
-- [general] [Sun Pharmaceutical Industries Limited (SUNPHARMA.BO) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zWDkxeDZRcVFKT3o4OTZ0M2hhV3RnWkRBbHV2RTk3SUlNM2N4YjRZaHFpMklyX0Z3bmZyUEh4TUJkVGRRY0N5OTNnbkxuQ0hYUDY2cEpjOU9HbkRT?oc=5) - Yahoo! Finance Canada
-- [general] [Growth in the Drug Formulation Market Fueled by Increasing Industry Demand Through 2030 - openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxQNzNaX1FqYmNJdHV3ZUNxdWhPLV9ZaVpheTk0YjRrMU8tOTFyWlZHcWFYUVVYLWtKazdnUlRLQ2Y1SmgwRGhLS09VcUhlTlk3endBOVNWSnk0MU1aUnNzQzNnVnFpX0hqdnZQQ3Zudzh6WjYzYmU4WTdWaGMwZ2Z5anRDRkRTbGswdHplMm5MVWxtenVfOURLNFZn?oc=5) - openPR.com
-- [deals] [Encube Ethicals Limited (ENCUBE.BO) Insider Ownership & Holdings - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMibEFVX3lxTE9UYlZ4Q0lhYXh4Z0JWdWQzZGpVc200VHJaengxUll3d3Nyb3AtbjU0TEdjVDNFUmRMbTFHS0Q2ZXdFYUxGXzVpcUdMdGljYkpLcEtiT1ZUakJuaGRZREJlWFF4dGJhTGFnejRTWA?oc=5) - Yahoo! Finance Canada
+## New headlines this run (1)
+- [products] [Glenmark Settles U.S. Indirect Reseller Antitrust Claims for $6.6 Million Without Admitting Liability | EquityBulls - Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE4ySW50VmpjVWlmXzRoMGJrQjVCeWY4bThpamtBQ09HQ0p3al8waENlTFJZRWlkOFUxbHlN?oc=5) - Howl.Link
 
 _Automated research, not financial advice._

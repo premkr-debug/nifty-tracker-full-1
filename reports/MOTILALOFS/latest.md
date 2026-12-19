@@ -1,4 +1,4 @@
-# Motilal Oswal Financial Services Limited (MOTILALOFS) - 19 Dec 2026, 13:32 IST
+# Motilal Oswal Financial Services Limited (MOTILALOFS) - 19 Dec 2026, 15:30 IST
 **Why it is on the watchlist:** Score 3.9: 3M +32%, 6M +36%, fundamentals +0, news +0
 
 ## Signal: **BUY**
@@ -26,7 +26,6 @@ Motilal Oswal Financial Services Limited offers financial services in India. It 
 **Management:** Mr. Raamdeo Ramgopal Agrawal - Co-Founder & Non-Executive Non-Independent Chairman; Mr. Motilal Gopilal Oswal - Co-Founder, CEO, MD & Executive Director; Mr. Shalibhadra  Shah - Group Chief Financial Officer; Mr. Rajat  Rajgarhia - CEO of Institutional Equities Business & Whole-time Director; Mr. Ajay Kumar Menon - CEO, Wealth Management Business & Whole-time Director; Mr. Navin  Agarwal CA, CFA, CS, ICWA - Group MD & Executive Director
 **Valuation:** PE 29.9182 | P/B 5.1040025 | ROE 0.18935 | D/E 172.269 | Analyst target 1197.2
 
-## New headlines this run (1)
-- [deals] [Motilal Oswal Financial Services (NSEI:MOTILALOFS) Stock Forecast & Analyst Predictions - Simply Wall St](https://news.google.com/rss/articles/CBMitwFBVV95cUxQVk5tQjJZckFicXJXN21zRl9QSXpsQ0kzYXNlTWFPMUNUUVBNRm9oNGQyQjdGUDN0cFFSS2t4anYtSFJCTV9sMXd2VzB5aTBwZjZ4dnhjNEh2Y0hJZFhITzBSRjRRSFpMQ0wtMUVFc0MySkYzWEFUTkFvMUFVWUx6UjJZRGMwdm9HRkNfNWJLb1RWUm0zTlZoLURITUtJeDlqeWNtekx1Vms1dHUtNDNTRHhRd1BhU1E?oc=5) - Simply Wall St
+## New headlines this run (0)
 
 _Automated research, not financial advice._

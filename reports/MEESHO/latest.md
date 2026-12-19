@@ -1,4 +1,4 @@
-# Meesho Limited (MEESHO) - 19 Dec 2026, 13:32 IST
+# Meesho Limited (MEESHO) - 19 Dec 2026, 15:30 IST
 **Why it is on the watchlist:** Score 3.9: 3M +24%, 6M +60%, fundamentals +0, news +0
 
 ## Signal: **HOLD**
@@ -26,7 +26,6 @@ Meesho Limited operates an e-commerce marketplace in India. It operates in two s
 **Management:** Mr. Vidit  Aatrey - Co-Founder, Chairman, MD & CEO; Mr. Sanjeev Kumar Barnwal - CTO & Whole-Time Director; Mr. Dhiresh  Bansal - Chief Financial Officer; Mr. Karthik  Chandrashekar - Head of Corporate Development & Investor Relations; Mr. Rahul  Bhardwaj - Company Secretary & Compliance Officer; Mr. Debdoot  Mukherjee - Chief Data Scientist
 **Valuation:** PE None | P/B 30.364372 | ROE -0.36481 | D/E 1.161 | Analyst target 232.66667
 
-## New headlines this run (1)
-- [management_regulatory] [Primer: Meesho (MEESHO IN) - Dec 2026 - Smartkarma](https://news.google.com/rss/articles/CBMioAFBVV95cUxNZE5LWU4ycXRyYmxiRzU1eFBKVUFSczFlWi1yTjVvNUZoWFVMVTgzLXhodHhZTzF4MkphOXFIX19IcGpLbmIyZHk0MktkSFN6Y1pwUUZ3ZVhLbnpFcUQ1X01BZVQwTWU3aG1Wa1hnX0t6SzBmUkNFRXRteWdTeWZTUEJjRmRtOVQtUGZsUEZhaTQ2Tl9BQnlGQzhhc2FkaGR6?oc=5) - Smartkarma
+## New headlines this run (0)
 
 _Automated research, not financial advice._

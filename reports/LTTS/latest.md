@@ -1,16 +1,16 @@
-# L&T Technology Services Limited (LTTS) - 19 Dec 2026, 13:32 IST
+# L&T Technology Services Limited (LTTS) - 19 Dec 2026, 15:30 IST
 **Why it is on the watchlist:** Score 5.4: 3M +34%, 6M +30%, fundamentals +0, news +1
 
-## Signal: **HOLD**
-Score +1.5 (technical -3, fundamental +3, news +1 x1.5, institutional/market +0)  Confidence: low (no AI analysis)
+## Signal: **BUY**
+Score +7.5 (technical +3, fundamental +2, news +1 x1.5, institutional/market +1)  Confidence: low (no AI analysis)
 
-**Price:** Rsnan  | 1M +nan% | 3M +nan% | 1Y +nan% | 3Y +nan%
-**Yearly returns:** {'year_-1_to_-0': nan, 'year_-2_to_-1': -12.5}  | Max drawdown 3Y -46% | RSI nan
-**Trend:** price below 200-DMA; 52W range Rs3026-4621
+**Price:** Rs4525.2  | 1M +12.1% | 3M +36.8% | 1Y -1.4% | 3Y -9.1%
+**Yearly returns:** {'year_-1_to_-0': -1.4, 'year_-2_to_-1': -12.5}  | Max drawdown 3Y -46% | RSI 57
+**Trend:** price above 200-DMA; 52W range Rs3026-4621
 
 ## Institutional & market signals
 _Market:_ Nifty 25729 (3M +10.6%) | India VIX 13.4 | FII net last 5 sessions Rs10,393 cr, DII Rs-890 cr
-**Relative strength vs Nifty (3M):** +nan pts
+**Relative strength vs Nifty (3M):** +26.2 pts
 **Ownership:** insiders 73.5%, institutions 13.6%
 **Promoter holding:** 73.51% (-0.07 pts since Dec 2025)
 - Filing (19-Dec-2026 12:02:42): Updates - L&T Technology Services Limited has informed the Exchange regarding 'Request for re-classification received from L&T Metro Rail (Hyderabad) Limited'.
@@ -27,8 +27,6 @@ L&T Technology Services Limited operates as an engineering research and developm
 **Management:** Mr. Amit Pal Singh Chadha - CEO, MD & Whole Time Director; Mr. Rajeev Trilokinath Gupta - Chief Financial Officer & Executive Director; Mr. Prasad Vishnu Shanbhag - Company Secretary & Compliance Officer; Mr. Alind  Saxena - President of Strategic Initiatives & Growth Markets and Executive Director; Mr. Mritunjay Kumar Singh - Chief Operating Officer; Mr. Ashish  Khushu - Chief Technology Officer
 **Valuation:** PE 35.296886 | P/B 6.742462 | ROE 0.20207001 | D/E 7.863 | Analyst target 3903.258
 
-## New headlines this run (2)
-- [general] [L&T Technology Services LTTS Promoter Group Re-classification 2026 - Kalkine India](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPT0VzdEhKeUlqOThLM0ctcWx6QUhTbkVRQXFxQXRpR1JRSnpSS29FTDBMNzZ2clhUZEhkbktrOVc4SEd5NlFyYmY0anpDbWRWS3BSMUFfU3Z2cVNVOUMtbDc2NDRNRXphcnV0ZVBJWHdOUWVTeVpYTmdacDI5cWRXbFZFMk9HX3dzVWtZNDdQUjNZZ0RCSi04R3dCSXpaQkljV1N5SlhMN2QtZ1RjZjVKZDRNQWdSX1JSX0xsdzRocWZsNmFBZGl6NGJiU0ZjdWE4SU9zNnppOA?oc=5) - Kalkine India
-- [general] [L&T Technology Services receives request from LTMRHL for reclassification from promoter group - Business Upturn](https://news.google.com/rss/articles/CBMiygFBVV95cUxPV3ZoT2ktRzZmaW11Sl9pUEdUb1gtQVFTQXdzM3FIcVIzVVZhV3ZZWjFTTnJhXzllVFhDdkhZZjRXM0NtNFgwUEVfdEM3eGNuMUI3elAyZkpZQ3VVeU9hTnFEOVB6OTJYNkNPb2h0TVNVLWp5bkNmLVRyaFdQcDdTaHI1TnRTOVZwVmNNM0txbGhIblhMQnRRYlB0a1cwRnphdzkycTQweEZhSlFLVzVmcUMyX3gwMjJFZWROWU9nUFltQk5HWW1XNkRB?oc=5) - Business Upturn
+## New headlines this run (0)
 
 _Automated research, not financial advice._
