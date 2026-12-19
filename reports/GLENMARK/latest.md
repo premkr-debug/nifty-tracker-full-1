@@ -1,4 +1,4 @@
-# Glenmark Pharmaceuticals Limited (GLENMARK) - 19 Dec 2026, 15:30 IST
+# Glenmark Pharmaceuticals Limited (GLENMARK) - 19 Dec 2026, 19:28 IST
 **Why it is on the watchlist:** Score 4.0: 3M +37%, 6M +54%, fundamentals +0, news +0
 
 ## Signal: **HOLD**
@@ -27,7 +27,6 @@ Glenmark Pharmaceuticals Limited, together with its subsidiaries, research, deve
 **Management:** Mr. Glenn Mario Saldanha - Chairman, MD & CEO; Mr. Anurag  Mantri - Global CFO & Executive Director; Ms. Cherylann Maria Pinto B.Pharm - Executive Director of Corporate Services & Executive Director; Mr. Alind  Sharma - President & Chief Human Resources Officer; Mr. Ulhas R. Dhuppad - President & Head of Global Pharmaceutical Development; Mr. Indrajit  Bose - President & Chief Quality Officer
 **Valuation:** PE 64.020905 | P/B 8.171654 | ROE 0.13958 | D/E 12.553 | Analyst target 2945.0908
 
-## New headlines this run (1)
-- [products] [Glenmark Settles U.S. Indirect Reseller Antitrust Claims for $6.6 Million Without Admitting Liability | EquityBulls - Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE4ySW50VmpjVWlmXzRoMGJrQjVCeWY4bThpamtBQ09HQ0p3al8waENlTFJZRWlkOFUxbHlN?oc=5) - Howl.Link
+## New headlines this run (0)
 
 _Automated research, not financial advice._

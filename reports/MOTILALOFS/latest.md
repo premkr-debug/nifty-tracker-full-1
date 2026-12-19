@@ -1,4 +1,4 @@
-# Motilal Oswal Financial Services Limited (MOTILALOFS) - 19 Dec 2026, 15:30 IST
+# Motilal Oswal Financial Services Limited (MOTILALOFS) - 19 Dec 2026, 19:28 IST
 **Why it is on the watchlist:** Score 3.9: 3M +32%, 6M +36%, fundamentals +0, news +0
 
 ## Signal: **BUY**
@@ -24,8 +24,9 @@ _Market:_ Nifty 25729 (3M +10.6%) | India VIX 13.4 | FII net last 5 sessions Rs1
 Motilal Oswal Financial Services Limited offers financial services in India. It operates through Wealth Management, Capital Markets, Asset and Private Wealth Management, Home Finance, and Treasury Investments segments. The company offers wealth and asset management, private wealth management, and home finance; stock broking, securities brokerage, investment funds shares brokerage, and commodity contracts brokerage services; and financial and insurance services. It also offers institutional equities services, including cash and derivatives; private equity services; and investment banking services. It serves high net worth individuals; and mutual funds, foreign institutional investors, financial institutions, and corporate clients. Motilal Oswal Financial Services Limited was founded in 1987 and is headquartered in Mumbai, India.
 
 **Management:** Mr. Raamdeo Ramgopal Agrawal - Co-Founder & Non-Executive Non-Independent Chairman; Mr. Motilal Gopilal Oswal - Co-Founder, CEO, MD & Executive Director; Mr. Shalibhadra  Shah - Group Chief Financial Officer; Mr. Rajat  Rajgarhia - CEO of Institutional Equities Business & Whole-time Director; Mr. Ajay Kumar Menon - CEO, Wealth Management Business & Whole-time Director; Mr. Navin  Agarwal CA, CFA, CS, ICWA - Group MD & Executive Director
-**Valuation:** PE 29.9182 | P/B 5.1040025 | ROE 0.18935 | D/E 172.269 | Analyst target 1197.2
+**Valuation:** PE 29.891033 | P/B 5.1040025 | ROE 0.18935 | D/E 172.269 | Analyst target 1197.2
 
-## New headlines this run (0)
+## New headlines this run (1)
+- [general] [Top 10 Best Wealth Management Firms In India In 2027 - Inventiva](https://news.google.com/rss/articles/CBMikgFBVV95cUxPYUVNMjY2RVZzNkJxSW4zOGxyZmtsV1VPWXN3VmMwUzBVR05tUk05VVhIWUxVUUVBZUhWMGxLdGlQc21JR3VTQVJVeWxlekZ2OFVRMGVRWEpScWlfdnVSc1FEVDI4VFNVc0FKWUxRbVRyTWJNSzFzTVBCZlJqc1pyWHhZT2d6b0F3RFI2NkxOclhJZw?oc=5) - Inventiva
 
 _Automated research, not financial advice._
