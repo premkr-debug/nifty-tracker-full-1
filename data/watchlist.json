@@ -1,26 +1,26 @@
 {
- "selected_on": "2026-12-12",
+ "selected_on": "2026-12-19",
  "pinned": [],
  "picks": [
   {
-   "symbol": "HCLTECH",
-   "reason": "Score 7.4: 3M +23%, 6M +40%, fundamentals +2, news +1"
+   "symbol": "LTTS",
+   "reason": "Score 5.4: 3M +34%, 6M +30%, fundamentals +0, news +1"
   },
   {
-   "symbol": "MCX",
-   "reason": "Score 6.9: 3M +23%, 6M +50%, fundamentals +3, news +0"
+   "symbol": "GLENMARK",
+   "reason": "Score 4.0: 3M +37%, 6M +54%, fundamentals +0, news +0"
   },
   {
-   "symbol": "TECHM",
-   "reason": "Score 6.8: 3M +23%, 6M +33%, fundamentals +3, news +0"
+   "symbol": "MOTILALOFS",
+   "reason": "Score 3.9: 3M +32%, 6M +36%, fundamentals +0, news +0"
   },
   {
-   "symbol": "GROWW",
-   "reason": "Score 6.7: 3M +20%, 6M +22%, fundamentals +3, news +0"
+   "symbol": "MEESHO",
+   "reason": "Score 3.9: 3M +24%, 6M +60%, fundamentals +0, news +0"
   },
   {
-   "symbol": "UNOMINDA",
-   "reason": "Score 6.7: 3M +14%, 6M +31%, fundamentals +3, news +0"
+   "symbol": "FLUOROCHEM",
+   "reason": "Score 3.9: 3M +22%, 6M +51%, fundamentals +0, news +0"
   }
  ]
 }

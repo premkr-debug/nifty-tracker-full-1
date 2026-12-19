@@ -1,11 +1,11 @@
-# Summary - 18 Dec 2026, 19:45 IST
+# Summary - 19 Dec 2026, 07:44 IST
 
 Ranked best -> weakest:
 
-| symbol   |   price | signal   | action   |   score |   inst |   new |
-|:---------|--------:|:---------|:---------|--------:|-------:|------:|
-| HCLTECH  | 1446.1  | BUY      | BUY      |     9   |      1 |     4 |
-| UNOMINDA | 1377    | BUY      | BUY      |     8.5 |      1 |     1 |
-| MCX      | 4140.5  | BUY      | BUY      |     7   |      1 |     1 |
-| GROWW    |  246.12 | BUY      | BUY      |     7   |      2 |     0 |
-| TECHM    |  960.8  | BUY      | BUY      |     5.5 |      1 |     3 |
+| symbol     |   price | signal   | action   |   score |   inst |   new |
+|:-----------|--------:|:---------|:---------|--------:|-------:|------:|
+| LTTS       |     nan | HOLD     | HOLD     |     0   |      0 |    25 |
+| FLUOROCHEM |     nan | SELL     | SELL     |    -2   |      1 |     2 |
+| MEESHO     |     nan | SELL     | SELL     |    -2.5 |     -1 |    54 |
+| MOTILALOFS |     nan | SELL     | SELL     |    -3   |      0 |     7 |
+| GLENMARK   |     nan | SELL     | SELL     |    -5.5 |     -1 |    38 |
