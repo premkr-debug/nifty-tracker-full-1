@@ -1,4 +1,4 @@
-# Glenmark Pharmaceuticals Limited (GLENMARK) - 20 Dec 2026, 15:29 IST
+# Glenmark Pharmaceuticals Limited (GLENMARK) - 20 Dec 2026, 19:51 IST
 **Why it is on the watchlist:** Score 4.0: 3M +37%, 6M +54%, fundamentals +0, news +0
 
 ## Signal: **HOLD**
@@ -28,7 +28,7 @@ Glenmark Pharmaceuticals Limited, together with its subsidiaries, research, deve
 **Valuation:** PE 64.020905 | P/B 8.171654 | ROE 0.13958 | D/E 12.553 | Analyst target 2945.0908
 
 ## New headlines this run (2)
-- [general] [USFDA Clears Glenmark's Cancer Drug to Enter First-in-Human Clinical Trials - Medical Dialogues](https://news.google.com/rss/articles/CBMiygFBVV95cUxNWXFkTDBuOVdOaDIwbE5YRzJ2MWJVZU1MSjBoQjNUQUtqQTlQbkc2RW8tTWdlS282ZWRSTXpDZU9zbzBYd1ZGdHJQS1F4eVZGb2tnRVREdHJSZ2JjM3lKbWxJZW9RNWFqbmpZRThPR0JmYmJqSmJfQTJOV3VpRjl4bTY4UlRjQ09EX0xGM3pyMkFuQmozRlA5dmhucmYxMmZKVTFIeE5FX2JUM2RnY0I0aVplSDUyMnl1czFzd0lscnZHUVFLUGgyZFZn0gHPAUFVX3lxTE5ycEw5Tmxua0k2QlQ0ZUxBX2NmbXlBNTA4dTdIcmJONTl1YWhLb3ZkOThObXlndDBjYi1XbmF5ejVRall2SExWM2NYYVItTDlvaks0WnhVS3ktTm9uQTlrWTRXVnJmLUNLQnlPRExLZGFtQ0NZT05QOG1EYnpKeHNxOEdmaDhnNUxtU2IycG5KaUtXWmx4NEN4c1FudlhxalYtaGVyLS03dVZmcDhBVjRMTkJIWjB1eW95cmVGRzBwRzlOeEhwMllrbEhOamVIWQ?oc=5) - Medical Dialogues
-- [deals] [Overview of the H2 Antagonists Market Highlighting Major Trends and Industry Progress - openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxQOURyMXhwRFhnUG0wOEJMNjBYY3pzYlBkc0JWekwwQ3FKUGhCWVhrNzlPTGFWRUxYSUZqVTFuQzRPQzJuT3lrNEFwYjhRYk1scGJScFA2djVnOENfNXdvNi0zVG81UWRVaG4yTkZva3VRMnAyVkFENG5fU0Rxa2I4cmQ0Zm1kdnVGVlJ0b2FQQkc1dVgxUlIyZHUyWGhidWFq?oc=5) - openPR.com
+- [deals] [Biocon Limited (BIOCON.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiWEFVX3lxTE44YlBfNU9saEFFLTNUZFl0TmpMNDZyeGxyUUlDbG5BZHJvVHlpNFZhNW9iQjk1TEVyMHgtdEZzRERxeWtEbXJweGRQWS1mT3FLWFR1cEhBNHk?oc=5) - Yahoo! Finance Canada
+- [management_regulatory] [Glenmark Pharmaceuticals Inc., USA Launches Sucralfate Oral Suspension, 1 g/10 mL - PR Newswire](https://news.google.com/rss/articles/CBMizgFBVV95cUxNRGVtcFJ4SmxRZUlDa3pVVDlPZ0dNMUdGZTBzV2pDaGJHVWtpazVBczh6eEpnenF3NGRGS1ZGbGVMQlJ5RjBQbVc5U3ZnY285UUxCNkJpeEJoUVdhS3paM3d5X1lhVnpxdWphNGY1TzZjckNBakJyQmJPc0NvTnBBRVR3ZVAwU3FLWXhwNDNpZEZjMVBTZ25DakU2Zk1TVnJ2OTRUOGMzdi1ydFRCOG9MQ0MzSVpSLV9mbVJSVHU4a04yeDQyYXBXYkcyYUptdw?oc=5) - PR Newswire
 
 _Automated research, not financial advice._

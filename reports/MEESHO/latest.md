@@ -1,4 +1,4 @@
-# Meesho Limited (MEESHO) - 20 Dec 2026, 15:29 IST
+# Meesho Limited (MEESHO) - 20 Dec 2026, 19:51 IST
 **Why it is on the watchlist:** Score 3.9: 3M +24%, 6M +60%, fundamentals +0, news +0
 
 ## Signal: **HOLD**
@@ -23,9 +23,12 @@ _Market:_ Nifty 25729 (3M +10.6%) | India VIX 13.4 | FII net last 5 sessions Rs1
 ## Company
 Meesho Limited operates an e-commerce marketplace in India. It operates in two segments, Marketplace and New Initiatives. The company operates Meesho, an online platform that connects consumers, sellers, logistics partners, and content creators; displays ads; and provides logistics services comprising order management, order pickup, transportation, and delivery. It also provides digital financial and AI agentic services. The company was incorporated in 2015 and is based in Bengaluru, India. Meesho Limited operates as a subsidiary of Meesho Inc.
 
-**Management:** Mr. Vidit  Aatrey - Co-Founder, Chairman, MD & CEO; Mr. Sanjeev Kumar Barnwal - CTO & Whole-Time Director; Mr. Dhiresh  Bansal - Chief Financial Officer; Mr. Karthik  Chandrashekar - Head of Corporate Development & Investor Relations; Mr. Rahul  Bhardwaj - Company Secretary & Compliance Officer; Mr. Debdoot  Mukherjee - Chief Data Scientist
+**Management:** Mr. Vidit  Aatrey - Co-Founder, Chairman, MD & CEO; Mr. Sanjeev Kumar Barnwal - CTO & Whole-Time Director; Mr. Dhiresh  Bansal - Chief Financial Officer; Mr. Karthik  Chandrashekar - Head of Corporate Development & Investor Relations; Mr. Rahul  Bhardwaj - Company Secretary & Compliance Officer; Mr. Sidharth  Ananthakrishnan - Chief Human Resources Officer
 **Valuation:** PE None | P/B 30.364372 | ROE -0.36481 | D/E 1.161 | Analyst target 232.66667
 
-## New headlines this run (0)
+## New headlines this run (3)
+- [deals] [MEESHO LIMITED Share Price - Upstox](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1naE1vQjdiUWJSS2xLZ2x6ZE41ZGd2T2UtTWFjTWFzZU5kQ2lBQ3gxOThkeUpJVXFOdWdHeTJnQ1JTUllPN2Qza1BnQ2xZXzhNVDhJUFd4RVh0Qm02UFJsMWtVWQ?oc=5) - Upstox
+- [deals] [Meesho files inaugural BRSR for FY26 with ₹63,809 crore turnover - scanx.trade](https://news.google.com/rss/articles/CBMisAFBVV95cUxQb2NOQ2UtZWI1OElwNVdGcFAxSUZVdzBtaGc3bG5fa2w4T0d6VmpiUVpzNG9aZGJrZTV2VktqMmh4a0pDZWFMTjV5NllPLThEblhoU2hmeFVrVFVMREJ1blpfZXV0VmNLRGdRNXljdUVUSi1ZWGt6MjFCeFJYbVY5dGpUbS04YUNPVmN3NjRMazVjSTZlMWYzbjN6bUJPdnpoOWlSeGlMTGRrYkN5TjNpZQ?oc=5) - scanx.trade
+- [deals] [Sidharth Ananthakrishnan Elevated to Chief Human Resources Officer at Meesho - https://hrtoday.in/](https://news.google.com/rss/articles/CBMinAFBVV95cUxPdmViQTk1eEhVY1p3ejJGejRMZHhKRVRNR0l2cEw3Q0F1eHdvaHhUWnpkUkdya3lvVXVvTVBrZU04NDBhcU1aZVFJQUlLM0RrSTE4dERGRmtzUW92YnMtcGxoSkxtZWNmTmMtSDRiTnNDOExxZFNYcXNuTmctUXJSejZZNWQwUEdmSjVic1V5eEl3cG1Xa09KdFdyc3E?oc=5) - https://hrtoday.in/
 
 _Automated research, not financial advice._
