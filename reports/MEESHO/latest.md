@@ -1,4 +1,4 @@
-# Meesho Limited (MEESHO) - 20 Dec 2026, 13:34 IST
+# Meesho Limited (MEESHO) - 20 Dec 2026, 15:29 IST
 **Why it is on the watchlist:** Score 3.9: 3M +24%, 6M +60%, fundamentals +0, news +0
 
 ## Signal: **HOLD**

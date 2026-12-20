@@ -1,4 +1,4 @@
-# Glenmark Pharmaceuticals Limited (GLENMARK) - 20 Dec 2026, 13:34 IST
+# Glenmark Pharmaceuticals Limited (GLENMARK) - 20 Dec 2026, 15:29 IST
 **Why it is on the watchlist:** Score 4.0: 3M +37%, 6M +54%, fundamentals +0, news +0
 
 ## Signal: **HOLD**
@@ -27,6 +27,8 @@ Glenmark Pharmaceuticals Limited, together with its subsidiaries, research, deve
 **Management:** Mr. Glenn Mario Saldanha - Chairman, MD & CEO; Mr. Anurag  Mantri - Global CFO & Executive Director; Ms. Cherylann Maria Pinto B.Pharm - Executive Director of Corporate Services & Executive Director; Mr. Alind  Sharma - President & Chief Human Resources Officer; Mr. Ulhas R. Dhuppad - President & Head of Global Pharmaceutical Development; Mr. Indrajit  Bose - President & Chief Quality Officer
 **Valuation:** PE 64.020905 | P/B 8.171654 | ROE 0.13958 | D/E 12.553 | Analyst target 2945.0908
 
-## New headlines this run (0)
+## New headlines this run (2)
+- [general] [USFDA Clears Glenmark's Cancer Drug to Enter First-in-Human Clinical Trials - Medical Dialogues](https://news.google.com/rss/articles/CBMiygFBVV95cUxNWXFkTDBuOVdOaDIwbE5YRzJ2MWJVZU1MSjBoQjNUQUtqQTlQbkc2RW8tTWdlS282ZWRSTXpDZU9zbzBYd1ZGdHJQS1F4eVZGb2tnRVREdHJSZ2JjM3lKbWxJZW9RNWFqbmpZRThPR0JmYmJqSmJfQTJOV3VpRjl4bTY4UlRjQ09EX0xGM3pyMkFuQmozRlA5dmhucmYxMmZKVTFIeE5FX2JUM2RnY0I0aVplSDUyMnl1czFzd0lscnZHUVFLUGgyZFZn0gHPAUFVX3lxTE5ycEw5Tmxua0k2QlQ0ZUxBX2NmbXlBNTA4dTdIcmJONTl1YWhLb3ZkOThObXlndDBjYi1XbmF5ejVRall2SExWM2NYYVItTDlvaks0WnhVS3ktTm9uQTlrWTRXVnJmLUNLQnlPRExLZGFtQ0NZT05QOG1EYnpKeHNxOEdmaDhnNUxtU2IycG5KaUtXWmx4NEN4c1FudlhxalYtaGVyLS03dVZmcDhBVjRMTkJIWjB1eW95cmVGRzBwRzlOeEhwMllrbEhOamVIWQ?oc=5) - Medical Dialogues
+- [deals] [Overview of the H2 Antagonists Market Highlighting Major Trends and Industry Progress - openPR.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxQOURyMXhwRFhnUG0wOEJMNjBYY3pzYlBkc0JWekwwQ3FKUGhCWVhrNzlPTGFWRUxYSUZqVTFuQzRPQzJuT3lrNEFwYjhRYk1scGJScFA2djVnOENfNXdvNi0zVG81UWRVaG4yTkZva3VRMnAyVkFENG5fU0Rxa2I4cmQ0Zm1kdnVGVlJ0b2FQQkc1dVgxUlIyZHUyWGhidWFq?oc=5) - openPR.com
 
 _Automated research, not financial advice._
