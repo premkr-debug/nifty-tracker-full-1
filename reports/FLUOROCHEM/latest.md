@@ -1,4 +1,4 @@
-# Gujarat Fluorochemicals Limited (FLUOROCHEM) - 19 Dec 2026, 19:28 IST
+# Gujarat Fluorochemicals Limited (FLUOROCHEM) - 20 Dec 2026, 07:38 IST
 **Why it is on the watchlist:** Score 3.9: 3M +22%, 6M +51%, fundamentals +0, news +0
 
 ## Signal: **BUY**
@@ -21,6 +21,7 @@ Gujarat Fluorochemicals Limited engages in the manufacture and trading of refrig
 **Management:** Mr. Vivek Kumar Jain - Chairman & MD; Mr. Niraj Kishore Agnihotri - Whole-Time Director; Dr. Bir  Kapoor - Deputy MD & Non-Independent Director; Mr. Manoj  Agrawal - Chief Financial Officer; Mr. Anil V Killarikar - Chief Operations Officer; Mr. Vitthal Genbhau Gund - CTO & President-R&D
 **Valuation:** PE 89.94368 | P/B 7.320894 | ROE 0.08299 | D/E 26.223 | Analyst target 5061.706
 
-## New headlines this run (0)
+## New headlines this run (1)
+- [general] [Gujarat Fluorochemicals EBITDA up 32% in Q2FY27; EV capex delayed - scanx.trade](https://news.google.com/rss/articles/CBMivgFBVV95cUxNd0NqaUY4MEphSnl2OU9UblhrdFpDcDBYXzRlaWE2UEkzakgtaUxMNXAtYVpJWEN6bXN1RVFsanFqRmt1M0hkaVNTZHNHN3NCM3Y0WkVfdTdoaUtWRW42STFRUkNRRThsNDRzZWgtWmc5QlBadnRQM0NlTFhObDlESlowb0lCX18zYy1uN1p2YTZ5ck1nQ1lVc1loSGNfRTJRV0xWUUNNNEEwTWtTSm9iZ3plOGlMSWxoNUxiYXZ3?oc=5) - scanx.trade
 
 _Automated research, not financial advice._

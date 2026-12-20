@@ -1,4 +1,4 @@
-# Motilal Oswal Financial Services Limited (MOTILALOFS) - 19 Dec 2026, 19:28 IST
+# Motilal Oswal Financial Services Limited (MOTILALOFS) - 20 Dec 2026, 07:38 IST
 **Why it is on the watchlist:** Score 3.9: 3M +32%, 6M +36%, fundamentals +0, news +0
 
 ## Signal: **BUY**
@@ -26,7 +26,8 @@ Motilal Oswal Financial Services Limited offers financial services in India. It 
 **Management:** Mr. Raamdeo Ramgopal Agrawal - Co-Founder & Non-Executive Non-Independent Chairman; Mr. Motilal Gopilal Oswal - Co-Founder, CEO, MD & Executive Director; Mr. Shalibhadra  Shah - Group Chief Financial Officer; Mr. Rajat  Rajgarhia - CEO of Institutional Equities Business & Whole-time Director; Mr. Ajay Kumar Menon - CEO, Wealth Management Business & Whole-time Director; Mr. Navin  Agarwal CA, CFA, CS, ICWA - Group MD & Executive Director
 **Valuation:** PE 29.891033 | P/B 5.1040025 | ROE 0.18935 | D/E 172.269 | Analyst target 1197.2
 
-## New headlines this run (1)
-- [general] [Top 10 Best Wealth Management Firms In India In 2027 - Inventiva](https://news.google.com/rss/articles/CBMikgFBVV95cUxPYUVNMjY2RVZzNkJxSW4zOGxyZmtsV1VPWXN3VmMwUzBVR05tUk05VVhIWUxVUUVBZUhWMGxLdGlQc21JR3VTQVJVeWxlekZ2OFVRMGVRWEpScWlfdnVSc1FEVDI4VFNVc0FKWUxRbVRyTWJNSzFzTVBCZlJqc1pyWHhZT2d6b0F3RFI2NkxOclhJZw?oc=5) - Inventiva
+## New headlines this run (2)
+- [deals] [PNB Housing Finance shares rally 25% in one year- Motilal Oswal sees another 34% upside - Should you buy? Target price - IndiaIPO](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZTJDbTN0VHAySHdtTGloSS0yQ0dOdlAzRktURHVMclJodXZpSUM1NWNNeWowUDBvX184ZmdrSG9YQmZ3d2I0VG42Rng3WV9nams2bjVmRVZWcG5GaTJnTU93SWFDYnJucFhiZklURGFDSEhfMGhmV3RhNzE2NFRPaUl1c3ZwWmROWm41b28tZml5SG1uUGhqaVBDV1d0TmxfS01sRG1ya2F4SDk3OVMyZGpCcHJSRV9nNTkwUXNEb3puMm01MWNwSEtVbEk0QjJKa3g5VGYxN09oNmdtVTJNR3dn?oc=5) - IndiaIPO
+- [management_regulatory] [Motilal Oswal 31st Annual Wealth Creation Study 2026 - Passionate In Marketing](https://news.google.com/rss/articles/CBMimwFBVV95cUxPUnJLcXJ0Y095TjVuUktZeUlOOHNRNEFNcEhZN0ZfYWdacDhEeTVQbWt1aXdTanB2STdZclpobGw2aVBBUHI5T3ZYVktUaUljdlBaaWoyRE15U1hpa3BEcHR6MEplMzNMSE44cFgtcEVOOTJoZEktVEM0VHB3YS11alVYMnFHWjBpbzBFV2h2ZEF3LWNkVTNQYmd5Yw?oc=5) - Passionate In Marketing
 
 _Automated research, not financial advice._

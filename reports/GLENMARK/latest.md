@@ -1,4 +1,4 @@
-# Glenmark Pharmaceuticals Limited (GLENMARK) - 19 Dec 2026, 19:28 IST
+# Glenmark Pharmaceuticals Limited (GLENMARK) - 20 Dec 2026, 07:38 IST
 **Why it is on the watchlist:** Score 4.0: 3M +37%, 6M +54%, fundamentals +0, news +0
 
 ## Signal: **HOLD**
@@ -27,6 +27,10 @@ Glenmark Pharmaceuticals Limited, together with its subsidiaries, research, deve
 **Management:** Mr. Glenn Mario Saldanha - Chairman, MD & CEO; Mr. Anurag  Mantri - Global CFO & Executive Director; Ms. Cherylann Maria Pinto B.Pharm - Executive Director of Corporate Services & Executive Director; Mr. Alind  Sharma - President & Chief Human Resources Officer; Mr. Ulhas R. Dhuppad - President & Head of Global Pharmaceutical Development; Mr. Indrajit  Bose - President & Chief Quality Officer
 **Valuation:** PE 64.020905 | P/B 8.171654 | ROE 0.13958 | D/E 12.553 | Analyst target 2945.0908
 
-## New headlines this run (0)
+## New headlines this run (4)
+- [deals] [Encube Ethicals Limited (ENCUBE.BO) company profile and facts - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PRHRkUXJiUVk4Tk40clZEWERURUJyR091dnRFdWIybjliZWZFWVRfZHYzc3N6SVVVZ2RtcWU0cXRudnFxWHpXakx5NkJCUC0zaE5zSXpFT1hRWVktdVluU0oyaw?oc=5) - Yahoo Finance UK
+- [deals] [Sun Pharmaceutical Industries Limited (SUNPHARMA.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0SFg1cUYzVVBWT19FYVBESDBQTkc1UmdzZkhjeDlFUkRZV0ZRYWpHc2hsQ20xdzhyZjBFY0pxRHZJckN2ckxJMUxfZ1JPdHR4R1l0TFJ6N1I3SHhm?oc=5) - Yahoo! Finance Canada
+- [management_regulatory] [Biocon Limited (BIOCON.NS) stock price, news, quote and history - Yahoo Finance Australia](https://news.google.com/rss/articles/CBMiWEFVX3lxTFB5aHJ6RWZVUU80ajhfQnE2YmZ5V2VZeUVVVllGVjFoRVpNeDV4ZDFra2J1WGFva1ZnUVIySnVMd0h0V0k5WGpoTGh1ZUhpMUZwY2RlM1pJWmc?oc=5) - Yahoo Finance Australia
+- [results] [Glenmark Settles U.S. Indirect Reseller Antitrust Claims for $6.6 Million Without Admitting Liability - EquityBulls](https://news.google.com/rss/articles/CBMimwFBVV95cUxPMlRVVHgwdVBWY1hkME81NF92Qm0yaTNORTZsWGhzaGN2RF9GU185blJfZHFYTlBScWktQlU4N1A1MEE2ZWxNQk9GY1c5bHZzTG1qa29yR3RtVmJueGdUcU1rZ3RXRGY1TEJic3NLUEZMOU1tT3ZyUEV6bHhLUDk0NEt5eVNLR3lfM1lKaVVmNHdSUDdlY0NseFZLQQ?oc=5) - EquityBulls
 
 _Automated research, not financial advice._

@@ -1,4 +1,4 @@
-# Meesho Limited (MEESHO) - 19 Dec 2026, 19:28 IST
+# Meesho Limited (MEESHO) - 20 Dec 2026, 07:38 IST
 **Why it is on the watchlist:** Score 3.9: 3M +24%, 6M +60%, fundamentals +0, news +0
 
 ## Signal: **HOLD**
@@ -26,6 +26,8 @@ Meesho Limited operates an e-commerce marketplace in India. It operates in two s
 **Management:** Mr. Vidit  Aatrey - Co-Founder, Chairman, MD & CEO; Mr. Sanjeev Kumar Barnwal - CTO & Whole-Time Director; Mr. Dhiresh  Bansal - Chief Financial Officer; Mr. Karthik  Chandrashekar - Head of Corporate Development & Investor Relations; Mr. Rahul  Bhardwaj - Company Secretary & Compliance Officer; Mr. Debdoot  Mukherjee - Chief Data Scientist
 **Valuation:** PE None | P/B 30.364372 | ROE -0.36481 | D/E 1.161 | Analyst target 232.66667
 
-## New headlines this run (0)
+## New headlines this run (2)
+- [general] [Swiggy Limited (SWIGGY.NS) stock price, news, quote and history - Yahoo Finance Singapore](https://news.google.com/rss/articles/CBMiWEFVX3lxTE40S1c0N29ob0RTaFVnTXdNWGRDVl9Yc1JWN1RtWVlMaGQ4bktZZVFreEFVX25EeFVMQm9RRUVlcmU0aHFEQjJaM2NWTW5MLVRJU2xyOEtmR04?oc=5) - Yahoo Finance Singapore
+- [results] [Meesho Limited Announces Appointment of Sidharth Ananthakrishnan as Chief Human Resources Officer - www.marketscreener.com](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWG1WTTgtanI0TWc4SkJvenVmWUJfWWVJNjhMSkxOUHFNcUJZcFdzckRuZ25YMzh5RXlhY0EzWDQ0UDR0a3JMR092eDd4TGdKZFJieWdwNUVSdzV3STZTeHVPR1BBeWZ6OXhMRWNJSjBPNE9ZallZbUNOOVJWOThWQl9WSENzdVRYYXd4TE8wc0pzZkhfcEd5cTdZenNrblhycmRTNlVXempBTU9BTFd5MF9BNFQ2bGZJdWJHVWo5WmhTR2VFb1R5a0ppOU10Q3RHUkJSdE53ZlF3bkpMODlmRHd3dTk?oc=5) - www.marketscreener.com
 
 _Automated research, not financial advice._
