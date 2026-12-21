@@ -1,4 +1,4 @@
-# Motilal Oswal Financial Services Limited (MOTILALOFS) - 21 Dec 2026, 15:54 IST
+# Motilal Oswal Financial Services Limited (MOTILALOFS) - 21 Dec 2026, 19:51 IST
 **Why it is on the watchlist:** Score 3.9: 3M +32%, 6M +36%, fundamentals +0, news +0
 
 ## Signal: **BUY**
@@ -9,7 +9,7 @@ Score +3.5 (technical +3, fundamental +1, news -1 x1.5, institutional/market +1)
 **Trend:** price above 200-DMA; 52W range Rs628-1317
 
 ## Institutional & market signals
-_Market:_ Nifty 25563 (3M +9.5%) | India VIX 13.6 | FII net last 5 sessions Rs10,393 cr, DII Rs-890 cr
+_Market:_ Nifty 25563 (3M +9.5%) | India VIX 13.6 | FII net last 5 sessions Rs-778 cr, DII Rs5,952 cr
 **Relative strength vs Nifty (3M):** +20.1 pts
 **Ownership:** insiders 52.7%, institutions 29.5%
 **Promoter holding:** 66.71% (-0.91 pts since Dec 2025)
@@ -26,7 +26,9 @@ Motilal Oswal Financial Services Limited offers financial services in India. It 
 **Management:** Mr. Raamdeo Ramgopal Agrawal - Co-Founder & Non-Executive Non-Independent Chairman; Mr. Motilal Gopilal Oswal - Co-Founder, CEO, MD & Executive Director; Mr. Shalibhadra  Shah - Group Chief Financial Officer; Mr. Rajat  Rajgarhia - CEO of Institutional Equities Business & Whole-time Director; Mr. Ajay Kumar Menon - CEO, Wealth Management Business & Whole-time Director; Mr. Navin  Agarwal CA, CFA, CS, ICWA - Group MD & Executive Director
 **Valuation:** PE 29.716232 | P/B 5.074155 | ROE 0.18935 | D/E 172.269 | Analyst target 1197.2
 
-## New headlines this run (1)
-- [deals] [Azad Engineering Ltd. - Motilal Oswal](https://news.google.com/rss/articles/CBMib0FVX3lxTE9KUVM4VFQxNVhjWnM4RzBldkFNWmxBOTM4cDVwX1BoSE9lS0ZPdnJRVW9rb21ybkkwbEJxbndKM2gtSktXQ0Z2TzlxRUZjclpMeUkxZGhTd3NMMUFkVWxsYjRDcGVJdHFneUc4Vk1jUQ?oc=5) - Motilal Oswal
+## New headlines this run (3)
+- [general] [Vishal Mega Mart Ltd. - Motilal Oswal](https://news.google.com/rss/articles/CBMib0FVX3lxTE83ZFRUNHktLUpWQ2hPRUYyNVRmTEg0WDZIby1iUkJhM3plcjl2V2NMTmY0Wi0zSFg0eHp5NnRjSTQ0WTJ1XzA2SHVQNDlucE40cXhHVkllYVFQUlF5QkpMaEhfcmQzTnh3MXNreUVTTQ?oc=5) - Motilal Oswal
+- [general] [India Retail Credit Growth Amid Rising Risks - Motilal Oswal](https://news.google.com/rss/articles/CBMijwFBVV95cUxOeXBkN3FtVUtFUlJycE1IcXN6SzNqd3lDNVg2YVA2ZmpFX1o0cnJuMnlwY3ZmVW5KbFBHRkh2WURWNXFQZ2t4NE4tbTNaeHpLRWRpbkxuX0plblBkXzFIYnk4azR1SGV4eW4wb2RJOFJ6TkstcFhYZ0cwNThHc29Ib1FWd1NLYVZtLW5rWEI2Zw?oc=5) - Motilal Oswal
+- [deals] [Live Motilal Oswal Financial Services Limited (MOTILALOFS/INR) Technical Analysis - Traders Union](https://news.google.com/rss/articles/CBMid0FVX3lxTE9rdUlWaWIwNXBFT2JNU2ZHb0pNYjhOc0JxR0tkNE1LUHVpamlpT2UwOFExNXd2ZFhrOEJ6Z2hOMFh3VVVZRlk3YnV0VWJkVDZJczVsQkN4cG9qOWh1elZHTHh0QVZBcEJQVkM5eFJDNzRfbTZCZU5Z?oc=5) - Traders Union
 
 _Automated research, not financial advice._

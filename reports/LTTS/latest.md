@@ -1,4 +1,4 @@
-# L&T Technology Services Limited (LTTS) - 21 Dec 2026, 15:54 IST
+# L&T Technology Services Limited (LTTS) - 21 Dec 2026, 19:51 IST
 **Why it is on the watchlist:** Score 5.4: 3M +34%, 6M +30%, fundamentals +0, news +1
 
 ## Signal: **BUY**
@@ -9,7 +9,7 @@ Score +6.0 (technical +3, fundamental +2, news +0 x1.5, institutional/market +1)
 **Trend:** price above 200-DMA; 52W range Rs3026-4621
 
 ## Institutional & market signals
-_Market:_ Nifty 25563 (3M +9.5%) | India VIX 13.6 | FII net last 5 sessions Rs10,393 cr, DII Rs-890 cr
+_Market:_ Nifty 25563 (3M +9.5%) | India VIX 13.6 | FII net last 5 sessions Rs-778 cr, DII Rs5,952 cr
 **Relative strength vs Nifty (3M):** +25.9 pts
 **Ownership:** insiders 73.5%, institutions 13.6%
 **Promoter holding:** 73.51% (-0.07 pts since Dec 2025)

@@ -1,4 +1,4 @@
-# Glenmark Pharmaceuticals Limited (GLENMARK) - 21 Dec 2026, 15:54 IST
+# Glenmark Pharmaceuticals Limited (GLENMARK) - 21 Dec 2026, 19:51 IST
 **Why it is on the watchlist:** Score 4.0: 3M +37%, 6M +54%, fundamentals +0, news +0
 
 ## Signal: **HOLD**
@@ -9,7 +9,7 @@ Score +2.0 (technical +3, fundamental -1, news +0 x1.5, institutional/market +0)
 **Trend:** price above 200-DMA; 52W range Rs1918-3291
 
 ## Institutional & market signals
-_Market:_ Nifty 25563 (3M +9.5%) | India VIX 13.6 | FII net last 5 sessions Rs10,393 cr, DII Rs-890 cr
+_Market:_ Nifty 25563 (3M +9.5%) | India VIX 13.6 | FII net last 5 sessions Rs-778 cr, DII Rs5,952 cr
 **Relative strength vs Nifty (3M):** +24.9 pts
 **Ownership:** insiders 48.8%, institutions 26.5%
 **Promoter holding:** 46.65% (+0.00 pts since Dec 2025)

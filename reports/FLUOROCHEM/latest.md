@@ -1,4 +1,4 @@
-# Gujarat Fluorochemicals Limited (FLUOROCHEM) - 21 Dec 2026, 15:54 IST
+# Gujarat Fluorochemicals Limited (FLUOROCHEM) - 21 Dec 2026, 19:51 IST
 **Why it is on the watchlist:** Score 3.9: 3M +22%, 6M +51%, fundamentals +0, news +0
 
 ## Signal: **BUY**
@@ -9,7 +9,7 @@ Score +5.0 (technical +2, fundamental +1, news +0 x1.5, institutional/market +2)
 **Trend:** price above 200-DMA; 52W range Rs2978-5668
 
 ## Institutional & market signals
-_Market:_ Nifty 25563 (3M +9.5%) | India VIX 13.6 | FII net last 5 sessions Rs10,393 cr, DII Rs-890 cr
+_Market:_ Nifty 25563 (3M +9.5%) | India VIX 13.6 | FII net last 5 sessions Rs-778 cr, DII Rs5,952 cr
 **Relative strength vs Nifty (3M):** +11.4 pts
 **Ownership:** insiders 66.4%, institutions 14.4%
 **Latest quarter YoY:** revenue +45%, net profit +44%
