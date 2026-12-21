@@ -1,4 +1,4 @@
-# L&T Technology Services Limited (LTTS) - 20 Dec 2026, 19:51 IST
+# L&T Technology Services Limited (LTTS) - 21 Dec 2026, 08:02 IST
 **Why it is on the watchlist:** Score 5.4: 3M +34%, 6M +30%, fundamentals +0, news +1
 
 ## Signal: **BUY**
@@ -27,6 +27,8 @@ L&T Technology Services Limited operates as an engineering research and developm
 **Management:** Mr. Amit Pal Singh Chadha - CEO, MD & Whole Time Director; Mr. Rajeev Trilokinath Gupta - Chief Financial Officer & Executive Director; Mr. Prasad Vishnu Shanbhag - Company Secretary & Compliance Officer; Mr. Alind  Saxena - President of Strategic Initiatives & Growth Markets and Executive Director; Mr. Mritunjay Kumar Singh - Chief Operating Officer; Mr. Ashish  Khushu - Chief Technology Officer
 **Valuation:** PE 35.296886 | P/B 6.742462 | ROE 0.20207001 | D/E 7.863 | Analyst target 3903.258
 
-## New headlines this run (0)
+## New headlines this run (2)
+- [results] [Cyient Limited (CYIENT.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CTGpXaGJhQUhXa0ViLU5SdGYxTk03T1VGRkFtdUhSekpWMDVXSnVfWkZna1oyR041QzdHSjQtM256ZGRBLUVkbEU5VUNuWjJVNVp2ZEc3VEI?oc=5) - Yahoo! Finance Canada
+- [results] [Persistent Systems Limited (PERSISTENT.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LbFYxLXZ1a0g5V3FIUWZNOU0zeF8tTl96bkJqa3dYTnVQZUlmWm1scVg1V1gwM2xpMjNKWlBYc2NTSWFOaWJvREhpcGtyMk8xdXE0NGl1Z1pLcm84WHc?oc=5) - Yahoo! Finance Canada
 
 _Automated research, not financial advice._

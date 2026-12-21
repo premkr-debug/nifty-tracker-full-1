@@ -1,4 +1,4 @@
-# Glenmark Pharmaceuticals Limited (GLENMARK) - 20 Dec 2026, 19:51 IST
+# Glenmark Pharmaceuticals Limited (GLENMARK) - 21 Dec 2026, 08:02 IST
 **Why it is on the watchlist:** Score 4.0: 3M +37%, 6M +54%, fundamentals +0, news +0
 
 ## Signal: **HOLD**
@@ -27,8 +27,9 @@ Glenmark Pharmaceuticals Limited, together with its subsidiaries, research, deve
 **Management:** Mr. Glenn Mario Saldanha - Chairman, MD & CEO; Mr. Anurag  Mantri - Global CFO & Executive Director; Ms. Cherylann Maria Pinto B.Pharm - Executive Director of Corporate Services & Executive Director; Mr. Alind  Sharma - President & Chief Human Resources Officer; Mr. Ulhas R. Dhuppad - President & Head of Global Pharmaceutical Development; Mr. Indrajit  Bose - President & Chief Quality Officer
 **Valuation:** PE 64.020905 | P/B 8.171654 | ROE 0.13958 | D/E 12.553 | Analyst target 2945.0908
 
-## New headlines this run (2)
-- [deals] [Biocon Limited (BIOCON.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiWEFVX3lxTE44YlBfNU9saEFFLTNUZFl0TmpMNDZyeGxyUUlDbG5BZHJvVHlpNFZhNW9iQjk1TEVyMHgtdEZzRERxeWtEbXJweGRQWS1mT3FLWFR1cEhBNHk?oc=5) - Yahoo! Finance Canada
-- [management_regulatory] [Glenmark Pharmaceuticals Inc., USA Launches Sucralfate Oral Suspension, 1 g/10 mL - PR Newswire](https://news.google.com/rss/articles/CBMizgFBVV95cUxNRGVtcFJ4SmxRZUlDa3pVVDlPZ0dNMUdGZTBzV2pDaGJHVWtpazVBczh6eEpnenF3NGRGS1ZGbGVMQlJ5RjBQbVc5U3ZnY285UUxCNkJpeEJoUVdhS3paM3d5X1lhVnpxdWphNGY1TzZjckNBakJyQmJPc0NvTnBBRVR3ZVAwU3FLWXhwNDNpZEZjMVBTZ25DakU2Zk1TVnJ2OTRUOGMzdi1ydFRCOG9MQ0MzSVpSLV9mbVJSVHU4a04yeDQyYXBXYkcyYUptdw?oc=5) - PR Newswire
+## New headlines this run (3)
+- [deals] [Glenmark Pharmaceuticals (NSEI:GLENMARK) Stock Forecast & Analyst Predictions - Simply Wall St](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTEp5SHdSODR5WjlaWGFDWWctX19lSTBHYnA4REZoZ240MmxvSTR5N3NvdzY5TGpjN1paM0FxSU9oZi1CTFJ2ZzFhWWdNZUtGTVJwN1FGWGxiRThzTldMWnBpY1A5WHBWMVc5clpXYmExQjFvbmswYTl5aGs5ZC0tMUlFeWh2WFF6WmRacVZNV3lFejh0bEFKejA1Zmtvb2xYV3RBUy1VZEg1aUk?oc=5) - Simply Wall St
+- [deals] [Fortis Healthcare Limited (FORTIS.NS) stock price, news, quote and history - Yahoo Finance Singapore](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ET0kzVjhZbGZfTFN3SGYwRHR6cVI0WVR1OHo0OUZQV290d0tzenhITmFfd2NMcjZtUFM1UEl3elpWeXpDZy1BbUotUkI4QlZ4eExNQllZZ18?oc=5) - Yahoo Finance Singapore
+- [products] [Glenmark Pharmaceuticals Limited (GLENMARK.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mWC1hMFBqbkFZaTRfNm9mYkNvOVRDS1VTbVNjREdZcDFjcS1UQUY0dFUwc1VlWVZuSl9kQkRsOTIzWjNjejlPTTBZSlNrU1FrTlQ5X3ZOeW84TVk?oc=5) - Yahoo! Finance Canada
 
 _Automated research, not financial advice._

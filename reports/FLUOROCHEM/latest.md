@@ -1,4 +1,4 @@
-# Gujarat Fluorochemicals Limited (FLUOROCHEM) - 20 Dec 2026, 19:51 IST
+# Gujarat Fluorochemicals Limited (FLUOROCHEM) - 21 Dec 2026, 08:02 IST
 **Why it is on the watchlist:** Score 3.9: 3M +22%, 6M +51%, fundamentals +0, news +0
 
 ## Signal: **BUY**
@@ -21,6 +21,8 @@ Gujarat Fluorochemicals Limited engages in the manufacture and trading of refrig
 **Management:** Mr. Vivek Kumar Jain - Chairman & MD; Mr. Niraj Kishore Agnihotri - Whole-Time Director; Dr. Bir  Kapoor - Deputy MD & Non-Independent Director; Mr. Manoj  Agrawal - Chief Financial Officer; Mr. Anil V Killarikar - Chief Operations Officer; Mr. Vitthal Genbhau Gund - CTO & President-R&D
 **Valuation:** PE 89.94368 | P/B 7.320894 | ROE 0.08299 | D/E 26.223 | Analyst target 5061.706
 
-## New headlines this run (0)
+## New headlines this run (2)
+- [deals] [Gujarat Fluorochemicals Share Price - Upstox](https://news.google.com/rss/articles/CBMibkFVX3lxTFAyN1o0dzFjc1QwWV9UR0g0WkhiektDQlRXSzczbExGT09aYnJEaEtSQ1Q4UTJ4d0pMUHNoRDdlRHR5LS1BZDhHLWVxUjM3V0xhanlCT3dhd3ZkV1ZPUXlWU3R2ekZIY1dxYk9IOFpB?oc=5) - Upstox
+- [products] [Polytetrafluoroethylene (PTFE) Rod Market Sees Growth Driven by Pharmaceutical Manufacturing Demand Through 2035 - News and Statistics - IndexBox](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcGlKN1FQVWNFYnREaTh2clFyTVFtTWExbWFSYlYyXzJsQmh5OElkOWZmRjZ4cy1sMlFnNkp5Ujk1c3VtN3l5OVdlQTFFRHdCa0JMS2pncTBza0ZUU1NJUTB6ZGNwLUdqZ0paQWNpZ1g3UmJnUDZISk9rSVM1WDFuUXVTNUNZZVRNbXFfTWJOeDdIdDZ0NkdVTzRIU2pId3NJeXFZaG1iNHNITEx3SThIZTNxWUFOLThqbXo5NmUzQVlKVnJ0dmhxRUg2QWFyYVpySnlfZEhUcjJKNEpCQS1N?oc=5) - IndexBox
 
 _Automated research, not financial advice._
