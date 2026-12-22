@@ -1,4 +1,4 @@
-# Glenmark Pharmaceuticals Limited (GLENMARK) - 21 Dec 2026, 19:51 IST
+# Glenmark Pharmaceuticals Limited (GLENMARK) - 22 Dec 2026, 07:54 IST
 **Why it is on the watchlist:** Score 4.0: 3M +37%, 6M +54%, fundamentals +0, news +0
 
 ## Signal: **HOLD**
@@ -27,6 +27,8 @@ Glenmark Pharmaceuticals Limited, together with its subsidiaries, research, deve
 **Management:** Mr. Glenn Mario Saldanha - Chairman, MD & CEO; Mr. Anurag  Mantri - Global CFO & Executive Director; Ms. Cherylann Maria Pinto B.Pharm - Executive Director of Corporate Services & Executive Director; Mr. Alind  Sharma - President & Chief Human Resources Officer; Mr. Ulhas R. Dhuppad - President & Head of Global Pharmaceutical Development; Mr. Indrajit  Bose - President & Chief Quality Officer
 **Valuation:** PE 64.87872 | P/B 8.281146 | ROE 0.13958 | D/E 12.553 | Analyst target 2945.0908
 
-## New headlines this run (0)
+## New headlines this run (2)
+- [deals] [Glenmark Pharmaceuticals Limited (GLENMARK/INR) Earnings Date, Reports and Estimates - Traders Union](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yR3hzcW5FU285SWVsY1IzTFlJVjl4SVpVY25EODBIRGVmRkt1NGZXcTZMSU1xSHNUanY4emxfLXotc19sNXNvdHY2bzdKY2JBem1abWxKeERaQ1dpLXJsTV9VWG0?oc=5) - Traders Union
+- [management_regulatory] [Sandoz Group AG: Target Price Consensus and Analysts Recommendations | SDZ | CH1243598427 - www.marketscreener.com](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZkFZZzZhMzJjbzhPdlJndGFaQWtfa19COUhpRXZkZkVfWWNwaGJ5QzJ4Mk9OdzMwQzdNa3VPVkp4QVRVbi1OREZEMjhYMWljN1lfQWNWcmQ3R0hYX3MzdVFmbnlaSmtSZUo3Q3hERGY4YWtDZWxHeU8wNWhlckZ6QzFncnlzZw?oc=5) - www.marketscreener.com
 
 _Automated research, not financial advice._

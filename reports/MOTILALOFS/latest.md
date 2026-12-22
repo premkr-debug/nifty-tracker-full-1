@@ -1,4 +1,4 @@
-# Motilal Oswal Financial Services Limited (MOTILALOFS) - 21 Dec 2026, 19:51 IST
+# Motilal Oswal Financial Services Limited (MOTILALOFS) - 22 Dec 2026, 07:54 IST
 **Why it is on the watchlist:** Score 3.9: 3M +32%, 6M +36%, fundamentals +0, news +0
 
 ## Signal: **BUY**
@@ -27,8 +27,8 @@ Motilal Oswal Financial Services Limited offers financial services in India. It 
 **Valuation:** PE 29.716232 | P/B 5.074155 | ROE 0.18935 | D/E 172.269 | Analyst target 1197.2
 
 ## New headlines this run (3)
-- [general] [Vishal Mega Mart Ltd. - Motilal Oswal](https://news.google.com/rss/articles/CBMib0FVX3lxTE83ZFRUNHktLUpWQ2hPRUYyNVRmTEg0WDZIby1iUkJhM3plcjl2V2NMTmY0Wi0zSFg0eHp5NnRjSTQ0WTJ1XzA2SHVQNDlucE40cXhHVkllYVFQUlF5QkpMaEhfcmQzTnh3MXNreUVTTQ?oc=5) - Motilal Oswal
-- [general] [India Retail Credit Growth Amid Rising Risks - Motilal Oswal](https://news.google.com/rss/articles/CBMijwFBVV95cUxOeXBkN3FtVUtFUlJycE1IcXN6SzNqd3lDNVg2YVA2ZmpFX1o0cnJuMnlwY3ZmVW5KbFBHRkh2WURWNXFQZ2t4NE4tbTNaeHpLRWRpbkxuX0plblBkXzFIYnk4azR1SGV4eW4wb2RJOFJ6TkstcFhYZ0cwNThHc29Ib1FWd1NLYVZtLW5rWEI2Zw?oc=5) - Motilal Oswal
-- [deals] [Live Motilal Oswal Financial Services Limited (MOTILALOFS/INR) Technical Analysis - Traders Union](https://news.google.com/rss/articles/CBMid0FVX3lxTE9rdUlWaWIwNXBFT2JNU2ZHb0pNYjhOc0JxR0tkNE1LUHVpamlpT2UwOFExNXd2ZFhrOEJ6Z2hOMFh3VVVZRlk3YnV0VWJkVDZJczVsQkN4cG9qOWh1elZHTHh0QVZBcEJQVkM5eFJDNzRfbTZCZU5Z?oc=5) - Traders Union
+- [general] [Tata Capital Ltd. - Motilal Oswal](https://news.google.com/rss/articles/CBMiakFVX3lxTE5UXzNpWXpEdGx3cGZIMGRpb1VvZVlBRzVlaTc1Njl4dE82UjgyU0JIZF9vT3g3YmhaNUtmQUdCZGtvT1dJRWxUMFV1YVQ2QkJfOWJXZ2ZWaXE3dHFrQmpkODVwcXFtNjliX2c?oc=5) - Motilal Oswal
+- [products] [Motilal Oswal Financial Services Limited: Settlement With Dhanera Diamonds - TradingView](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUXh5Y1k0cFVMdHptRFZ1aU04bHF4Y1A1enFMR0pLTklyQThqWW5vQ3BvRENQM25VNXIzVEFZdjNBQjdqOEljR3ZtdDNQVzBWZzNYM0ptaWhwQTBCRFRDMjlwczJzVGVDcUhKUFpYdGE2Yk5hc2RkTmVRcWJycXBIVkJsOHR6UUl5bnc5S1pkaE44VW9VVEZjMGZKMEFxS2RBX1NyNHRUQzhIdzdVbDlSUXJPU3BfTlhUN19MRUdITWdTR1dGNkFaV01DUjNnWUdnSnRVbmFzaG9kZnc?oc=5) - TradingView
+- [management_regulatory] [Motilal Oswal 31st Annual Wealth Creation Study 202. - TRIPURA STAR NEWS](https://news.google.com/rss/articles/CBMijAFBVV95cUxPODVhU2Y5NHY4NUc4c2h2bDhNbDhOU05OWUIwdUJJbGU5WGdGaXpraGs5OHBHWHM4a0xhRUZsV0EzY25Eb3ZNcmN0LWdmdGRlRGFPRlNBcWc1OW11d1RqdUpoRXJYUjl4WnlPck1BWkM0bzBSM0N1dFhVcVlaZ3F0MllDU1IwdDlJUmRpSg?oc=5) - TRIPURA STAR NEWS
 
 _Automated research, not financial advice._
