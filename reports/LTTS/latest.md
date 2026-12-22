@@ -1,15 +1,15 @@
-# L&T Technology Services Limited (LTTS) - 22 Dec 2026, 15:47 IST
+# L&T Technology Services Limited (LTTS) - 22 Dec 2026, 19:48 IST
 **Why it is on the watchlist:** Score 5.4: 3M +34%, 6M +30%, fundamentals +0, news +1
 
 ## Signal: **BUY**
-Score +6.0 (technical +3, fundamental +2, news +0 x1.5, institutional/market +1)  Confidence: low (no AI analysis)
+Score +7.5 (technical +3, fundamental +2, news +1 x1.5, institutional/market +1)  Confidence: low (no AI analysis)
 
 **Price:** Rs4709.8  | 1M +11.5% | 3M +43.1% | 1Y +3.8% | 3Y -5.8%
 **Yearly returns:** {'year_-1_to_-0': 3.8, 'year_-2_to_-1': -11.8}  | Max drawdown 3Y -46% | RSI 70
 **Trend:** price above 200-DMA; 52W range Rs3026-4710
 
 ## Institutional & market signals
-_Market:_ Nifty 25465 (3M +8.8%) | India VIX 13.3 | FII net last 5 sessions Rs-778 cr, DII Rs5,952 cr
+_Market:_ Nifty 25465 (3M +8.8%) | India VIX 13.4 | FII net last 5 sessions Rs-4,381 cr, DII Rs11,759 cr
 **Relative strength vs Nifty (3M):** +34.4 pts
 **Ownership:** insiders 73.5%, institutions 13.6%
 **Promoter holding:** 73.51% (-0.07 pts since Dec 2025)
@@ -27,7 +27,6 @@ L&T Technology Services Limited operates as an engineering research and developm
 **Management:** Mr. Amit Pal Singh Chadha - CEO, MD & Whole Time Director; Mr. Rajeev Trilokinath Gupta - Chief Financial Officer & Executive Director; Mr. Prasad Vishnu Shanbhag - Company Secretary & Compliance Officer; Mr. Alind  Saxena - President of Strategic Initiatives & Growth Markets and Executive Director; Mr. Mritunjay Kumar Singh - Chief Operating Officer; Mr. Ashish  Khushu - Chief Technology Officer
 **Valuation:** PE 36.942505 | P/B 7.0568104 | ROE 0.20207001 | D/E 7.863 | Analyst target 3903.258
 
-## New headlines this run (1)
-- [results] [Tech Mahindra Limited (TECHM.NS) stock price, news, quote and history - Yahoo Finance Australia](https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xSml0MEhfcXpNU3prTURVQ1BMdFYzM2hxQ2RSZmlnMXMzN2ozUlFuVmhNdkItMHRvbHNEM2Q0MG50RkZnT0JJUHg1d3djVEs0Tm5jQXZXTQ?oc=5) - Yahoo Finance Australia
+## New headlines this run (0)
 
 _Automated research, not financial advice._

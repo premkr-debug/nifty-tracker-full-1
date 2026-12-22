@@ -1,4 +1,4 @@
-# Glenmark Pharmaceuticals Limited (GLENMARK) - 22 Dec 2026, 15:47 IST
+# Glenmark Pharmaceuticals Limited (GLENMARK) - 22 Dec 2026, 19:48 IST
 **Why it is on the watchlist:** Score 4.0: 3M +37%, 6M +54%, fundamentals +0, news +0
 
 ## Signal: **HOLD**
@@ -9,7 +9,7 @@ Score +2.0 (technical +3, fundamental -1, news +0 x1.5, institutional/market +0)
 **Trend:** price above 200-DMA; 52W range Rs1918-3331
 
 ## Institutional & market signals
-_Market:_ Nifty 25465 (3M +8.8%) | India VIX 13.3 | FII net last 5 sessions Rs-778 cr, DII Rs5,952 cr
+_Market:_ Nifty 25465 (3M +8.8%) | India VIX 13.4 | FII net last 5 sessions Rs-4,381 cr, DII Rs11,759 cr
 **Relative strength vs Nifty (3M):** +27.2 pts
 **Ownership:** insiders 48.8%, institutions 26.5%
 **Promoter holding:** 46.65% (+0.00 pts since Dec 2025)
@@ -27,7 +27,6 @@ Glenmark Pharmaceuticals Limited, together with its subsidiaries, research, deve
 **Management:** Mr. Glenn Mario Saldanha - Chairman, MD & CEO; Mr. Anurag  Mantri - Global CFO & Executive Director; Ms. Cherylann Maria Pinto B.Pharm - Executive Director of Corporate Services & Executive Director; Mr. Alind  Sharma - President & Chief Human Resources Officer; Mr. Ulhas R. Dhuppad - President & Head of Global Pharmaceutical Development; Mr. Indrajit  Bose - President & Chief Quality Officer
 **Valuation:** PE 64.788956 | P/B 8.383842 | ROE 0.13958 | D/E 12.553 | Analyst target 2945.0908
 
-## New headlines this run (1)
-- [general] [Unichem Laboratories Limited (UNICHEMLAB.NS) Seasonal returns chart - Yahoo Finance Australia](https://news.google.com/rss/articles/CBMibkFVX3lxTE10b2wtbWZfWVF4LUZ1YmJ5S0w4Z2dUS0JlSjB6LXlfc3RuTHEzbFRJTXYxQXA4dVE4N2FwYklmUk1RZ25MQkVjWXJTTWxVVjAyQVJnN1NROGlMRWM2cGxKNXc5QU9EdFg2bmYxcHp3?oc=5) - Yahoo Finance Australia
+## New headlines this run (0)
 
 _Automated research, not financial advice._
