@@ -1,4 +1,4 @@
-# Meesho Limited (MEESHO) - 23 Dec 2026, 15:48 IST
+# Meesho Limited (MEESHO) - 23 Dec 2026, 19:50 IST
 **Why it is on the watchlist:** Score 3.9: 3M +24%, 6M +60%, fundamentals +0, news +0
 
 ## Signal: **HOLD**
@@ -9,7 +9,7 @@ Score -0.5 (technical +3, fundamental -1, news -1 x1.5, institutional/market -1)
 **Trend:** price above 200-DMA; 52W range Rs135-275
 
 ## Institutional & market signals
-_Market:_ Nifty 25526 (3M +9.0%) | India VIX 13.0 | FII net last 5 sessions Rs-4,381 cr, DII Rs11,759 cr
+_Market:_ Nifty 25526 (3M +9.0%) | India VIX 13.1 | FII net last 5 sessions Rs-6,351 cr, DII Rs12,346 cr
 **Relative strength vs Nifty (3M):** +2.7 pts
 **Ownership:** insiders 33.0%, institutions 44.7%
 **Promoter holding:** 16.34% (-0.42 pts since Dec 2025)

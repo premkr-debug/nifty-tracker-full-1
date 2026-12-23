@@ -1,4 +1,4 @@
-# L&T Technology Services Limited (LTTS) - 23 Dec 2026, 15:48 IST
+# L&T Technology Services Limited (LTTS) - 23 Dec 2026, 19:50 IST
 **Why it is on the watchlist:** Score 5.4: 3M +34%, 6M +30%, fundamentals +0, news +1
 
 ## Signal: **BUY**
@@ -9,7 +9,7 @@ Score +7.5 (technical +3, fundamental +2, news +1 x1.5, institutional/market +1)
 **Trend:** price above 200-DMA; 52W range Rs3026-4710
 
 ## Institutional & market signals
-_Market:_ Nifty 25526 (3M +9.0%) | India VIX 13.0 | FII net last 5 sessions Rs-4,381 cr, DII Rs11,759 cr
+_Market:_ Nifty 25526 (3M +9.0%) | India VIX 13.1 | FII net last 5 sessions Rs-6,351 cr, DII Rs12,346 cr
 **Relative strength vs Nifty (3M):** +34.2 pts
 **Ownership:** insiders 73.5%, institutions 13.6%
 **Promoter holding:** 73.51% (-0.07 pts since Dec 2025)
@@ -27,6 +27,7 @@ L&T Technology Services Limited operates as an engineering research and developm
 **Management:** Mr. Amit Pal Singh Chadha - CEO, MD & Whole Time Director; Mr. Rajeev Trilokinath Gupta - Chief Financial Officer & Executive Director; Mr. Prasad Vishnu Shanbhag - Company Secretary & Compliance Officer; Mr. Alind  Saxena - President of Strategic Initiatives & Growth Markets and Executive Director; Mr. Mritunjay Kumar Singh - Chief Operating Officer; Mr. Ashish  Khushu - Chief Technology Officer
 **Valuation:** PE 36.81936 | P/B 7.033287 | ROE 0.20207001 | D/E 7.863 | Analyst target 3903.258
 
-## New headlines this run (0)
+## New headlines this run (1)
+- [general] [Tata Consultancy Services Limited (TCS.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BSy16NndZSGpmME05RXVyV2lZLTVNYjAwZUpqWkFkemk3bWdJUGM1STlteGM0Z2tfc2pzMjR5SGR3eVRZRm5XNzhoNUdyWWxYSHhnVw?oc=5) - Yahoo! Finance Canada
 
 _Automated research, not financial advice._
