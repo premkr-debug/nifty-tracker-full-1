@@ -1,11 +1,11 @@
-# Summary - 23 Dec 2026, 09:51 IST
+# Summary - 23 Dec 2026, 13:55 IST
 
 Ranked best -> weakest:
 
 | symbol     |   price | signal   | action   |   score |   inst |   new |
 |:-----------|--------:|:---------|:---------|--------:|-------:|------:|
-| LTTS       |  4718.3 | BUY      | BUY      |     7.5 |      1 |     0 |
-| FLUOROCHEM |  5565.2 | BUY      | BUY      |     6   |      2 |     0 |
-| MOTILALOFS |  1300   | BUY      | BUY      |     3.5 |      1 |     0 |
-| GLENMARK   |  3339.4 | HOLD     | HOLD     |     2   |      0 |     0 |
-| MEESHO     |   265.3 | HOLD     | HOLD     |    -0.5 |     -1 |     0 |
+| LTTS       |  4707.2 | BUY      | BUY      |     7.5 |      1 |     1 |
+| FLUOROCHEM |  5588.9 | BUY      | BUY      |     6   |      2 |     2 |
+| MOTILALOFS |  1306.8 | BUY      | BUY      |     5   |      1 |     1 |
+| GLENMARK   |  3333   | HOLD     | HOLD     |     2   |      0 |     1 |
+| MEESHO     |   264.1 | HOLD     | HOLD     |    -0.5 |     -1 |     0 |
