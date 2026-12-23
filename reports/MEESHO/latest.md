@@ -1,16 +1,16 @@
-# Meesho Limited (MEESHO) - 22 Dec 2026, 19:48 IST
+# Meesho Limited (MEESHO) - 23 Dec 2026, 07:52 IST
 **Why it is on the watchlist:** Score 3.9: 3M +24%, 6M +60%, fundamentals +0, news +0
 
-## Signal: **HOLD**
-Score +0.5 (technical +3, fundamental -1, news -1 x1.5, institutional/market +0)  Confidence: low (no AI analysis)
+## Signal: **SELL**
+Score -5.5 (technical -3, fundamental +0, news -1 x1.5, institutional/market -1)  Confidence: low (no AI analysis)
 
-**Price:** Rs268.05  | 1M +5.9% | 3M +22.3% | 1Y +57.0% | 3Y +60.2%
-**Yearly returns:** {'year_-1_to_-0': 57.0}  | Max drawdown 3Y -43% | RSI 60
-**Trend:** price above 200-DMA; 52W range Rs135-275
+**Price:** Rsnan  | 1M +nan% | 3M +nan% | 1Y +nan% | 3Y +nan%
+**Yearly returns:** {'year_-1_to_-0': nan}  | Max drawdown 3Y -43% | RSI nan
+**Trend:** price below 200-DMA; 52W range Rs135-275
 
 ## Institutional & market signals
-_Market:_ Nifty 25465 (3M +8.8%) | India VIX 13.4 | FII net last 5 sessions Rs-4,381 cr, DII Rs11,759 cr
-**Relative strength vs Nifty (3M):** +13.6 pts
+_Market:_ Nifty 25563 (3M +9.5%) | India VIX 13.6 | FII net last 5 sessions Rs-4,381 cr, DII Rs11,759 cr
+**Relative strength vs Nifty (3M):** +nan pts
 **Ownership:** insiders 33.0%, institutions 44.7%
 **Promoter holding:** 16.34% (-0.42 pts since Dec 2025)
 - Filing (18-Dec-2026 15:26:27): ESOP/ESOS/ESPS - Meesho Limited has informed the Exchange regarding Allotment of 547213  Shares.

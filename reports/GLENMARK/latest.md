@@ -1,16 +1,16 @@
-# Glenmark Pharmaceuticals Limited (GLENMARK) - 22 Dec 2026, 19:48 IST
+# Glenmark Pharmaceuticals Limited (GLENMARK) - 23 Dec 2026, 07:52 IST
 **Why it is on the watchlist:** Score 4.0: 3M +37%, 6M +54%, fundamentals +0, news +0
 
-## Signal: **HOLD**
-Score +2.0 (technical +3, fundamental -1, news +0 x1.5, institutional/market +0)  Confidence: low (no AI analysis)
+## Signal: **SELL**
+Score -4.0 (technical -3, fundamental +0, news +0 x1.5, institutional/market -1)  Confidence: low (no AI analysis)
 
-**Price:** Rs3330.8  | 1M +25.4% | 3M +36.0% | 1Y +67.9% | 3Y +296.6%
-**Yearly returns:** {'year_-1_to_-0': 67.9, 'year_-2_to_-1': 28.3}  | Max drawdown 3Y -30% | RSI 75
-**Trend:** price above 200-DMA; 52W range Rs1918-3331
+**Price:** Rsnan  | 1M +nan% | 3M +nan% | 1Y +nan% | 3Y +nan%
+**Yearly returns:** {'year_-1_to_-0': nan, 'year_-2_to_-1': 28.3}  | Max drawdown 3Y -30% | RSI nan
+**Trend:** price below 200-DMA; 52W range Rs1918-3291
 
 ## Institutional & market signals
-_Market:_ Nifty 25465 (3M +8.8%) | India VIX 13.4 | FII net last 5 sessions Rs-4,381 cr, DII Rs11,759 cr
-**Relative strength vs Nifty (3M):** +27.2 pts
+_Market:_ Nifty 25563 (3M +9.5%) | India VIX 13.6 | FII net last 5 sessions Rs-4,381 cr, DII Rs11,759 cr
+**Relative strength vs Nifty (3M):** +nan pts
 **Ownership:** insiders 48.8%, institutions 26.5%
 **Promoter holding:** 46.65% (+0.00 pts since Dec 2025)
 - Filing (17-Dec-2026 08:50:20): General Updates - Glenmark Pharmaceuticals Limited has informed the Exchange about General Updates - U.S. FDA issues  Study May Proceed  notification for ISB 2301
@@ -27,6 +27,7 @@ Glenmark Pharmaceuticals Limited, together with its subsidiaries, research, deve
 **Management:** Mr. Glenn Mario Saldanha - Chairman, MD & CEO; Mr. Anurag  Mantri - Global CFO & Executive Director; Ms. Cherylann Maria Pinto B.Pharm - Executive Director of Corporate Services & Executive Director; Mr. Alind  Sharma - President & Chief Human Resources Officer; Mr. Ulhas R. Dhuppad - President & Head of Global Pharmaceutical Development; Mr. Indrajit  Bose - President & Chief Quality Officer
 **Valuation:** PE 64.788956 | P/B 8.383842 | ROE 0.13958 | D/E 12.553 | Analyst target 2945.0908
 
-## New headlines this run (0)
+## New headlines this run (1)
+- [general] [Lupin Limited (LUPIN.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ZTlF1U01jM3I1RkR1bGxqOXo2dEU5U0ZKZGVWY0RUcmdKdkxWV0xpcnRJMUxncXh4bUEwZHpFQk5acjJmS0FVbTBLQjJoLVRaQ1VDWXU1QQ?oc=5) - Yahoo! Finance Canada
 
 _Automated research, not financial advice._
