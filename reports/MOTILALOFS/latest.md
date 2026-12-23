@@ -1,16 +1,16 @@
-# Motilal Oswal Financial Services Limited (MOTILALOFS) - 23 Dec 2026, 07:52 IST
+# Motilal Oswal Financial Services Limited (MOTILALOFS) - 23 Dec 2026, 09:51 IST
 **Why it is on the watchlist:** Score 3.9: 3M +32%, 6M +36%, fundamentals +0, news +0
 
-## Signal: **SELL**
-Score -2.5 (technical -3, fundamental +2, news -1 x1.5, institutional/market +0)  Confidence: low (no AI analysis)
+## Signal: **BUY**
+Score +3.5 (technical +3, fundamental +1, news -1 x1.5, institutional/market +1)  Confidence: low (no AI analysis)
 
-**Price:** Rsnan  | 1M +nan% | 3M +nan% | 1Y +nan% | 3Y +nan%
-**Yearly returns:** {'year_-1_to_-0': nan, 'year_-2_to_-1': -10.8}  | Max drawdown 3Y -76% | RSI nan
-**Trend:** price below 200-DMA; 52W range Rs628-1317
+**Price:** Rs1300.0  | 1M +5.7% | 3M +29.1% | 1Y +57.2% | 3Y +10.0%
+**Yearly returns:** {'year_-1_to_-0': 57.2, 'year_-2_to_-1': -15.8}  | Max drawdown 3Y -75% | RSI 61
+**Trend:** price above 200-DMA; 52W range Rs628-1317
 
 ## Institutional & market signals
-_Market:_ Nifty 25563 (3M +9.5%) | India VIX 13.6 | FII net last 5 sessions Rs-4,381 cr, DII Rs11,759 cr
-**Relative strength vs Nifty (3M):** +nan pts
+_Market:_ Nifty 25445 (3M +8.7%) | India VIX 13.4 | FII net last 5 sessions Rs-4,381 cr, DII Rs11,759 cr
+**Relative strength vs Nifty (3M):** +20.4 pts
 **Ownership:** insiders 52.7%, institutions 29.5%
 **Promoter holding:** 66.71% (-0.91 pts since Dec 2025)
 - Filing (22-Dec-2026 16:38:47): Trading Window - Motilal Oswal Financial Services Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regula
@@ -24,9 +24,8 @@ _Market:_ Nifty 25563 (3M +9.5%) | India VIX 13.6 | FII net last 5 sessions Rs-4
 Motilal Oswal Financial Services Limited offers financial services in India. It operates through Wealth Management, Capital Markets, Asset and Private Wealth Management, Home Finance, and Treasury Investments segments. The company offers wealth and asset management, private wealth management, and home finance; stock broking, securities brokerage, investment funds shares brokerage, and commodity contracts brokerage services; and financial and insurance services. It also offers institutional equities services, including cash and derivatives; private equity services; and investment banking services. It serves high net worth individuals; and mutual funds, foreign institutional investors, financial institutions, and corporate clients. Motilal Oswal Financial Services Limited was founded in 1987 and is headquartered in Mumbai, India.
 
 **Management:** Mr. Raamdeo Ramgopal Agrawal - Co-Founder & Non-Executive Non-Independent Chairman; Mr. Motilal Gopilal Oswal - Co-Founder, CEO, MD & Executive Director; Mr. Shalibhadra  Shah - Group Chief Financial Officer; Mr. Rajat  Rajgarhia - CEO of Institutional Equities Business & Whole-time Director; Mr. Ajay Kumar Menon - CEO, Wealth Management Business & Whole-time Director; Mr. Navin  Agarwal CA, CFA, CS, ICWA - Group MD & Executive Director
-**Valuation:** PE 29.531925 | P/B 5.0381045 | ROE 0.18935 | D/E 172.269 | Analyst target 1197.2
+**Valuation:** PE 29.538742 | P/B 5.0392675 | ROE 0.18935 | D/E 172.269 | Analyst target 1197.2
 
-## New headlines this run (1)
-- [general] [Motilal Oswal MF Launches 'Motilal Oswal Nifty Energy Index Fund' | EquityBulls - Howl.link](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBoYUF1ak1aLTNISjJSdlVkWml1V2hxVXhWOFhSYnhYNzRlT2RmaHM0V2txT21RMlVtQW00?oc=5) - Howl.link
+## New headlines this run (0)
 
 _Automated research, not financial advice._
