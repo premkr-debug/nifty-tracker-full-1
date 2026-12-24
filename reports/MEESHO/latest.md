@@ -1,4 +1,4 @@
-# Meesho Limited (MEESHO) - 24 Dec 2026, 15:46 IST
+# Meesho Limited (MEESHO) - 24 Dec 2026, 19:47 IST
 **Why it is on the watchlist:** Score 3.9: 3M +24%, 6M +60%, fundamentals +0, news +0
 
 ## Signal: **HOLD**
@@ -9,7 +9,7 @@ Score -0.5 (technical +3, fundamental -1, news -1 x1.5, institutional/market -1)
 **Trend:** price above 200-DMA; 52W range Rs135-275
 
 ## Institutional & market signals
-_Market:_ Nifty 25280 (3M +7.8%) | India VIX 12.6 | FII net last 5 sessions Rs-6,351 cr, DII Rs12,346 cr
+_Market:_ Nifty 25280 (3M +7.8%) | India VIX 12.7 | FII net last 5 sessions Rs-9,679 cr, DII Rs13,207 cr
 **Relative strength vs Nifty (3M):** +4.9 pts
 **Ownership:** insiders 33.0%, institutions 44.7%
 **Promoter holding:** 16.34% (-0.42 pts since Dec 2025)
@@ -26,6 +26,7 @@ Meesho Limited operates an e-commerce marketplace in India. It operates in two s
 **Management:** Mr. Vidit  Aatrey - Co-Founder, Chairman, MD & CEO; Mr. Sanjeev Kumar Barnwal - CTO & Whole-Time Director; Mr. Dhiresh  Bansal - Chief Financial Officer; Mr. Karthik  Chandrashekar - Head of Corporate Development & Investor Relations; Mr. Rahul  Bhardwaj - Company Secretary & Compliance Officer; Mr. Sidharth  Ananthakrishnan - Chief Human Resources Officer
 **Valuation:** PE None | P/B 29.97076 | ROE -0.36481 | D/E 1.161 | Analyst target 232.66667
 
-## New headlines this run (0)
+## New headlines this run (1)
+- [general] [Eternal Limited (ETERNAL.NS) stock price, news, quote and history - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Xck94VDUzWE5Sd2thbGlhY3BxQmtNbU5NdlNoZlNMd1BkQVVIQUJPcGltcURtQ2tyWDlodTVqQWZtS2ZDRXl0N1lxUG5KU1pxNXRZbWZMdHBydw?oc=5) - Yahoo Finance UK
 
 _Automated research, not financial advice._
