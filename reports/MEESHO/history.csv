@@ -25,3 +25,4 @@ time_ist,price,signal,action,score,tech,fund,news,inst,new_headlines
 2026-12-23T15:48+05:30,268.45,HOLD,HOLD,-0.5,3,-1,-1,-1,0
 2026-12-23T19:50+05:30,268.45,HOLD,HOLD,-0.5,3,-1,-1,-1,0
 2026-12-24T07:53+05:30,,SELL,SELL,-5.5,-3,0,-1,-1,1
+2026-12-24T09:52+05:30,269.05,HOLD,HOLD,0.5,3,-1,-1,0,0
