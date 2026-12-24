@@ -1,16 +1,16 @@
-# L&T Technology Services Limited (LTTS) - 24 Dec 2026, 13:57 IST
+# L&T Technology Services Limited (LTTS) - 24 Dec 2026, 15:46 IST
 **Why it is on the watchlist:** Score 5.4: 3M +34%, 6M +30%, fundamentals +0, news +1
 
 ## Signal: **BUY**
 Score +7.5 (technical +3, fundamental +2, news +1 x1.5, institutional/market +1)  Confidence: low (no AI analysis)
 
-**Price:** Rs4570.9  | 1M +9.4% | 3M +39.5% | 1Y +1.2% | 3Y -8.7%
-**Yearly returns:** {'year_-1_to_-0': 1.2, 'year_-2_to_-1': -13.0}  | Max drawdown 3Y -46% | RSI 60
+**Price:** Rs4543.8  | 1M +7.0% | 3M +41.3% | 1Y +3.0% | 3Y -9.2%
+**Yearly returns:** {'year_-1_to_-0': 3.0, 'year_-2_to_-1': -14.2}  | Max drawdown 3Y -46% | RSI 60
 **Trend:** price above 200-DMA; 52W range Rs3026-4710
 
 ## Institutional & market signals
-_Market:_ Nifty 25275 (3M +7.8%) | India VIX 13.2 | FII net last 5 sessions Rs-6,351 cr, DII Rs12,346 cr
-**Relative strength vs Nifty (3M):** +31.7 pts
+_Market:_ Nifty 25280 (3M +7.8%) | India VIX 12.6 | FII net last 5 sessions Rs-6,351 cr, DII Rs12,346 cr
+**Relative strength vs Nifty (3M):** +33.5 pts
 **Ownership:** insiders 73.5%, institutions 13.6%
 **Promoter holding:** 73.51% (-0.07 pts since Dec 2025)
 - Filing (23-Dec-2026 10:42:07): Analysts/Institutional Investor Meet/Con. Call Updates - L&T Technology Services Limited has informed the Exchange regarding the details of Earnings Call for Q3 FY27 scheduled to be held on January 19, 2027 at 18:15 H
@@ -25,7 +25,7 @@ _Market:_ Nifty 25275 (3M +7.8%) | India VIX 13.2 | FII net last 5 sessions Rs-6
 L&T Technology Services Limited operates as an engineering research and development services company in India, North America, Europe, and other international markets. The company operates through three segments: Mobility, Sustainability, and Tech. It provides digital engineering and consulting services such as artificial intelligence, cybersecurity, industry 4.0 consulting, product consulting, sustainability engineering, 5G, and smart solutions. It provides engineering services which include computer-aided engineering, computational fluid dynamics, CAx automation, DevOps, engineering and manufacturing analytics, lab services, product testing and validation, VLSI design, voice solutions, user experience, sustenance and maintenance, embedded systems, and cloud and software engineering. In addition, the company offers manufacturing engineering services, including operations support, supply chain solutions, digital factory and simulation, manufacturing automation, new product development, PLM on cloud, plant design, materials management, and sourcing and procurement services. Further, it delivers plant engineering services such as CAPEX project services, plant management, operational support, regulatory compliance, and procurement solutions. L&T Technology Services Limited serves industries including automotive, aerospace, rail transportation, commercial, recreational and off-highway vehicles, industrial products, process manufacturing, hi-tech, medical technology, public infrast
 
 **Management:** Mr. Amit Pal Singh Chadha - CEO, MD & Whole Time Director; Mr. Rajeev Trilokinath Gupta - Chief Financial Officer & Executive Director; Mr. Prasad Vishnu Shanbhag - Company Secretary & Compliance Officer; Mr. Alind  Saxena - President of Strategic Initiatives & Growth Markets and Executive Director; Mr. Mritunjay Kumar Singh - Chief Operating Officer; Mr. Ashish  Khushu - Chief Technology Officer
-**Valuation:** PE 35.85301 | P/B 6.8486934 | ROE 0.20207001 | D/E 7.863 | Analyst target 3917.7742
+**Valuation:** PE 35.64044 | P/B 6.8080883 | ROE 0.20207001 | D/E 7.863 | Analyst target 3917.7742
 
 ## New headlines this run (0)
 
