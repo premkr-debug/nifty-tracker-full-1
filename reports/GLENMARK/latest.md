@@ -1,16 +1,16 @@
-# Glenmark Pharmaceuticals Limited (GLENMARK) - 23 Dec 2026, 19:50 IST
+# Glenmark Pharmaceuticals Limited (GLENMARK) - 24 Dec 2026, 07:53 IST
 **Why it is on the watchlist:** Score 4.0: 3M +37%, 6M +54%, fundamentals +0, news +0
 
-## Signal: **HOLD**
-Score +2.0 (technical +3, fundamental -1, news +0 x1.5, institutional/market +0)  Confidence: low (no AI analysis)
+## Signal: **SELL**
+Score -4.0 (technical -3, fundamental +0, news +0 x1.5, institutional/market -1)  Confidence: low (no AI analysis)
 
-**Price:** Rs3329.3  | 1M +22.4% | 3M +35.3% | 1Y +69.5% | 3Y +295.4%
-**Yearly returns:** {'year_-1_to_-0': 69.5, 'year_-2_to_-1': 30.4}  | Max drawdown 3Y -30% | RSI 74
-**Trend:** price above 200-DMA; 52W range Rs1918-3331
+**Price:** Rsnan  | 1M +nan% | 3M +nan% | 1Y +nan% | 3Y +nan%
+**Yearly returns:** {'year_-1_to_-0': nan, 'year_-2_to_-1': 30.4}  | Max drawdown 3Y -30% | RSI nan
+**Trend:** price below 200-DMA; 52W range Rs1918-3331
 
 ## Institutional & market signals
-_Market:_ Nifty 25526 (3M +9.0%) | India VIX 13.1 | FII net last 5 sessions Rs-6,351 cr, DII Rs12,346 cr
-**Relative strength vs Nifty (3M):** +26.2 pts
+_Market:_ Nifty 25465 (3M +8.8%) | India VIX 13.4 | FII net last 5 sessions Rs-6,351 cr, DII Rs12,346 cr
+**Relative strength vs Nifty (3M):** +nan pts
 **Ownership:** insiders 48.8%, institutions 26.5%
 **Promoter holding:** 46.65% (+0.00 pts since Dec 2025)
 - Filing (17-Dec-2026 08:50:20): General Updates - Glenmark Pharmaceuticals Limited has informed the Exchange about General Updates - U.S. FDA issues  Study May Proceed  notification for ISB 2301
@@ -27,6 +27,7 @@ Glenmark Pharmaceuticals Limited, together with its subsidiaries, research, deve
 **Management:** Mr. Glenn Mario Saldanha - Chairman, MD & CEO; Mr. Anurag  Mantri - Global CFO & Executive Director; Ms. Cherylann Maria Pinto B.Pharm - Executive Director of Corporate Services & Executive Director; Mr. Alind  Sharma - President & Chief Human Resources Officer; Mr. Ulhas R. Dhuppad - President & Head of Global Pharmaceutical Development; Mr. Indrajit  Bose - President & Chief Quality Officer
 **Valuation:** PE 64.75977 | P/B 8.380067 | ROE 0.13958 | D/E 12.553 | Analyst target 2945.0908
 
-## New headlines this run (0)
+## New headlines this run (1)
+- [results] [Glenmark Pharmaceuticals Limited Market Cap – NSE:GLENMARK - TradingView](https://news.google.com/rss/articles/CBMie0FVX3lxTE9QcTBFc1VmZUlnQ291VnBTVF83NThfcXJXQ3p2WkFPTndUTDZLRG9raHRkbEJlTzlUZEloZm9VSUlHeTlGeG16Vl9mTVZBbjlmanFZRlVibWRpbV9yR01zWF9TeDBOXzNHODlXcURVYlE0bkJaRFhwSmtUMA?oc=5) - TradingView
 
 _Automated research, not financial advice._

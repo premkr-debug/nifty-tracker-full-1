@@ -1,16 +1,16 @@
-# L&T Technology Services Limited (LTTS) - 23 Dec 2026, 19:50 IST
+# L&T Technology Services Limited (LTTS) - 24 Dec 2026, 07:53 IST
 **Why it is on the watchlist:** Score 5.4: 3M +34%, 6M +30%, fundamentals +0, news +1
 
-## Signal: **BUY**
-Score +7.5 (technical +3, fundamental +2, news +1 x1.5, institutional/market +1)  Confidence: low (no AI analysis)
+## Signal: **HOLD**
+Score +1.5 (technical -3, fundamental +3, news +1 x1.5, institutional/market +0)  Confidence: low (no AI analysis)
 
-**Price:** Rs4694.1  | 1M +12.4% | 3M +43.2% | 1Y +3.9% | 3Y -6.2%
-**Yearly returns:** {'year_-1_to_-0': 3.9, 'year_-2_to_-1': -13.0}  | Max drawdown 3Y -46% | RSI 68
-**Trend:** price above 200-DMA; 52W range Rs3026-4710
+**Price:** Rsnan  | 1M +nan% | 3M +nan% | 1Y +nan% | 3Y +nan%
+**Yearly returns:** {'year_-1_to_-0': nan, 'year_-2_to_-1': -13.0}  | Max drawdown 3Y -46% | RSI nan
+**Trend:** price below 200-DMA; 52W range Rs3026-4710
 
 ## Institutional & market signals
-_Market:_ Nifty 25526 (3M +9.0%) | India VIX 13.1 | FII net last 5 sessions Rs-6,351 cr, DII Rs12,346 cr
-**Relative strength vs Nifty (3M):** +34.2 pts
+_Market:_ Nifty 25465 (3M +8.8%) | India VIX 13.4 | FII net last 5 sessions Rs-6,351 cr, DII Rs12,346 cr
+**Relative strength vs Nifty (3M):** +nan pts
 **Ownership:** insiders 73.5%, institutions 13.6%
 **Promoter holding:** 73.51% (-0.07 pts since Dec 2025)
 - Filing (23-Dec-2026 10:42:07): Analysts/Institutional Investor Meet/Con. Call Updates - L&T Technology Services Limited has informed the Exchange regarding the details of Earnings Call for Q3 FY27 scheduled to be held on January 19, 2027 at 18:15 H
@@ -28,6 +28,6 @@ L&T Technology Services Limited operates as an engineering research and developm
 **Valuation:** PE 36.81936 | P/B 7.033287 | ROE 0.20207001 | D/E 7.863 | Analyst target 3903.258
 
 ## New headlines this run (1)
-- [general] [Tata Consultancy Services Limited (TCS.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BSy16NndZSGpmME05RXVyV2lZLTVNYjAwZUpqWkFkemk3bWdJUGM1STlteGM0Z2tfc2pzMjR5SGR3eVRZRm5XNzhoNUdyWWxYSHhnVw?oc=5) - Yahoo! Finance Canada
+- [general] [Tata Consultancy Services Limited (TCS.NS) interactive stock chart – Yahoo Finance - Yahoo Finance Singapore](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1laEctZEl2S3BiWEV3eTZlbWlDd3N1a3pKS1Frc3gzX2hCb0Z6a3NKTVN0V3d0OFJjYmJ3WWRlVHBvTU9uSkJMcTh4Y3UtUjV2c0dqTmttVWk2N25m?oc=5) - Yahoo Finance Singapore
 
 _Automated research, not financial advice._
