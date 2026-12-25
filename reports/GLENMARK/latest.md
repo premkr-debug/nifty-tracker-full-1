@@ -1,4 +1,4 @@
-# Glenmark Pharmaceuticals Limited (GLENMARK) - 25 Dec 2026, 15:44 IST
+# Glenmark Pharmaceuticals Limited (GLENMARK) - 25 Dec 2026, 19:44 IST
 **Why it is on the watchlist:** Score 4.0: 3M +37%, 6M +54%, fundamentals +0, news +0
 
 ## Signal: **HOLD**
@@ -28,6 +28,6 @@ Glenmark Pharmaceuticals Limited, together with its subsidiaries, research, deve
 **Valuation:** PE 64.0498 | P/B 8.288195 | ROE 0.13958 | D/E 12.553 | Analyst target 2945.0908
 
 ## New headlines this run (1)
-- [management_regulatory] [Glenmark Pharmaceuticals showcases promising results of ISB 2001 study with response rates up to 100% - Business Upturn](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPY0l1U0dWZGptTG1saXRWRnRtWElhZWZ0NUd5cXo2OXpVZVlua2tsM09zWGx3cERmZmlmSFlzZ0U4Q1BZbFVoNUhfYnI4Ull3aDRvNkl4Tml2MG12bWZ2NU9sTFhIUEtEbEdRd3RKRXBSS3pjZHVlNndJYW5EQVA0OVAwX01La3JEYUlMTnNDODc2T1ZXRmdQZmlOeXA4Q3MyaUZhaXlYQ20yRGxzbWpJUWEySXViTnZzZE8waDhKaEdJU1lXRWpKenJKbzlRYm84RW9r?oc=5) - Business Upturn
+- [results] [ENCUBE ETHICALS LIMITED (ENCUBE.NS) stock price, news, quote and history - Yahoo Finance Australia](https://news.google.com/rss/articles/CBMiWEFVX3lxTE01THdEY0hYamRNd3kxQ3RUMEZPY3AzVms3YmkxT2dNcWZJbkMybW9yWklHSEFQYjhsNEUxMC1rN081Szc5N1dLODdVRk9XX1piWmJsbkxVdVA?oc=5) - Yahoo Finance Australia
 
 _Automated research, not financial advice._

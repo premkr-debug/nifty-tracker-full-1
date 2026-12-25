@@ -1,4 +1,4 @@
-# Motilal Oswal Financial Services Limited (MOTILALOFS) - 25 Dec 2026, 15:44 IST
+# Motilal Oswal Financial Services Limited (MOTILALOFS) - 25 Dec 2026, 19:44 IST
 **Why it is on the watchlist:** Score 3.9: 3M +32%, 6M +36%, fundamentals +0, news +0
 
 ## Signal: **HOLD**
@@ -24,8 +24,9 @@ _Market:_ Nifty 25280 (3M +7.8%) | India VIX 12.7 | FII net last 5 sessions Rs-9
 Motilal Oswal Financial Services Limited offers financial services in India. It operates through Wealth Management, Capital Markets, Asset and Private Wealth Management, Home Finance, and Treasury Investments segments. The company offers wealth and asset management, private wealth management, and home finance; stock broking, securities brokerage, investment funds shares brokerage, and commodity contracts brokerage services; and financial and insurance services. It also offers institutional equities services, including cash and derivatives; private equity services; and investment banking services. It serves high net worth individuals; and mutual funds, foreign institutional investors, financial institutions, and corporate clients. Motilal Oswal Financial Services Limited was founded in 1987 and is headquartered in Mumbai, India.
 
 **Management:** Mr. Raamdeo Ramgopal Agrawal - Co-Founder & Non-Executive Non-Independent Chairman; Mr. Motilal Gopilal Oswal - Co-Founder, CEO, MD & Executive Director; Mr. Shalibhadra  Shah - Group Chief Financial Officer; Mr. Rajat  Rajgarhia - CEO of Institutional Equities Business & Whole-time Director; Mr. Ajay Kumar Menon - CEO, Wealth Management Business & Whole-time Director; Mr. Navin  Agarwal CA, CFA, CS, ICWA - Group MD & Executive Director
-**Valuation:** PE 29.297888 | P/B 4.998178 | ROE 0.18935 | D/E 172.269 | Analyst target 1197.2
+**Valuation:** PE 29.271284 | P/B 4.998178 | ROE 0.18935 | D/E 172.269 | Analyst target 1197.2
 
-## New headlines this run (0)
+## New headlines this run (1)
+- [general] [Groww shares up 22% in 3 months; becomes 1st investment platform in India to cross massive 5 crore demat accounts - IndiaIPO](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMHNVVEpPaG9wdlJEZ3Z0dkhQbE1yRlZ2U2RVNEFpS0Q0bEV3VmhxR0stVzQ2ZkpFeEpXbnVkXzRwa2NjV0ZjS1Q4QmN3aWdfWm9ncEk0NGRVendBZlRnR042cDJpNmN5RW9LVmxxVnpWT3h6eHRWNy02QWxLT0lmaUtZWVltTDJIMDJDWmdCMWZxSHFxMDMtc2VQeUFXRW8xUGJrZm1VeG9obi1Gb3NqU3cyMGYxWktablhBN09Fa3lTNzR3cVRFbkNoTDdhQ2NWa0xTOHlHSUdaUEVjd01jbA?oc=5) - IndiaIPO
 
 _Automated research, not financial advice._
