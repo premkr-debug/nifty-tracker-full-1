@@ -32,3 +32,4 @@ time_ist,price,signal,action,score,tech,fund,news,inst,new_headlines
 2026-12-25T07:52+05:30,,SELL,SELL,-4.0,-3,2,-2,0,1
 2026-12-25T09:56+05:30,,HOLD,HOLD,-1.0,-3,2,0,0,0
 2026-12-25T13:54+05:30,,SELL,SELL,-4.0,-3,2,-2,0,1
+2026-12-25T15:44+05:30,1289.4,HOLD,HOLD,2.0,3,1,-2,1,0

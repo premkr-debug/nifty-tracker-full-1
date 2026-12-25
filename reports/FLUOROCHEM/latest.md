@@ -1,4 +1,4 @@
-# Gujarat Fluorochemicals Limited (FLUOROCHEM) - 25 Dec 2026, 13:54 IST
+# Gujarat Fluorochemicals Limited (FLUOROCHEM) - 25 Dec 2026, 15:44 IST
 **Why it is on the watchlist:** Score 3.9: 3M +22%, 6M +51%, fundamentals +0, news +0
 
 ## Signal: **BUY**
@@ -21,7 +21,6 @@ Gujarat Fluorochemicals Limited engages in the manufacture and trading of refrig
 **Management:** Mr. Vivek Kumar Jain - Chairman & MD; Mr. Niraj Kishore Agnihotri - Whole-Time Director; Dr. Bir  Kapoor - Deputy MD & Non-Independent Director; Mr. Manoj  Agrawal - Chief Financial Officer; Mr. Anil V Killarikar - Chief Operations Officer; Mr. Vitthal Genbhau Gund - CTO & President-R&D
 **Valuation:** PE 90.24557 | P/B 7.2674603 | ROE 0.08299 | D/E 26.223 | Analyst target 5061.706
 
-## New headlines this run (1)
-- [general] [India imposes anti-dumping duty of up to $1,335 per tonne on Chinese chemical R-125 imports - ET Chemicals](https://news.google.com/rss/articles/CBMigwJBVV95cUxPSWt3WVZDNlplMG5Wb2RpbEcybzZwY2ZqWHRzOHpWYUxreDFQYUYtNkhRZ3hKMUNZYlZxQTZLM3hpR2xsQ3BteTAzWmVOLWE2VlA3TTU4c0FwcFBqdWk1SG1SUDNiY0xfUGJpbW5RVy1UaUJMYzJzVWZfdVdmZHdaT0pBdVFSdmlQN0RtV0RMN0IwU1dzZkpIeDVXc0pENGM1V3pWQ0tpR09JMldoRmtiTmEzMDdRWTF2Rk42bmVGUzNBR2o2Mk8xemhZOUxzODQwa1gtdUNjRWtHWWJpRllyemNpVzZFN0lTYXZvMlFBRHZJNkduNk1RSzZxZGR2QmltZFBr0gGIAkFVX3lxTE1iVnZjQzloOVpsOHUxLU95dHJPSEZFRS1POVM2M2tSVFFVLWg3elR5bnlpT0JjUXo2STVBZl9YTHZHeWNLSlNFZDdQUTBFazRETEsyZURIdTkwdkl2YkkyVG9RT0lYNV9lNk5ZRkNzbF92bnhJMzBvcm9MR3JaeGp5aU1mU1pQSTB1RXJ3bTVIemhEckFpekhkMjJWTldFcUlIZi1BSTVOS3Y0UFZ2Vk4tZTg0dzlXRVlSdG5BQ2ZZVG40eWNBdHZYZzI0TkNyT1lObW54ZUo1VDk0TDFCckRjNWduT3cyLUhGVFJ1UTZfYU5aanpoT2FaUDBmbHdhaWE3eVBxV3lWZA?oc=5) - ET Chemicals
+## New headlines this run (0)
 
 _Automated research, not financial advice._

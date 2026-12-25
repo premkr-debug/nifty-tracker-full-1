@@ -1,16 +1,16 @@
-# L&T Technology Services Limited (LTTS) - 25 Dec 2026, 13:54 IST
+# L&T Technology Services Limited (LTTS) - 25 Dec 2026, 15:44 IST
 **Why it is on the watchlist:** Score 5.4: 3M +34%, 6M +30%, fundamentals +0, news +1
 
-## Signal: **HOLD**
-Score +0.0 (technical -3, fundamental +3, news +0 x1.5, institutional/market +0)  Confidence: low (no AI analysis)
+## Signal: **BUY**
+Score +6.0 (technical +3, fundamental +2, news +0 x1.5, institutional/market +1)  Confidence: low (no AI analysis)
 
-**Price:** Rsnan  | 1M +nan% | 3M +nan% | 1Y +nan% | 3Y +nan%
-**Yearly returns:** {'year_-1_to_-0': nan, 'year_-2_to_-1': -14.2}  | Max drawdown 3Y -46% | RSI nan
-**Trend:** price below 200-DMA; 52W range Rs3026-4710
+**Price:** Rs4543.8  | 1M +7.0% | 3M +41.3% | 1Y +3.0% | 3Y -9.2%
+**Yearly returns:** {'year_-1_to_-0': 3.0, 'year_-2_to_-1': -14.2}  | Max drawdown 3Y -46% | RSI 60
+**Trend:** price above 200-DMA; 52W range Rs3026-4710
 
 ## Institutional & market signals
 _Market:_ Nifty 25280 (3M +7.8%) | India VIX 12.7 | FII net last 5 sessions Rs-9,679 cr, DII Rs13,207 cr
-**Relative strength vs Nifty (3M):** +nan pts
+**Relative strength vs Nifty (3M):** +33.5 pts
 **Ownership:** insiders 73.5%, institutions 13.6%
 **Promoter holding:** 73.51% (-0.07 pts since Dec 2025)
 - Filing (23-Dec-2026 10:42:07): Analysts/Institutional Investor Meet/Con. Call Updates - L&T Technology Services Limited has informed the Exchange regarding the details of Earnings Call for Q3 FY27 scheduled to be held on January 19, 2027 at 18:15 H

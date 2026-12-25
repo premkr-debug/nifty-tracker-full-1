@@ -1,4 +1,4 @@
-# Glenmark Pharmaceuticals Limited (GLENMARK) - 25 Dec 2026, 13:54 IST
+# Glenmark Pharmaceuticals Limited (GLENMARK) - 25 Dec 2026, 15:44 IST
 **Why it is on the watchlist:** Score 4.0: 3M +37%, 6M +54%, fundamentals +0, news +0
 
 ## Signal: **HOLD**
@@ -27,6 +27,7 @@ Glenmark Pharmaceuticals Limited, together with its subsidiaries, research, deve
 **Management:** Mr. Glenn Mario Saldanha - Chairman, MD & CEO; Mr. Anurag  Mantri - Global CFO & Executive Director; Ms. Cherylann Maria Pinto B.Pharm - Executive Director of Corporate Services & Executive Director; Mr. Alind  Sharma - President & Chief Human Resources Officer; Mr. Ulhas R. Dhuppad - President & Head of Global Pharmaceutical Development; Mr. Indrajit  Bose - President & Chief Quality Officer
 **Valuation:** PE 64.0498 | P/B 8.288195 | ROE 0.13958 | D/E 12.553 | Analyst target 2945.0908
 
-## New headlines this run (0)
+## New headlines this run (1)
+- [management_regulatory] [Glenmark Pharmaceuticals showcases promising results of ISB 2001 study with response rates up to 100% - Business Upturn](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPY0l1U0dWZGptTG1saXRWRnRtWElhZWZ0NUd5cXo2OXpVZVlua2tsM09zWGx3cERmZmlmSFlzZ0U4Q1BZbFVoNUhfYnI4Ull3aDRvNkl4Tml2MG12bWZ2NU9sTFhIUEtEbEdRd3RKRXBSS3pjZHVlNndJYW5EQVA0OVAwX01La3JEYUlMTnNDODc2T1ZXRmdQZmlOeXA4Q3MyaUZhaXlYQ20yRGxzbWpJUWEySXViTnZzZE8waDhKaEdJU1lXRWpKenJKbzlRYm84RW9r?oc=5) - Business Upturn
 
 _Automated research, not financial advice._
