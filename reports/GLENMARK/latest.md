@@ -1,16 +1,16 @@
-# Glenmark Pharmaceuticals Limited (GLENMARK) - 24 Dec 2026, 19:47 IST
+# Glenmark Pharmaceuticals Limited (GLENMARK) - 25 Dec 2026, 07:52 IST
 **Why it is on the watchlist:** Score 4.0: 3M +37%, 6M +54%, fundamentals +0, news +0
 
-## Signal: **HOLD**
-Score +2.0 (technical +3, fundamental -1, news +0 x1.5, institutional/market +0)  Confidence: low (no AI analysis)
+## Signal: **SELL**
+Score -4.0 (technical -3, fundamental +0, news +0 x1.5, institutional/market -1)  Confidence: low (no AI analysis)
 
-**Price:** Rs3292.8  | 1M +20.2% | 3M +33.0% | 1Y +69.2% | 3Y +291.1%
-**Yearly returns:** {'year_-1_to_-0': 69.2, 'year_-2_to_-1': 28.4}  | Max drawdown 3Y -30% | RSI 68
-**Trend:** price above 200-DMA; 52W range Rs1918-3331
+**Price:** Rsnan  | 1M +nan% | 3M +nan% | 1Y +nan% | 3Y +nan%
+**Yearly returns:** {'year_-1_to_-0': nan, 'year_-2_to_-1': 28.4}  | Max drawdown 3Y -30% | RSI nan
+**Trend:** price below 200-DMA; 52W range Rs1918-3331
 
 ## Institutional & market signals
-_Market:_ Nifty 25280 (3M +7.8%) | India VIX 12.7 | FII net last 5 sessions Rs-9,679 cr, DII Rs13,207 cr
-**Relative strength vs Nifty (3M):** +25.2 pts
+_Market:_ Nifty 25526 (3M +9.4%) | India VIX 13.1 | FII net last 5 sessions Rs-9,679 cr, DII Rs13,207 cr
+**Relative strength vs Nifty (3M):** +nan pts
 **Ownership:** insiders 48.8%, institutions 26.5%
 **Promoter holding:** 46.65% (+0.00 pts since Dec 2025)
 - Filing (24-Dec-2026 14:15:28): Trading Window - Glenmark Pharmaceuticals Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2

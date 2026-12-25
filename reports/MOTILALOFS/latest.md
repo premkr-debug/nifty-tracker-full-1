@@ -1,16 +1,16 @@
-# Motilal Oswal Financial Services Limited (MOTILALOFS) - 24 Dec 2026, 19:47 IST
+# Motilal Oswal Financial Services Limited (MOTILALOFS) - 25 Dec 2026, 07:52 IST
 **Why it is on the watchlist:** Score 3.9: 3M +32%, 6M +36%, fundamentals +0, news +0
 
-## Signal: **BUY**
-Score +3.5 (technical +3, fundamental +1, news -1 x1.5, institutional/market +1)  Confidence: low (no AI analysis)
+## Signal: **SELL**
+Score -4.0 (technical -3, fundamental +2, news -2 x1.5, institutional/market +0)  Confidence: low (no AI analysis)
 
-**Price:** Rs1289.4  | 1M +6.1% | 3M +23.7% | 1Y +55.9% | 3Y +9.1%
-**Yearly returns:** {'year_-1_to_-0': 55.9, 'year_-2_to_-1': -17.0}  | Max drawdown 3Y -75% | RSI 60
-**Trend:** price above 200-DMA; 52W range Rs628-1317
+**Price:** Rsnan  | 1M +nan% | 3M +nan% | 1Y +nan% | 3Y +nan%
+**Yearly returns:** {'year_-1_to_-0': nan, 'year_-2_to_-1': -17.0}  | Max drawdown 3Y -75% | RSI nan
+**Trend:** price below 200-DMA; 52W range Rs628-1317
 
 ## Institutional & market signals
-_Market:_ Nifty 25280 (3M +7.8%) | India VIX 12.7 | FII net last 5 sessions Rs-9,679 cr, DII Rs13,207 cr
-**Relative strength vs Nifty (3M):** +15.9 pts
+_Market:_ Nifty 25526 (3M +9.4%) | India VIX 13.1 | FII net last 5 sessions Rs-9,679 cr, DII Rs13,207 cr
+**Relative strength vs Nifty (3M):** +nan pts
 **Ownership:** insiders 52.7%, institutions 29.5%
 **Promoter holding:** 66.71% (-0.91 pts since Dec 2025)
 - Filing (22-Dec-2026 16:38:47): Trading Window - Motilal Oswal Financial Services Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regula
@@ -27,6 +27,6 @@ Motilal Oswal Financial Services Limited offers financial services in India. It 
 **Valuation:** PE 29.297888 | P/B 4.998178 | ROE 0.18935 | D/E 172.269 | Analyst target 1197.2
 
 ## New headlines this run (1)
-- [general] [RBI approves Rachna Dikshit as Capital Small Finance Bank chairperson - scanx.trade](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMlIxcENkWUdnMHdhZnpRQklDcEtGS0FScW5hckR0MWxMdS1vMHdla0s2VnlfQ3BDMlVWSnB0RnRmaHJiS25tUEdublhCYzc1QVlNSFVNWkhlc0J1VFUtS3JqcUo5eUJBOHAwQXJtWk12alEtRmxfTHV0WUtmNEFXUVduUGdSVnVrZTQ0dlI3RFBMelVEYTVVZHVub2Y1T1VMWDc2VENubkJtQjdJejdYTHhDZ1Q4ZkJVdGRRUWs4YU4?oc=5) - scanx.trade
+- [general] [The Ramco Cements Ltd. - Motilal Oswal](https://news.google.com/rss/articles/CBMicEFVX3lxTE9OM2hVYXN5U0tPQmtpYVhmWmN0YXhLREExOWs3djZkekxoMzg4bkdLYTZtYTRHNWwwSHNxQUNuQjY2X0Y2NmcyWjJITmwxU0pSalJFblhOY3dRbE5vTUtPZkNBWk5xSWhkaDktaXQxMGU?oc=5) - Motilal Oswal
 
 _Automated research, not financial advice._

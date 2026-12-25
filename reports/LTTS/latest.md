@@ -1,16 +1,16 @@
-# L&T Technology Services Limited (LTTS) - 24 Dec 2026, 19:47 IST
+# L&T Technology Services Limited (LTTS) - 25 Dec 2026, 07:52 IST
 **Why it is on the watchlist:** Score 5.4: 3M +34%, 6M +30%, fundamentals +0, news +1
 
-## Signal: **BUY**
-Score +7.5 (technical +3, fundamental +2, news +1 x1.5, institutional/market +1)  Confidence: low (no AI analysis)
+## Signal: **HOLD**
+Score +1.5 (technical -3, fundamental +3, news +1 x1.5, institutional/market +0)  Confidence: low (no AI analysis)
 
-**Price:** Rs4543.8  | 1M +7.0% | 3M +41.3% | 1Y +3.0% | 3Y -9.2%
-**Yearly returns:** {'year_-1_to_-0': 3.0, 'year_-2_to_-1': -14.2}  | Max drawdown 3Y -46% | RSI 60
-**Trend:** price above 200-DMA; 52W range Rs3026-4710
+**Price:** Rsnan  | 1M +nan% | 3M +nan% | 1Y +nan% | 3Y +nan%
+**Yearly returns:** {'year_-1_to_-0': nan, 'year_-2_to_-1': -14.2}  | Max drawdown 3Y -46% | RSI nan
+**Trend:** price below 200-DMA; 52W range Rs3026-4710
 
 ## Institutional & market signals
-_Market:_ Nifty 25280 (3M +7.8%) | India VIX 12.7 | FII net last 5 sessions Rs-9,679 cr, DII Rs13,207 cr
-**Relative strength vs Nifty (3M):** +33.5 pts
+_Market:_ Nifty 25526 (3M +9.4%) | India VIX 13.1 | FII net last 5 sessions Rs-9,679 cr, DII Rs13,207 cr
+**Relative strength vs Nifty (3M):** +nan pts
 **Ownership:** insiders 73.5%, institutions 13.6%
 **Promoter holding:** 73.51% (-0.07 pts since Dec 2025)
 - Filing (23-Dec-2026 10:42:07): Analysts/Institutional Investor Meet/Con. Call Updates - L&T Technology Services Limited has informed the Exchange regarding the details of Earnings Call for Q3 FY27 scheduled to be held on January 19, 2027 at 18:15 H
@@ -27,7 +27,8 @@ L&T Technology Services Limited operates as an engineering research and developm
 **Management:** Mr. Amit Pal Singh Chadha - CEO, MD & Whole Time Director; Mr. Rajeev Trilokinath Gupta - Chief Financial Officer & Executive Director; Mr. Prasad Vishnu Shanbhag - Company Secretary & Compliance Officer; Mr. Alind  Saxena - President of Strategic Initiatives & Growth Markets and Executive Director; Mr. Mritunjay Kumar Singh - Chief Operating Officer; Mr. Ashish  Khushu - Chief Technology Officer
 **Valuation:** PE 35.64044 | P/B 6.8080883 | ROE 0.20207001 | D/E 7.863 | Analyst target 3917.7742
 
-## New headlines this run (1)
-- [general] [Tata Consultancy Services Limited (TCS.NS) stock price, news, quote and history - Yahoo Finance Singapore](https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yZG1MMUJWTjQzeUxZdV9QMF90azdyZlhNOTctMFZTMTYyRVhVWlZKbDFRenlSZXN2aEpLWTRkVHlROVpBNmpZYWZ5V3EwZ2FQU2loLQ?oc=5) - Yahoo Finance Singapore
+## New headlines this run (2)
+- [general] [Coforge Limited (COFORGE.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ETjdaNnNqZXl6dENKU2RBV3VYN3NHUEkxMElqbTJLWlo1VC1GNklDTWljM25jTWtjM2xxQjBXcXo4SlhSRFZZeHBMM1FpeUFnb1ZPU0l6czZ1QQ?oc=5) - Yahoo! Finance Canada
+- [general] [Infosys Limited (INFY.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qSFdlY3hSZ25GUmxrZmtVMHdua1AxMGRoVzVyZjEwb2JxYzdWanBWQzA4dzhJVVVQYUFTbHlNdmEydXRNX2hCNDJDcmY4alI1VHFTWWpR?oc=5) - Yahoo! Finance Canada
 
 _Automated research, not financial advice._
