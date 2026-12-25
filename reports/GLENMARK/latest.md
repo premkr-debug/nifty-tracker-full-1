@@ -1,16 +1,16 @@
-# Glenmark Pharmaceuticals Limited (GLENMARK) - 25 Dec 2026, 07:52 IST
+# Glenmark Pharmaceuticals Limited (GLENMARK) - 25 Dec 2026, 09:56 IST
 **Why it is on the watchlist:** Score 4.0: 3M +37%, 6M +54%, fundamentals +0, news +0
 
-## Signal: **SELL**
-Score -4.0 (technical -3, fundamental +0, news +0 x1.5, institutional/market -1)  Confidence: low (no AI analysis)
+## Signal: **HOLD**
+Score +2.0 (technical +3, fundamental -1, news +0 x1.5, institutional/market +0)  Confidence: low (no AI analysis)
 
-**Price:** Rsnan  | 1M +nan% | 3M +nan% | 1Y +nan% | 3Y +nan%
-**Yearly returns:** {'year_-1_to_-0': nan, 'year_-2_to_-1': 28.4}  | Max drawdown 3Y -30% | RSI nan
-**Trend:** price below 200-DMA; 52W range Rs1918-3331
+**Price:** Rs3292.8  | 1M +20.2% | 3M +33.0% | 1Y +69.2% | 3Y +291.1%
+**Yearly returns:** {'year_-1_to_-0': 69.2, 'year_-2_to_-1': 28.4}  | Max drawdown 3Y -30% | RSI 68
+**Trend:** price above 200-DMA; 52W range Rs1918-3331
 
 ## Institutional & market signals
-_Market:_ Nifty 25526 (3M +9.4%) | India VIX 13.1 | FII net last 5 sessions Rs-9,679 cr, DII Rs13,207 cr
-**Relative strength vs Nifty (3M):** +nan pts
+_Market:_ Nifty 25280 (3M +7.8%) | India VIX 12.7 | FII net last 5 sessions Rs-9,679 cr, DII Rs13,207 cr
+**Relative strength vs Nifty (3M):** +25.2 pts
 **Ownership:** insiders 48.8%, institutions 26.5%
 **Promoter holding:** 46.65% (+0.00 pts since Dec 2025)
 - Filing (24-Dec-2026 14:15:28): Trading Window - Glenmark Pharmaceuticals Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2
@@ -25,7 +25,7 @@ _Market:_ Nifty 25526 (3M +9.4%) | India VIX 13.1 | FII net last 5 sessions Rs-9
 Glenmark Pharmaceuticals Limited, together with its subsidiaries, research, develops, manufactures, and sells generics, specialty medicines, and over the counter (OTC) pharmaceutical products in India, North America, Europe, and internationally. The company provides various products in the therapeutic areas of dermatology, respiratory, oncology, cardiology, diabetes, gynecology, gastroenterology, and anti-infective in the dosage forms of complex injectables and biologics, oral solids, liquids, topical products, and respiratory-metered dose inhaler, dry powder inhaler, and nasal sprays. Its product pipeline includes ISB 2001, a CD38 x BCMA x CD3 trispecific T cell engager, which is in Phase 1 clinical trial for indication of multiple myeloma; ISB 2301, a Multispecific Immune Cell Activator that is in preclinical trial for solid tumors; ISB 2302, a bispecific immune modulator with an indication for hematologic and solid tumors; and ISB 2501, a trispecific T-cell engager indicated for solid tumors. The company's pipeline also comprises ISB 880, an IL-1RAP antagonist monoclonal antibody, which is in Phase 2 clinical trial for the treatment of hidradenitis suppurativa; and telazorlimab and ISB 830-X8, a OX40 antagonist mAb for the treatment of atopic dermatitis. In addition, the company offers Ryaltris, fixed-dose nasal spray for the treatment of allergic rhinitis. The company was incorporated in 1977 and is based in Mumbai, India.
 
 **Management:** Mr. Glenn Mario Saldanha - Chairman, MD & CEO; Mr. Anurag  Mantri - Global CFO & Executive Director; Ms. Cherylann Maria Pinto B.Pharm - Executive Director of Corporate Services & Executive Director; Mr. Alind  Sharma - President & Chief Human Resources Officer; Mr. Ulhas R. Dhuppad - President & Head of Global Pharmaceutical Development; Mr. Indrajit  Bose - President & Chief Quality Officer
-**Valuation:** PE 64.0498 | P/B 8.288195 | ROE 0.13958 | D/E 12.553 | Analyst target 2945.0908
+**Valuation:** PE 64.755165 | P/B 8.288195 | ROE 0.13958 | D/E 12.553 | Analyst target 2945.0908
 
 ## New headlines this run (0)
 
