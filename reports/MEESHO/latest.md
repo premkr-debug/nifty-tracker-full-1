@@ -1,8 +1,8 @@
-# Meesho Limited (MEESHO) - 25 Dec 2026, 09:56 IST
+# Meesho Limited (MEESHO) - 25 Dec 2026, 13:54 IST
 **Why it is on the watchlist:** Score 3.9: 3M +24%, 6M +60%, fundamentals +0, news +0
 
 ## Signal: **HOLD**
-Score +1.0 (technical +3, fundamental -1, news +0 x1.5, institutional/market -1)  Confidence: low (no AI analysis)
+Score -0.5 (technical +3, fundamental -1, news -1 x1.5, institutional/market -1)  Confidence: low (no AI analysis)
 
 **Price:** Rs266.5  | 1M +6.0% | 3M +12.7% | 1Y +23.2% | 3Y +59.3%
 **Yearly returns:** {'year_-1_to_-0': 23.2}  | Max drawdown 3Y -43% | RSI 47
