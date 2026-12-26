@@ -1,4 +1,4 @@
-# Multi Commodity Exchange of India Limited (MCX) - 26 Dec 2026, 15:32 IST
+# Multi Commodity Exchange of India Limited (MCX) - 26 Dec 2026, 19:30 IST
 **Why it is on the watchlist:** Score 6.9: 3M +17%, 6M +39%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -26,6 +26,7 @@ Multi Commodity Exchange of India Limited, a commodity derivatives exchange, pro
 **Management:** Ms. Praveena  Rai - MD, CEO & Director; Mr. Chandresh  Shah - Chief Financial Officer; Mr. Sunil Gianchand Batra - Chief Technology Officer; Mr. Manoj  Jain - Executive Director of Regulatory, Compliance, Risk Management & Investor Grievances & Director; Ms. Kavita  Shrivastav - Chief Human Resources Officer; Mr. Dalvani Ganapathi Praveen - Chief Risk Officer
 **Valuation:** PE 67.96619 | P/B 20.153763 | ROE 0.44389 | D/E 0.182 | Analyst target 4110.0
 
-## New headlines this run (0)
+## New headlines this run (1)
+- [management_regulatory] [Multi Commodity Exchange Of India To Host Virtual Investor Meeting With T Rowe Price On December 23 - Sahi](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbDFjNlB2bThwLTA0REVDSVcxSzllRjZhMUlXdkVidUdSOWhhQ1NKTXFRbEZQWGh2RWVTanpXRWdwTllsMFMyTEQyYXNMajNQekdTMXZfZmhnT1NIMlR3M3ZPLXY2NzRoM1gxUWhjQWFmQVkxX01EVmIxMElobWpVb3J2UVctTllmMWh6U3VZcThtZlZhNWxhYWJKODRqVHRfTkdYZnZGWUUwS1V2MUYtRXItUzczdlJkZ1ZaaURIbjAzZnM?oc=5) - Sahi
 
 _Automated research, not financial advice._

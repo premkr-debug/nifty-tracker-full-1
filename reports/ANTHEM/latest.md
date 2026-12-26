@@ -1,4 +1,4 @@
-# Anthem Biosciences Limited (ANTHEM) - 26 Dec 2026, 15:32 IST
+# Anthem Biosciences Limited (ANTHEM) - 26 Dec 2026, 19:30 IST
 **Why it is on the watchlist:** Score 6.9: 3M +21%, 6M +39%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -27,6 +27,6 @@ Anthem Biosciences Limited operates as a contract research, development, and man
 **Valuation:** PE 98.72458 | P/B 18.359 | ROE 0.20352 | D/E 1.255 | Analyst target 1015.125
 
 ## New headlines this run (1)
-- [deals] [ANTHEM BIOSCIENCES LTD Share Price - Upstox](https://news.google.com/rss/articles/CBMibkFVX3lxTE5jRnRrNURiS0lGVlEwSmtjUGx6Z2Vfck9KNlRVMlVqX0p6bS04TkZUbmZyWklTeXJlcm9LMVc0SDlkZHpPNnRzd3RhVVlqWGxiaHVDUjdhdlVMTEpyOGxZY19xc2VUNllGTThyUmxn?oc=5) - Upstox
+- [general] [Top 10 Best Pharmaceutical Contract Manufacturing Companies In India In 2027 - Inventiva](https://news.google.com/rss/articles/CBMisgFBVV95cUxQNGNVWjgyenVlbWVoRU4zZzUwMEctOUxNUjBvUVUwcDVMUUhSMElrRkZ1RWZuaFl4NGthdTNrU2RVNXd4bmtmb25aX0huTHJzUW9vbXBPTDI5TWJheW8yLWplS1FwX3hRWjNtTzM2OHZkd0ZpbmdxRTZLeVF6TWIxNVJuU3U0MkhZek1rcmtycUJHMEpPUTNZbzVJVW5DTXIyUzhnVTRMOHRNa05oSDRPV01R?oc=5) - Inventiva
 
 _Automated research, not financial advice._
