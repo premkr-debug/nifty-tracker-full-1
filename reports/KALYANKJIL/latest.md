@@ -1,4 +1,4 @@
-# Kalyan Jewellers India Limited (KALYANKJIL) - 26 Dec 2026, 07:47 IST
+# Kalyan Jewellers India Limited (KALYANKJIL) - 26 Dec 2026, 09:45 IST
 **Why it is on the watchlist:** Score 8.0: 3M +23%, 6M +91%, fundamentals +4, news +0
 
 ## Signal: **BUY**
@@ -26,8 +26,6 @@ Kalyan Jewellers India Limited, together with its subsidiaries, engages in the m
 **Management:** Mr. Sanjay  Raghuraman - Chief Executive Officer; Mr. Seetharama Iyer Thrikur Kalyanaraman - Founder, MD & Executive Director; Mr. V.  Swaminathan - Chief Financial Officer; Mr. Jishnu  Retnavilasam Gopinathan Nair - Company Secretary & Compliance Officer; Mr. Ramesh Trikkur Kalyanaraman - Whole-Time Director; Mr. Seetharam Trikkur Kalyanaraman - Whole-Time Director
 **Valuation:** PE 46.307297 | P/B 11.147546 | ROE 0.26738 | D/E 92.305 | Analyst target 827.7
 
-## New headlines this run (2)
-- [deals] [Kalyan Jewellers Q1 FY2027 revenue rises 38% on India growth - scanx.trade](https://news.google.com/rss/articles/CBMirgFBVV95cUxNV01yNF92SnFuRkhnOWJlNlVDakhLckZ0TXVwUlZ2S09UZEs2UEh0bHdTaDJPVk94RjNzNXZMRHl5NktXWlZFRHVWYld2YUlqWl9raTJNTF82T3RFaXVFM0pycHRGWkVpalhpWG0yeUdFOGJlcURDZ19iUkZUcXFCWHY0OTVPV19iT19lS3k5Yjh6clJhMmNsY2VFRllaVW4ybmdVbHNYT0R4clFZa1E?oc=5) - scanx.trade
-- [deals] [Kalyan Jewellers to host UBS Asian Consumer Corporate Day meet in Nov - scanx.trade](https://news.google.com/rss/articles/CBMivAFBVV95cUxOTVI1TnRVLVpmVmg0NzNHWnpPREJKZkVuczFDUGhLb1BPY09jNW1OR0NEaHU3anB2TThhNFh6dFFjenpTcHBRVFUyd2MxVGZUblI1ek1heGxmRzlZQjBhWW5iUTc5a0pBN01DcVRTcWpJOEdFZllzWWljN0xfYVh0bV9Ya2p3Unk3aXlxMDQyV2g0YTFCNzM4dnpWeFYyanBDSDJiejcyMW1naG55Y1lXTjFYVklBdFAydE1QOQ?oc=5) - scanx.trade
+## New headlines this run (0)
 
 _Automated research, not financial advice._

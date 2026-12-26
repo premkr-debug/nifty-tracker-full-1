@@ -1,4 +1,4 @@
-# Anthem Biosciences Limited (ANTHEM) - 26 Dec 2026, 07:47 IST
+# Anthem Biosciences Limited (ANTHEM) - 26 Dec 2026, 09:45 IST
 **Why it is on the watchlist:** Score 6.9: 3M +21%, 6M +39%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -26,9 +26,6 @@ Anthem Biosciences Limited operates as a contract research, development, and man
 **Management:** Mr. Ajay  Bhardwaj B.Tech., M.S - Founder, Chairman, MD & CEO; Mr. Ishaan  Bhardwaj - President; Mr. K. Ravindra Chandrappa - Co-Founder, COO, Whole-Time Director & Executive Director; Mr. Mohammed Gawir Baig - Chief Financial Officer; Dr. Ganesh  Sambasivam - Chief Scientific Officer, Whole-time Director & Executive Director; Ms. Divya  Prasad - Company Secretary & Compliance Officer
 **Valuation:** PE 98.72458 | P/B 18.359 | ROE 0.20352 | D/E 1.255 | Analyst target 1015.125
 
-## New headlines this run (3)
-- [products] [Marksans Pharma (NSEI:MARKSANS) Stock Forecast & Analyst Predictions - Simply Wall St](https://news.google.com/rss/articles/CBMinwFBVV95cUxQVTZHM3I3VmFGdWlGWUVud1pWWmNQcVYxNUhheFlBUFpIYzdkX0hRM0RiSXJiSWtOY2gtbE5xMjFiTUphVThDa2o0dE5ieVpYU29fT25aem8za29RRGNySmc0V09kLUNjQWk3OWhQbDNEQW0xeXZrQjluTmlqQkNjU0xEMXdnS21sWVpVd01jcFlERkFEYWh3cU1hczg2THc?oc=5) - Simply Wall St
-- [products] [Sai Life Sciences (NSEI:SAILIFE) Stock Forecast & Analyst Predictions - Simply Wall St](https://news.google.com/rss/articles/CBMioAFBVV95cUxNc3BWV1V6Ujh2NUg3M0V6QzRYekFlMGxDUXpTb0dRX2pRanFoQTdxam4tMEhNUmJjUFlzSGtPZ25sakVkRzE0OHRSQjhUYjFMZUU4ZjBwZ2ZhOG5nUFhtVkZzV05ISXlDVExLSlNuV0JhZWJiRlhQU0ItNjZYd1JnQWRBbmRHWVBkVDhrV2RvMERHWTBNWGFYZUEweElDWkJa?oc=5) - Simply Wall St
-- [products] [Divi's Laboratories (NSEI:DIVISLAB) Stock Forecast & Analyst Predictions - Simply Wall St](https://news.google.com/rss/articles/CBMiowFBVV95cUxPSkJ2NE9zT2FLY3JwdlNoQWJCNXpfMXB4QU5YbE9pWEtNaE9RUlJsbThWRzUtVHNiQkNtcEVpakQ3eUJUc3lncWFFNkZyUVRqY3kxeThPVzNzRXJxT1RmczBlaXZIbW9uYU15ZUF3WHJ5QllHQXBtTGpxX2VEV1k0VjRFYm13UFQxRWF6MGxUUFBCeG1XRVNLVFZNWmlPdElzSDlv?oc=5) - Simply Wall St
+## New headlines this run (0)
 
 _Automated research, not financial advice._
