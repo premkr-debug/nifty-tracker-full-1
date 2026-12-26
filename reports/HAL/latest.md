@@ -1,4 +1,4 @@
-# Hindustan Aeronautics Limited (HAL) - 26 Dec 2026, 09:45 IST
+# Hindustan Aeronautics Limited (HAL) - 26 Dec 2026, 13:39 IST
 **Why it is on the watchlist:** Score 8.4: 3M +17%, 6M +30%, fundamentals +3, news +1
 
 ## Signal: **BUY**
@@ -25,11 +25,10 @@ _Market:_ Nifty 25280 (3M +7.8%) | India VIX 12.7 | FII net last 5 sessions Rs-9
 Hindustan Aeronautics Limited engages in the design, development, manufacture, repair, overhaul, upgrade, and servicing of aircraft, helicopters, aero-engines, avionics, accessories, and aerospace structures in India and internationally. It serves national and international defense customers, as well as civil customers. Hindustan Aeronautics Limited was incorporated in 1963 and is based in Bengaluru, India.
 
 **Management:** Mr. Ravi  Kota - Chairman & MD; Dr. Barenya  Senapati - CFO, Director of Finance & Director; Mr. Shailesh  Bansal - Company Secretary & Compliance Officer; Mr. M.G.  Balasubrahmanya - Director of HR & Whole Time Director; Mr. P. B. Rangarao - Director of Operations & Additional Director; Ms. Nirmala  S - Executive Director (Tech) and Chief Designer of RWR&DC
-**Valuation:** PE 39.94934 | P/B 8.631396 | ROE 0.23639 | D/E 0.023 | Analyst target 5835.769
+**Valuation:** PE 39.606586 | P/B 8.631396 | ROE 0.23639 | D/E 0.023 | Analyst target 5835.769
 
-## New headlines this run (3)
-- [general] [Indian Air Force hosts grand air show in Jaipur - News On AIR](https://news.google.com/rss/articles/CBMifkFVX3lxTE1XTFhMUVhEbGU0ckhBTFM0cGMxYXpmbjUyQ09Vb1M0SC1aa2k1cmFhQUFSUFNrMHJ1cUdtRG5uLVU1WVZiUmFxdGQ4cXNBNzNzRVUxRDNGbmlGVEZDLVAyQTB5X29Gemlmb3lLbXdTVnZYU1dzUjNSTGpwYzM5QQ?oc=5) - News On AIR
-- [management_regulatory] [Crisil Upgrades Ramkrishna Forgings' Outlook to Stable, Retains AA- Rating on Rs 1,950 Crore Debt - Kalkine Media](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYVJRRVZ2UHlEUE1kbjlJam5YOHVjc2J1RFlHQk1xdjFRRS1lems4X3lXRFdDaTlMY1dicF9sNXpfZWhzcldDNF9CU2otcjJWUkVCWFpKaEZVai1GVXJpNUxQSHkxM3BVd0hfSHZuVFlTVGRrNExBak1fQzRORGJ4Q3NnTFY5bDNBTVV0QW50bnA2NXNyQWY4UWhIdm51NFk1bjhSQzRud2pOWFhoU0hCejRTaWxKNmNGcEZvMWI1R05pX29wTWdIdUlGSEdZRnNaNDRQcktFWQ?oc=5) - Kalkine Media
-- [results] [Suven Life Sciences (NSE:SUVEN) Reaches Phase-3 LPLV Milestone for Masupirdine, Topline Results Expected May 2027 - Kalkine Media](https://news.google.com/rss/articles/CBMi7AFBVV95cUxNc045THU1UnN5RU1OMkFHTWk5QUpmTXowN1J0UVZiMVdkb3V3eUxrOHk4UC1KNFJ2d2M3VUxXYVkzVXk4cWQ2YlNSOUtTVXlKN2ljOUVWcGRaRFpqdFA1cDYzZWNJN0paY2JhakVmbVhITlZ3UG5vcVNnc2xySkxmS0pLNzJPSVk2REl1WFF4NkJzdTN1dEhJOTNjZURfXzBwWkNscEdpTHJGSVEwc25wSDhQVHBrWHV6dE9keWpOR2VlT3c0b2t4QjFCSWVHVHY3OUlwOFZMZHBQQWc0S0RRRzhqcENFYjNvRkZQdA?oc=5) - Kalkine Media
+## New headlines this run (2)
+- [deals] [HAL Share Price - Upstox](https://news.google.com/rss/articles/CBMickFVX3lxTE4tUFdRZEtFZklMX2N5Q05VdGhNdHpnUWZCcUN6TUlYZVN1V0M3WUZMa2dhY01yS1Y5NDJYMnFKdERnamZ6b1dwQm9LSVVtSmFBekZaTzhhYi1MR3lvRFREMzJmdFlaR3FWOWxqMTRoWW5Fdw?oc=5) - Upstox
+- [products] [Rajnath Singh urges DPSUs to focus on indigenous R&D, advanced manufacturing and global competitiveness - DD News](https://news.google.com/rss/articles/CBMixgFBVV95cUxNYlRhTlNFN0RMWlVsVGpGTGxwQzVueWhIOEVIeHZHRElfam1abHozNHlEejlLZnM2YnhmT0FLMXAtRHFqeGNUUGJ6cnlYc1l6Y1pXQlpiRHNiV1Fsb25mcU0wbHlKZWNzZTdGRzdyaG5mekpYc3FkUjB4azc3UmIwTDJ0a1ZrLWNfWHF3THc4TEpoUGpUSmloVndmYVZTX0JxV2MzbmwycXVQN1VJYmZrLWRpZEs0bUM1R3hyY1M0c3Z5TlNSYUE?oc=5) - DD News
 
 _Automated research, not financial advice._
