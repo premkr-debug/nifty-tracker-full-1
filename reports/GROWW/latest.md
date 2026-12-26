@@ -1,4 +1,4 @@
-# Billionbrains Garage Ventures Limited (GROWW) - 26 Dec 2026, 13:39 IST
+# Billionbrains Garage Ventures Limited (GROWW) - 26 Dec 2026, 15:32 IST
 **Why it is on the watchlist:** Score 6.9: 3M +27%, 6M +20%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -20,9 +20,6 @@ Billionbrains Garage Ventures Limited develops a direct-to-customer digital inve
 **Management:** Mr. Lalit  Keshre - CEO & Whole Time Director; Mr. Ishan  Bansal - CFO & Whole-Time Director; Mr. Harsh  Jain - COO & Whole-Time Director; Mr. Neeraj  Singh - CTO & Whole-Time Director; Kunalraj Singh Chhabra - Head of Investor Relations; Mr. Ashutosh Ashok Naik - Chief Compliance Officer
 **Valuation:** PE 56.03271 | P/B 12.857602 | ROE 0.28331 | D/E 0.661 | Analyst target 238.33333
 
-## New headlines this run (3)
-- [general] [PNB Gilts Ltd. (PNBGILTS.BO) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMia0FVX3lxTE8yTy1qcmdZUW1Mb2JwWTdXZWM2ZzNtTWFTOVo3dFo2djBFSnpDWHI2Ym5KVjhVTm56VnpNU0NIZUZIU25SeDV6SzNsOEwxUWNlRXlITU1pLVRlTU9ZV0ZHYzZIV1pCcjVsRDJR?oc=5) - Yahoo! Finance Canada
-- [products] [Billionbrains Garage Ventures (NSE:GROWW) Commits Up to Rs 100 Crore Investment in Groww IFSC Unit - Kalkine Media](https://news.google.com/rss/articles/CBMi2gFBVV95cUxObkcyVWthVDFwdjdQODFTcndWZmhRMGFtS3BycDNhYnRZUTZNRHA4TGVpUGl3eUdEaGJKUml3dDVicm50eXdVVE91SUpzVTlud183YXhiTVo1ZnRPdzF5Q2FxMHNwd0YxaGE1LXF0MklycG9DUmo4MU9EQXRsenZaVnJ2czVtdDlFQTBaaU1iaDJZU01EVTZzcXFfVjJDNzZyX09xdWRkaWxkZ2Y5bVdvTW9hREVPQ2FzUkUwNnR4THMxczQ1a3lpUWxyYTRpWHpMLWhmMVpWNmZndw?oc=5) - Kalkine Media
-- [management_regulatory] [Groww shares up 22% in 3 months; becomes 1st investment platform in India to cross massive 5 crore demat accounts - IndiaIPO](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMHNVVEpPaG9wdlJEZ3Z0dkhQbE1yRlZ2U2RVNEFpS0Q0bEV3VmhxR0stVzQ2ZkpFeEpXbnVkXzRwa2NjV0ZjS1Q4QmN3aWdfWm9ncEk0NGRVendBZlRnR042cDJpNmN5RW9LVmxxVnpWT3h6eHRWNy02QWxLT0lmaUtZWVltTDJIMDJDWmdCMWZxSHFxMDMtc2VQeUFXRW8xUGJrZm1VeG9obi1Gb3NqU3cyMGYxWktablhBN09Fa3lTNzR3cVRFbkNoTDdhQ2NWa0xTOHlHSUdaUEVjd01jbA?oc=5) - IndiaIPO
+## New headlines this run (0)
 
 _Automated research, not financial advice._

@@ -1,4 +1,4 @@
-# Hindustan Aeronautics Limited (HAL) - 26 Dec 2026, 13:39 IST
+# Hindustan Aeronautics Limited (HAL) - 26 Dec 2026, 15:32 IST
 **Why it is on the watchlist:** Score 8.4: 3M +17%, 6M +30%, fundamentals +3, news +1
 
 ## Signal: **BUY**
@@ -28,7 +28,7 @@ Hindustan Aeronautics Limited engages in the design, development, manufacture, r
 **Valuation:** PE 39.606586 | P/B 8.631396 | ROE 0.23639 | D/E 0.023 | Analyst target 5835.769
 
 ## New headlines this run (2)
-- [deals] [HAL Share Price - Upstox](https://news.google.com/rss/articles/CBMickFVX3lxTE4tUFdRZEtFZklMX2N5Q05VdGhNdHpnUWZCcUN6TUlYZVN1V0M3WUZMa2dhY01yS1Y5NDJYMnFKdERnamZ6b1dwQm9LSVVtSmFBekZaTzhhYi1MR3lvRFREMzJmdFlaR3FWOWxqMTRoWW5Fdw?oc=5) - Upstox
-- [products] [Rajnath Singh urges DPSUs to focus on indigenous R&D, advanced manufacturing and global competitiveness - DD News](https://news.google.com/rss/articles/CBMixgFBVV95cUxNYlRhTlNFN0RMWlVsVGpGTGxwQzVueWhIOEVIeHZHRElfam1abHozNHlEejlLZnM2YnhmT0FLMXAtRHFqeGNUUGJ6cnlYc1l6Y1pXQlpiRHNiV1Fsb25mcU0wbHlKZWNzZTdGRzdyaG5mekpYc3FkUjB4azc3UmIwTDJ0a1ZrLWNfWHF3THc4TEpoUGpUSmloVndmYVZTX0JxV2MzbmwycXVQN1VJYmZrLWRpZEs0bUM1R3hyY1M0c3Z5TlNSYUE?oc=5) - DD News
+- [general] [HAL to hand over LCA Tejas trainers, HTT-40 aircraft to IAF, Dhruv-NG helicopters to Pawan Hans - DD News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxObktaUndqb3ZkSXh1WGtDMzNMcjNJM1VVTGFxUmNic1NOWXRiUjNmVjZMd0JKU1NxaVBzVS1heDJKek1fdU81Uy03c1JoRTI1N3FWQTdsMDgwVnBpZnJYeFFxeTVRVEl4c1pkQTdtRFpySHhhOVJVR0xWSnJzZkNVaHZwMDg3amJVVksyRXYtSlo5UmV3YlBqNzNGc0NHQmdSemJCamprbU1JY1V3SGFTWFBwbFlPMFlqeEc4?oc=5) - DD News
+- [deals] [IAF's indigenous HTT-40 Ankur trainer: Basic flying training from January 2028, check key features and spe - The Economic Times](https://news.google.com/rss/articles/CBMijgJBVV95cUxQMG4yOFVraHlra2RBY1dZTl9XaHdpQVczZkc1NlIweGFpMmxuY2ozRU51LXB0cUhTVnZneG1KOVhiZk1MVVFPQmJoUm9SRG51WlRLSUxackU2VGM5UHlBc2hJY0VzcEsyd0wyOUxtNmt1Mkx2U0NSeXFON25GbzhjeVM1Y1ktekpOcHhKcDJ4bXl4Y0RCWkxxTlUwTnFTSkVDNld5SmRjNW9JbWxqUEJhRU1HQ2NsQkFjaDExRmR4QnhoaUNOMkQ4LTNtWG1xRnp0U2IyUDJqZF9tS1pzeHFxLXRZRWkxNG9yN2hyRkxBWWljTFdNUjJERkJlSUhmdGNTa3VuT1FmOElSRzZRYlHSAZMCQVVfeXFMTmw1cldCekhvdG9wSVdhU1RQREV6TEdNRHNERk96akE3M0hudGRjc3U3d29zZjZuMjFpVGREazNzNGJWWUVLWXM2QkdsQTJMWEJZaThpWU51TEtyTzRuSkFhcnkyX0l3TVVEbEpXOV8wN2F2WDlPa0VOdXNrU2FNWjByamc5aHU4cWVxY2tNVEM3dDd4RzJJU2Fmc1FER2JYanhpLUN2d0p0dWJsNmRTU0dma013RnU4OTlrS3pkUVdCWWt6bU9qWHZPbnV4UW4zcWhPOEptN08xRVUyTXRJSWtuYXZDYmNtQ3Rmd25VbF9kYXdCT21uck10dGl6eFhWd3BXZ2VBMzVWazhBN0pubjJleXc?oc=5) - The Economic Times
 
 _Automated research, not financial advice._

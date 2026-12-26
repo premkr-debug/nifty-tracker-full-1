@@ -1,4 +1,4 @@
-# Summary - 26 Dec 2026, 13:39 IST
+# Summary - 26 Dec 2026, 15:32 IST
 
 Ranked best -> weakest:
 
@@ -6,6 +6,6 @@ Ranked best -> weakest:
 |:-----------|--------:|:---------|:---------|--------:|-------:|------:|
 | HAL        | 5678    | BUY      | BUY      |      11 |      2 |     2 |
 | KALYANKJIL |  717.3  | BUY      | BUY      |       9 |      2 |     0 |
-| GROWW      |  239.82 | BUY      | BUY      |       8 |      2 |     3 |
+| GROWW      |  239.82 | BUY      | BUY      |       8 |      2 |     0 |
 | MCX        | 3940    | BUY      | BUY      |       7 |      1 |     0 |
-| ANTHEM     | 1068.2  | BUY      | BUY      |       6 |      0 |     0 |
+| ANTHEM     | 1068.2  | BUY      | BUY      |       6 |      0 |     1 |
