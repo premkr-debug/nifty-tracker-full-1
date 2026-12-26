@@ -1,26 +1,26 @@
 {
- "selected_on": "2026-12-19",
+ "selected_on": "2026-12-26",
  "pinned": [],
  "picks": [
   {
-   "symbol": "LTTS",
-   "reason": "Score 5.4: 3M +34%, 6M +30%, fundamentals +0, news +1"
+   "symbol": "HAL",
+   "reason": "Score 8.4: 3M +17%, 6M +30%, fundamentals +3, news +1"
   },
   {
-   "symbol": "GLENMARK",
-   "reason": "Score 4.0: 3M +37%, 6M +54%, fundamentals +0, news +0"
+   "symbol": "KALYANKJIL",
+   "reason": "Score 8.0: 3M +23%, 6M +91%, fundamentals +4, news +0"
   },
   {
-   "symbol": "MOTILALOFS",
-   "reason": "Score 3.9: 3M +32%, 6M +36%, fundamentals +0, news +0"
+   "symbol": "ANTHEM",
+   "reason": "Score 6.9: 3M +21%, 6M +39%, fundamentals +3, news +0"
   },
   {
-   "symbol": "MEESHO",
-   "reason": "Score 3.9: 3M +24%, 6M +60%, fundamentals +0, news +0"
+   "symbol": "MCX",
+   "reason": "Score 6.9: 3M +17%, 6M +39%, fundamentals +3, news +0"
   },
   {
-   "symbol": "FLUOROCHEM",
-   "reason": "Score 3.9: 3M +22%, 6M +51%, fundamentals +0, news +0"
+   "symbol": "GROWW",
+   "reason": "Score 6.9: 3M +27%, 6M +20%, fundamentals +3, news +0"
   }
  ]
 }
