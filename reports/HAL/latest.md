@@ -1,8 +1,8 @@
-# Hindustan Aeronautics Limited (HAL) - 27 Dec 2026, 21:59 IST
+# Hindustan Aeronautics Limited (HAL) - 28 Dec 2026, 00:02 IST
 **Why it is on the watchlist:** Score 8.4: 3M +17%, 6M +30%, fundamentals +3, news +1
 
 ## Signal: **BUY**
-Score +11.0 (technical +3, fundamental +3, news +2 x1.5, institutional/market +2)  Confidence: low (no AI analysis)
+Score +9.5 (technical +3, fundamental +3, news +1 x1.5, institutional/market +2)  Confidence: low (no AI analysis)
 
 **Price:** Rs5678.0  | 1M +15.7% | 3M +17.4% | 1Y +35.7% | 3Y +108.5%
 **Yearly returns:** {'year_-1_to_-0': 35.7, 'year_-2_to_-1': -7.6}  | Max drawdown 3Y -45% | RSI 66
@@ -28,7 +28,7 @@ Hindustan Aeronautics Limited engages in the design, development, manufacture, r
 **Valuation:** PE 39.606586 | P/B 8.631396 | ROE 0.23639 | D/E 0.023 | Analyst target 5835.769
 
 ## New headlines this run (2)
-- [general] [Reliance, Rolls-Royce Seek 450 Acres in Andhra Pradesh for Fighter Jet Engine Hub, Eye AMCA Mk2 Engine Deal - Defence.in](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVmtRdnFQQmhhMVVnRGNaNW9qTjR2dUI3UmIyZXhTZ3FRVVdiMm1IWklRLWF2c0d2WkItaE5ua0NwNjNEeldEbzJxdmx2OWZWUUFXX2M3TE8wNkJqS0JVbnAxc0JWRi1wWldCWXY1Qm9NYUF1OVhrY1kwdUIzWlgxcnhfSVllcDFNOFd1ZUVYZkhOdFNfVmpmUGxMRklwczlDdk1QaEVJZWtlMUFqUk5DR1RtdjU2OC1Ja1pYUzQ5UElRSmVXVjJtTmlHYXdlZDdHRk1obmJVZUxHdTJsUjdoUFBQbw?oc=5) - Defence.in
-- [general] [Nashik: NIMA POWER Exhibition Draws Thousands Of Entrepreneurs And Visitors - Free Press Journal](https://news.google.com/rss/articles/CBMisAFBVV95cUxQM1lLdzJhWXBOQ3I2VTVtdnNmUFJsQzVWdVZrMUNValpKeDlGRjVQaWpPbXRERlZxeHlDWE9DbmdSYk5JVUFvVVZXZ0M4VnZpd2JySXhKWWxvWjB2Q05jRXNCTlJsWl9Zd2tuM250aGFRYTRzcm02Z0diMnduWlZfYjdiMzV5b2pqVllvY0NMZjFfV3JiMG9xN0NCUF81TElVbjNIN25Ja2NBTWEzTG1rctIBtgFBVV95cUxPcE83MEI4ZEYzWmQyV2V2UHJLbW9hY3R4WWo2SmZUZ0hMUlNLQXI2SE5sNWhkdV9EelMtdU1mLV9oQTN0b29UYlg2TlR2T2FwWGhsaER4T2RsTi1Scmd3c2ljT3RyTnlDZUwxcUVMUGd3b2ZQR3hDS21RYnZpZ2xtUTk0Y3NEOE9iWVFQOXBRV0V2V3RrMWVYVWFTVElpNTl2V25LZWFrdHMtUy1DbWNGS3ZOV0hmZw?oc=5) - Free Press Journal
+- [general] [No dedicated national mission for civil aircraft manufacturing, government confirms - Indian Aviation News Net](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSG5uaXNHYW1ab3JsZUVIVm4tci1teGxsWjJFckVHSGNJdi01UDFpaXJGSFNLa2ExbjRPdzZUOGlQY2ZhbkVBRmw5N0liMzFSek9xYlE4OWk4V0l6T2NhMDdLeW9lSTZOOFNVdHFCdS1LZ0FQekdYM2c3QmVLMWZxbmw0bEk4bWFrR19OX3pSMlNvVkJaczVDSDdhelhpTU4ta3A2SDAyNmh6Z0RZR09rd0dIa2pYdjJ0M2JiVmp2UGd5ZDh6S2ljWTJWTW1uS1Vf?oc=5) - Indian Aviation News Net
+- [general] [HAL Degree Diploma Apprentice DV Schedule 2026 Out - Check DV Schedule & Documents - FreeJobAlert.Com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQN09VclFYMW56X3pzLTlPVTBpVktROF9DbVdteHN2Ty1YdWxHMUUzejE5bmRROGJZOFN0Z0RtMWwwVGtPTFpScnVNaHkwNWozLVJJWWVpbm40OXlIaVExS0FzZkRpcGNsQ0d0ZFU0RVhyYjNPY2VRb3laWE9qdjJSSlMtOC1mcGE3ZlFJV2ZXcjNIWU81VjNoblN4MkU?oc=5) - FreeJobAlert.Com
 
 _Automated research, not financial advice._
