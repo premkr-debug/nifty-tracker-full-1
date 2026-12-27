@@ -1,4 +1,4 @@
-# Billionbrains Garage Ventures Limited (GROWW) - 27 Dec 2026, 07:47 IST
+# Billionbrains Garage Ventures Limited (GROWW) - 27 Dec 2026, 09:50 IST
 **Why it is on the watchlist:** Score 6.9: 3M +27%, 6M +20%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -20,8 +20,6 @@ Billionbrains Garage Ventures Limited develops a direct-to-customer digital inve
 **Management:** Mr. Lalit  Keshre - CEO & Whole Time Director; Mr. Ishan  Bansal - CFO & Whole-Time Director; Mr. Harsh  Jain - COO & Whole-Time Director; Mr. Neeraj  Singh - CTO & Whole-Time Director; Kunalraj Singh Chhabra - Head of Investor Relations; Mr. Ashutosh Ashok Naik - Chief Compliance Officer
 **Valuation:** PE 56.074764 | P/B 12.867252 | ROE 0.28331 | D/E 0.661 | Analyst target 238.33333
 
-## New headlines this run (2)
-- [deals] [HIVE Digital Technologies Ltd (YO0.HA) stock price, news, quote and history - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1McGJydFhNVW5yUXpMbW5oMjdUemNuZHdmZVl2TDVMNWszLXo2ZFg4Q1hzMkFiOURwSUY4VUMyM0JQT0ZaeG9DTHFSVG45aGR6WWVKVA?oc=5) - Yahoo Finance UK
-- [deals] [Robinhood Markets, Inc.: Target Price Consensus and Analysts Recommendations | HOOD | US7707001027 - marketscreener.com](https://news.google.com/rss/articles/CBMijgFBVV95cUxQR004dnRhTHA5SkQwcS13S2ltYVNfTWd3a280VThEYno0ZmF5RTE0Z3JPYmlYS3RfUktVbEg5c0hrZmhQSnV5OVN6N3kwT3lTTXNCSnc5UlNDQkV5VlpwNVNnS1NJVGlIejFJNHc4cnZMakpTWi1OVlZZcDhDMFl2elpBYjVrek82TDVQTS1B?oc=5) - marketscreener.com
+## New headlines this run (0)
 
 _Automated research, not financial advice._
