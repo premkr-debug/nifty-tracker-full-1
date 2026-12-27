@@ -1,4 +1,4 @@
-# Multi Commodity Exchange of India Limited (MCX) - 27 Dec 2026, 20:13 IST
+# Multi Commodity Exchange of India Limited (MCX) - 27 Dec 2026, 21:59 IST
 **Why it is on the watchlist:** Score 6.9: 3M +17%, 6M +39%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -26,7 +26,6 @@ Multi Commodity Exchange of India Limited, a commodity derivatives exchange, pro
 **Management:** Ms. Praveena  Rai - MD, CEO & Director; Mr. Chandresh  Shah - Chief Financial Officer; Mr. Sunil Gianchand Batra - Chief Technology Officer; Mr. Manoj  Jain - Executive Director of Regulatory, Compliance, Risk Management & Investor Grievances & Director; Ms. Kavita  Shrivastav - Chief Human Resources Officer; Mr. Dalvani Ganapathi Praveen - Chief Risk Officer
 **Valuation:** PE 67.96619 | P/B 20.153763 | ROE 0.44389 | D/E 0.182 | Analyst target 4110.0
 
-## New headlines this run (1)
-- [management_regulatory] [Central Depository Services (India) Limited (CDSL.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ETkxUNVVtRmU4cVVqYmFqWVA2TFp4TVZGdmVaVHhYSHhkb3hEZ215THk0cmhvQ2UzMFNjbUJrUG40b1l4UHNWaHJYVWNBZGR6alF6SUtn?oc=5) - Yahoo! Finance Canada
+## New headlines this run (0)
 
 _Automated research, not financial advice._

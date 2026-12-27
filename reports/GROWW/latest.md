@@ -1,4 +1,4 @@
-# Billionbrains Garage Ventures Limited (GROWW) - 27 Dec 2026, 20:13 IST
+# Billionbrains Garage Ventures Limited (GROWW) - 27 Dec 2026, 21:59 IST
 **Why it is on the watchlist:** Score 6.9: 3M +27%, 6M +20%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -21,6 +21,6 @@ Billionbrains Garage Ventures Limited develops a direct-to-customer digital inve
 **Valuation:** PE 56.074764 | P/B 12.867252 | ROE 0.28331 | D/E 0.661 | Analyst target 238.33333
 
 ## New headlines this run (1)
-- [results] [Billionbrains Garage Ventures Limited (GROWW.NS) stock price, news, quote and history - Yahoo Finance Singapore](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9JMWJaTEdOTWVkd2ZQeFdwU25fOFQ3Zy1zNDlDcERuLTQtQ3FweHNLV1FaTUl0SFFDSGJ3M3cwR0VQZW1mcEwtc1NOTjdTNGU0cjBwVWJYSQ?oc=5) - Yahoo Finance Singapore
+- [management_regulatory] [Tenneco Clean Air India Limited (TENNIND.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMiWkFVX3lxTFByaGhyRnZlTWRJeWtpMERySkFfdWpMbkdQMURNOVVkMDBRREluMkx6SW9aVjJ2VVNhWE1CR1hJaVdTOWpPUzNfTVVOTmN6UUs3S3hfWEJzQnk3dw?oc=5) - Yahoo! Finance Canada
 
 _Automated research, not financial advice._
