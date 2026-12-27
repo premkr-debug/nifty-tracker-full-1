@@ -1,4 +1,4 @@
-# Anthem Biosciences Limited (ANTHEM) - 26 Dec 2026, 19:30 IST
+# Anthem Biosciences Limited (ANTHEM) - 27 Dec 2026, 07:47 IST
 **Why it is on the watchlist:** Score 6.9: 3M +21%, 6M +39%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -24,9 +24,8 @@ _Market:_ Nifty 25280 (3M +7.8%) | India VIX 12.7 | FII net last 5 sessions Rs-9
 Anthem Biosciences Limited operates as a contract research, development, and manufacturing organization in India, rest of Asia, North America, Europe, and internationally. It operates in two segments: Contract Manufacturing, Development & Discovery Services; and Speciality Ingredients. The company offers contract research development and manufacturing services, such as end-to-end services across the new chemical entity and new biological entity lifecycles, as well as engages in contract research, development, and manufacturing of development batches of molecules used for clinical trials up to commercial manufacturing for small molecules and biologics. It also manufactures and sells specialized fermentation-based active pharmaceutical ingredients, including probiotics, enzymes, peptides, nutritional actives, vitamin analogues, and biosimilars. The company was incorporated in 2006 and is based in Bengaluru, India.
 
 **Management:** Mr. Ajay  Bhardwaj B.Tech., M.S - Founder, Chairman, MD & CEO; Mr. Ishaan  Bhardwaj - President; Mr. K. Ravindra Chandrappa - Co-Founder, COO, Whole-Time Director & Executive Director; Mr. Mohammed Gawir Baig - Chief Financial Officer; Dr. Ganesh  Sambasivam - Chief Scientific Officer, Whole-time Director & Executive Director; Ms. Divya  Prasad - Company Secretary & Compliance Officer
-**Valuation:** PE 98.72458 | P/B 18.359 | ROE 0.20352 | D/E 1.255 | Analyst target 1015.125
+**Valuation:** PE 98.56747 | P/B 18.329782 | ROE 0.20352 | D/E 1.255 | Analyst target 1015.125
 
-## New headlines this run (1)
-- [general] [Top 10 Best Pharmaceutical Contract Manufacturing Companies In India In 2027 - Inventiva](https://news.google.com/rss/articles/CBMisgFBVV95cUxQNGNVWjgyenVlbWVoRU4zZzUwMEctOUxNUjBvUVUwcDVMUUhSMElrRkZ1RWZuaFl4NGthdTNrU2RVNXd4bmtmb25aX0huTHJzUW9vbXBPTDI5TWJheW8yLWplS1FwX3hRWjNtTzM2OHZkd0ZpbmdxRTZLeVF6TWIxNVJuU3U0MkhZek1rcmtycUJHMEpPUTNZbzVJVW5DTXIyUzhnVTRMOHRNa05oSDRPV01R?oc=5) - Inventiva
+## New headlines this run (0)
 
 _Automated research, not financial advice._
