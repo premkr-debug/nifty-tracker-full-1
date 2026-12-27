@@ -1,4 +1,4 @@
-# Anthem Biosciences Limited (ANTHEM) - 27 Dec 2026, 09:50 IST
+# Anthem Biosciences Limited (ANTHEM) - 27 Dec 2026, 20:13 IST
 **Why it is on the watchlist:** Score 6.9: 3M +21%, 6M +39%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -26,6 +26,7 @@ Anthem Biosciences Limited operates as a contract research, development, and man
 **Management:** Mr. Ajay  Bhardwaj B.Tech., M.S - Founder, Chairman, MD & CEO; Mr. Ishaan  Bhardwaj - President; Mr. K. Ravindra Chandrappa - Co-Founder, COO, Whole-Time Director & Executive Director; Mr. Mohammed Gawir Baig - Chief Financial Officer; Dr. Ganesh  Sambasivam - Chief Scientific Officer, Whole-time Director & Executive Director; Ms. Divya  Prasad - Company Secretary & Compliance Officer
 **Valuation:** PE 98.56747 | P/B 18.329782 | ROE 0.20352 | D/E 1.255 | Analyst target 1015.125
 
-## New headlines this run (0)
+## New headlines this run (1)
+- [products] [Indegene (NSEI:INDGN) Stock Forecast & Analyst Predictions - Simply Wall St](https://news.google.com/rss/articles/CBMikgFBVV95cUxQMk9kSGpPaUpmUE01NXh4T1BaN1RlUjVvd0FlUUNFZUpiTWt1OVZESUpaYXp0Z3pHTHMtb0xQbkFqZ3VNQXhIRW9paU1lQVZaUHNkRTlPcGxaQlpBdmNGbjh5MFYzZFRab3ZJbkNybzVvdS1kVWhBRmVXVXY5a3FVLTJYaW1Cd0hfZjExQ1hRWFBfZw?oc=5) - Simply Wall St
 
 _Automated research, not financial advice._
