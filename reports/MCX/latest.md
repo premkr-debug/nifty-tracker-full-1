@@ -1,4 +1,4 @@
-# Multi Commodity Exchange of India Limited (MCX) - 28 Dec 2026, 17:40 IST
+# Multi Commodity Exchange of India Limited (MCX) - 28 Dec 2026, 23:28 IST
 **Why it is on the watchlist:** Score 6.9: 3M +17%, 6M +39%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -9,9 +9,14 @@ Score +6.0 (technical +3, fundamental +3, news +0 x1.5, institutional/market +0)
 **Trend:** price above 200-DMA; 52W range Rs2029-4147
 
 ## Institutional & market signals
-_Market:_ Nifty 25391 (3M +10.1%) | India VIX 12.9 | FII net last 5 sessions Rs-9,679 cr, DII Rs13,207 cr
+_Market:_ Nifty 25391 (3M +10.1%) | India VIX 12.9 | FII net last 5 sessions Rs-12,507 cr, DII Rs12,916 cr | Market caution: BUY bar raised by 1
 **Relative strength vs Nifty (3M):** +1.6 pts
 **Ownership:** insiders 15.0%, institutions 56.7%
+**Promoter holding:** 0.00% (+0.00 pts since Mar 2018)
+- Filing (30-Jun-2016 12:06:00): News Verification - The Exchange has sought clarification from Multi Commodity Exchange of India Limited, with respect to recent news item captioned "CME Group may pick up stake in
+- Filing (30-Jun-2016 11:52:00): News Verification - The Exchange has sought clarification from Multi Commodity Exchange of India Limited, with respect to recent news item captioned "CME Group may pick up stake in
+- Filing (10-Sep-2013 15:29:00): Spurt in Volume - Spurt in Volume : Substantial increase in trading volumes have been observed in Multi Commodity Exchange of India Limited.. The Exchange, in order to ensure tha
+- Filing (09-May-2013 14:54:00): News Verification - News Verification : The media had reports that Multi Commodity Exchange of India Limited is planning to sell its stake in Dubai Gold and Commodity Exchange(DGCX
 **Latest quarter YoY:** revenue +114%, net profit +nan%
 **Next earnings:** 2027-01-21
 

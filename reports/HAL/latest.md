@@ -1,4 +1,4 @@
-# Hindustan Aeronautics Limited (HAL) - 28 Dec 2026, 17:40 IST
+# Hindustan Aeronautics Limited (HAL) - 28 Dec 2026, 23:28 IST
 **Why it is on the watchlist:** Score 8.4: 3M +17%, 6M +30%, fundamentals +3, news +1
 
 ## Signal: **BUY**
@@ -9,9 +9,15 @@ Score +9.5 (technical +3, fundamental +3, news +1 x1.5, institutional/market +2)
 **Trend:** price above 200-DMA; 52W range Rs3480-5762
 
 ## Institutional & market signals
-_Market:_ Nifty 25391 (3M +10.1%) | India VIX 12.9 | FII net last 5 sessions Rs-9,679 cr, DII Rs13,207 cr
+_Market:_ Nifty 25391 (3M +10.1%) | India VIX 12.9 | FII net last 5 sessions Rs-12,507 cr, DII Rs12,916 cr | Market caution: BUY bar raised by 1
 **Relative strength vs Nifty (3M):** +8.1 pts
 **Ownership:** insiders 71.6%, institutions 16.8%
+**Promoter holding:** 71.64% (+0.00 pts since Dec 2025)
+- Filing (17-Dec-2026 17:35:51): Analysts/Institutional Investor Meet/Con. Call Updates - Hindustan Aeronautics Limited has informed the Exchange about Schedule of meet
+- Filing (09-Dec-2026 15:32:45): Bagging/Receiving of orders/contracts - Hindustan Aeronautics Limited has informed the Exchange about Bagging/Receiving of orders/contracts
+- Filing (04-Dec-2026 17:21:51): Change in Management - Hindustan Aeronautics Limited has informed the Exchange about change in Management
+- Filing (01-Dec-2026 13:29:41): General Updates - Hindustan Aeronautics Limited has informed the Exchange about General Updates
+- Filing (30-Nov-2026 15:38:00): Change in Director(s) - Hindustan Aeronautics Limited has informed the Exchange regarding Change in Director(s) of the company.
 **Latest quarter YoY:** revenue +15%, net profit +16%
 **Next earnings:** 2027-02-11
 
@@ -21,8 +27,13 @@ Hindustan Aeronautics Limited engages in the design, development, manufacture, r
 **Management:** Mr. Ravi  Kota - Chairman & MD; Dr. Barenya  Senapati - CFO, Director of Finance & Director; Mr. Shailesh  Bansal - Company Secretary & Compliance Officer; Mr. M.G.  Balasubrahmanya - Director of HR & Whole Time Director; Mr. P. B. Rangarao - Director of Operations & Additional Director; Ms. Nirmala  S - Executive Director (Tech) and Chief Designer of RWR&DC
 **Valuation:** PE 39.376396 | P/B 8.581231 | ROE 0.23639 | D/E 0.023 | Analyst target 5835.769
 
-## New headlines this run (2)
-- [general] [How HAL’s Severe Lower-Level Staff Shortage Could Threaten India’s Tejas, AMCA, and Helicopter Programmes - Defence.in](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZzY0TjdNUERaVkV1ZHNVcXI5aWpDUlVYM3pKNzByem9CNG84ckE2TFJZbENnRDVsaVlXZzRLSnFBU25jbll5MVBneDNtbW1OblU4ZEpZdzlMX3lfV09RMHpUQ3djRVgyZlctUmM1bGVxN2xsOHI5YVdFM0E1SDB2Q245SzRLenpDZnZiYnlmdTdsNi1iQVcyTEF1TzBQRlk3cU4tZE1wRTZ5YmUxVlBXREUybmJZcy1FMlVGd19Hb1JibElmU2ZSZmZNWm9BV09V?oc=5) - Defence.in
-- [products] [Tejas Mk1A - A major evolution of the indigenous light fighter - Key Aero](https://news.google.com/rss/articles/CBMihwFBVV95cUxNMUdBQ3RRZzd1VGlhd1dYYTR4SEV5SmFTMjlJT3NMMkhibGdJSTFQZHotbDNoc19QOVloYWM1VXliYVZ2aDBsbXFkdFV0TjFRaHFYT0dsTmdha0dJTE5MZHBCU19VN0lUUWNKSVloSG93N1NzQkZWU3p1MzFUN2kyR2ZIS3FBX1E?oc=5) - Key Aero
+## New headlines this run (7)
+- [general] [India’s HAL reports recruitment difficulties for the Tejas programme, threatening the country’s wider ambitions - Meta-Defense](https://news.google.com/rss/articles/CBMigAFBVV95cUxOZjdXN0xvZ2ZHRFBLbGtUR1ZISkVFbTV1VHZ2TGtyYUlyT0prUmM5eGViWmU4eW1ielk1RFJkVnZKaVVraEhrWG5VUGp2Vi13WHdyWUYwdERqY3pRRDZIdUlTM0RzZEpjUXpNcVJCU0xvc1ZjNDdZTnI3VlI5OGJOcg?oc=5) - Meta-Defense
+- [general] [MoD Signs Rs 650 Crore Contract with HAL to Upgrade EO/IR Systems on 32 Coast Guard Dornier Aircraft - DD News](https://news.google.com/rss/articles/CBMixAFBVV95cUxNbVluTWI2SVBSMHVkSGNsUDhtcW1NdG5lOXVweXdrUlZkY2NUYkZzUmxfR0I2aWUwbnd6NF93X1FmNDdleWNUd2xTUWxNVGhJd21VLTBFMnUxdVNUOXR4eWV4VXNjT3lKb2ozVnhrbl9TNmV5LVhQRjU0SGVoMjNUbzlldlpKZDdNWjhOSWJ2TWZYek1hSjdqQVgzNS1mT1paMl9GdjZETnlQUEluU0FqRG0zcF9jSW03eWpyRlBKM294eHI5?oc=5) - DD News
+- [general] [Indian Airforce formally inducts HTT40 ANKUR at AFS Tambaram - Overt Defense -](https://news.google.com/rss/articles/CBMiggFBVV95cUxQS0QzZzhRZE5rU0Q0N2NhaU9Zbkd5QnQ3alo3MDBUZXdFX0tXY0J6SkQ2VWVkT2RxdVB5bmtJaWpvUlQ1QUtWSUtLS0lPSDNIYU5NeEZqc0EycVRHLVFFblBQR2t4ckQwWVdxRFRqWS1YSUJwUktPN215TzVfNkNMc3hB?oc=5) - Overt Defense -
+- [general] [Reliance and Rolls-Royce Plan 450-Acre Fighter Jet Engine Hub in Andhra Pradesh - Dailyhunt](https://news.google.com/rss/articles/CBMiggJBVV95cUxORGRlNXhDTkNLdm9LSUNWaHNNWkZhOUdQenZEVUkteVJrRlFqeGVPRVQwZmhza2FCWEl2bk9MWWk3Q0JueTMycW9qclprd2U4djluRTBxdmd5azFBOXNfN3NJM3FCdlN2bkZheUdaSlBrUk1wU1ZDNUYzdHo5ajBKcFVzMkYtb0ZvZC0ydTFXQ3dmZ0lPS3VLc1RhOGVUT1pKeGYyTXYzaWplUDc0SktyRWRCNnN2RzFsbnVXOVM1ZW05cHR6ckJUWDlXQ09vd0xPYWlYUGM1dC1kVnNnbExFLVlnUUhmaUpMZlgzalc0MmNaRHpJekhUOTRLeGd4RWhLMVE?oc=5) - Dailyhunt
+- [deals] [HTT-40 Ankur Enters IAF Service: Air Chief Flies India’s New Trainer - MiGFlug](https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ0h0RmR2OUNCUHBGclpqOTFjRUJqaWtZWUlKUGt5dHJMUmthSkVtbF9MUlM5WVktbnhBWEp1MjNaTXpUWUZONHdHakgtai1QTmNzX1NHMjJtRm9ZX0o2WncyOU9HenlHaHotelFHZE5WOVJrbTFkNlJ2cjQ2U19obzRlbWUzWUpMOFRvY29LZw?oc=5) - MiGFlug
+- [management_regulatory] [Bharat Forge Forms Team of Around 40 Experts Including Ex-HAL, ADA and DRDO Officials for AMCA 5th-Gen Fighter Development - Defence.in](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPaGtKX2pZc1FObFJRVmlBMWJWNEY3alQ1NDNjUG5qVVoyRlIyN2h5M25OSV9tWXNfeWF6NGtOMWtFU3ZQWWM3eDQwbUxqUldYR0M3d3ZDdlVRZWFYUWpZUUhnQ2xrNW02LXdqanZ2Sl9pQ0IxUHAxaXU0U3pnRVdla084OFhoYXhxSENFMGxncEhabHJqYnAzdm55Y04zNWZlOEhiWGt3ZWJBSUIyT3ZHRDJjX0RrMnNNcmI0LU9YRVV3NmNmWWxULW5ZalNrUzJtdEtwcm1WMnhXU3gtTGtOOTFHaFRsUDlnOFdV?oc=5) - Defence.in
+- [results] [Budget, Q3 earnings to set market direction in 2027 as Nifty heads for near-flat 2026 close: Axis Direct's H.. - bfsi.economictimes.indiatimes.com](https://news.google.com/rss/articles/CBMihgJBVV95cUxNRnFnWmhOS2l3Q1RhRUEyLVBwQUVHN0tqeklMOVl2SDl6YXhnUVJNT29mTWdzQ1dhNzVHNzRKamYxMk5PRnZvUkdqWlpaQ3IxdHRvcDdBSEMyTzEwdFlaUVI2YkJRaDBlOUJORWFJTjRDRk54YzV3U08wNzJ4azE5ZE5rbVdBdlBfa0JZNjZ5dVV4MDhKNVh1dGZmYl9uLXl6VVVoMEVvNUtVV3NFYWxNRTJPbVZiWDhKLVBrVVUxR1drYUM3UGlrTGFlRUljb0VPNi1YVjdUNVdKbjJBV3BfX1ItWXNrOW9iRXlEN3g2ZXBRTi1FamtsSWp1clpCRXZzTGhFcU9R0gGLAkFVX3lxTE9IcjJuOTZSbVhEX1dlNVVyVFZMaWViY2JXV1RZanZ0a0cwWGVLVUNnaHdLTDg4Ml9xUlFOajRUUGdzYUUtYmZGZ2JSNmRzUFZtS0I4SXFmeHhWQXBva2liXzR4NFlpdVNCNkNWbS1BUmV6MGVEX2VnMWQ5RHNOYTJlM2RIM1BIcmR2LXlFS3h3SWtqZTU0eGg3cVpXV2RtYUNETnUwX3RBbHl4RDZpR1I3RkM0aGdKU2RpbVpwbDlEYjRBSE85RElKck1wMXNEQkJtX3ZQWFBqUUI4U2taRDRtU2RxdzRIOXpvTU9pbno4VE5aVHl1LUhDVDU5TGN3ZVNLX05IWVpVMkEySQ?oc=5) - bfsi.economictimes.indiatimes.com
 
 _Automated research, not financial advice._

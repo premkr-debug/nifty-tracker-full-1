@@ -1,4 +1,4 @@
-# Kalyan Jewellers India Limited (KALYANKJIL) - 28 Dec 2026, 17:40 IST
+# Kalyan Jewellers India Limited (KALYANKJIL) - 28 Dec 2026, 23:28 IST
 **Why it is on the watchlist:** Score 8.0: 3M +23%, 6M +91%, fundamentals +4, news +0
 
 ## Signal: **BUY**
@@ -9,9 +9,15 @@ Score +9.0 (technical +3, fundamental +4, news +0 x1.5, institutional/market +2)
 **Trend:** price above 200-DMA; 52W range Rs329-726
 
 ## Institutional & market signals
-_Market:_ Nifty 25391 (3M +10.1%) | India VIX 12.9 | FII net last 5 sessions Rs-9,679 cr, DII Rs13,207 cr
+_Market:_ Nifty 25391 (3M +10.1%) | India VIX 12.9 | FII net last 5 sessions Rs-12,507 cr, DII Rs12,916 cr | Market caution: BUY bar raised by 1
 **Relative strength vs Nifty (3M):** +14.4 pts
 **Ownership:** insiders 62.9%, institutions 22.2%
+**Promoter holding:** 62.85% (+0.09 pts since Dec 2025)
+- Filing (22-Dec-2026 15:09:09): Trading Window - Kalyan Jewellers India Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 201
+- Filing (14-Dec-2026 17:20:43): Cessation - Kalyan Jewellers India Limited has informed the Exchange regarding Cessation of  T.S ANANTHARAMAN as Non- Executive Independent Director of the company w.e.f. D
+- Filing (04-Dec-2026 16:00:32): ESOP/ESOS/ESPS - Kalyan Jewellers India Limited has informed the Exchange regarding Allotment of 50653  Shares.
+- Filing (01-Dec-2026 15:31:36): Appointment - Kalyan Jewellers India Limited has informed the Exchange regarding Appointment of  Mr. Srikrishnan Harihara Sarma  as Independent Director of the company w.e.f.
+- Filing (20-Nov-2026 21:59:09): Analysts/Institutional Investor Meet/Con. Call Updates - Kalyan Jewellers India Limited has informed the Exchange about Schedule of meet
 **Latest quarter YoY:** revenue +31%, net profit +64%
 
 ## Company
