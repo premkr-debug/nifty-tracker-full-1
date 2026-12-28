@@ -1,4 +1,4 @@
-# Anthem Biosciences Limited (ANTHEM) - 29 Dec 2026, 01:45 IST
+# Anthem Biosciences Limited (ANTHEM) - 29 Dec 2026, 04:58 IST
 **Why it is on the watchlist:** Score 6.9: 3M +21%, 6M +39%, fundamentals +3, news +0
 
 ## Signal: **HOLD**
@@ -26,7 +26,6 @@ Anthem Biosciences Limited operates as a contract research, development, and man
 **Management:** Mr. Ajay  Bhardwaj B.Tech., M.S - Founder, Chairman, MD & CEO; Mr. Ishaan  Bhardwaj - President; Mr. K. Ravindra Chandrappa - Co-Founder, COO, Whole-Time Director & Executive Director; Mr. Mohammed Gawir Baig - Chief Financial Officer; Dr. Ganesh  Sambasivam - Chief Scientific Officer, Whole-time Director & Executive Director; Ms. Divya  Prasad - Company Secretary & Compliance Officer
 **Valuation:** PE 98.69686 | P/B 18.353844 | ROE 0.20352 | D/E 1.255 | Analyst target 1015.125
 
-## New headlines this run (1)
-- [general] [Anthem Biosciences Announces Trading Window Closure From January 1, 2027 - TipRanks](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYXhsTTFMZHpuOVBwME95S2ZyZjMyQ05XMG4xSElFRG1YR0NoUlhkaWh5RXZpaDdZVDU4Uk5qU0thbGRkaVJQYkQ5U2FzU2tjcHZibzVESW9zMmJnMjNRZ2hhb2lVbFdZQkRKMXVmVVJUQ2llVFNmTjRoMlJmLXhDaVJOdGN4eHdlc25JUkFNWXNVaVRpMGlpS3Z2UVNLYUxNSUtQV2JQQlh1ODU4Ty1oajRLUFg3c2NDOUxaTEJycXM?oc=5) - TipRanks
+## New headlines this run (0)
 
 _Automated research, not financial advice._
