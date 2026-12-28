@@ -1,16 +1,16 @@
-# Billionbrains Garage Ventures Limited (GROWW) - 28 Dec 2026, 23:28 IST
+# Billionbrains Garage Ventures Limited (GROWW) - 29 Dec 2026, 01:45 IST
 **Why it is on the watchlist:** Score 6.9: 3M +27%, 6M +20%, fundamentals +3, news +0
 
-## Signal: **BUY**
-Score +8.0 (technical +3, fundamental +3, news +0 x1.5, institutional/market +2)  Confidence: low (no AI analysis)
+## Signal: **HOLD**
+Score +1.0 (technical -3, fundamental +3, news +0 x1.5, institutional/market +1)  Confidence: low (no AI analysis)
 
-**Price:** Rs240.2  | 1M +8.0% | 3M +28.8% | 1Y +66.7% | 3Y +74.4%
-**Yearly returns:** {'year_-1_to_-0': 66.7}  | Max drawdown 3Y -24% | RSI 55
-**Trend:** price above 200-DMA; 52W range Rs144-246
+**Price:** Rsnan  | 1M +nan% | 3M +nan% | 1Y +nan% | 3Y +nan%
+**Yearly returns:** {'year_-1_to_-0': nan}  | Max drawdown 3Y -24% | RSI nan
+**Trend:** price below 200-DMA; 52W range Rs144-246
 
 ## Institutional & market signals
-_Market:_ Nifty 25391 (3M +10.1%) | India VIX 12.9 | FII net last 5 sessions Rs-12,507 cr, DII Rs12,916 cr | Market caution: BUY bar raised by 1
-**Relative strength vs Nifty (3M):** +18.7 pts
+_Market:_ Nifty 25280 (3M +7.8%) | India VIX 12.7 | FII net last 5 sessions Rs-12,507 cr, DII Rs12,916 cr | Market caution: BUY bar raised by 1
+**Relative strength vs Nifty (3M):** +nan pts
 **Ownership:** insiders 41.1%, institutions 45.5%
 **Latest quarter YoY:** revenue +47%, net profit +54%
 
@@ -21,6 +21,6 @@ Billionbrains Garage Ventures Limited develops a direct-to-customer digital inve
 **Valuation:** PE 56.12149 | P/B 12.877975 | ROE 0.28331 | D/E 0.661 | Analyst target 238.33333
 
 ## New headlines this run (1)
-- [general] [Meesho, Ola Electric Among Seven Stocks To Enter NSE F&O From Jan 27. Check Full List - NDTV Profit](https://news.google.com/rss/articles/CBMixgFBVV95cUxNR0dGWXZJeXhIc0E1M1FiUXZqTWFVOHROUUhGQkxFMVBNRFAxTUV2Z1pBOXk0YjJxRWZEdTBwckRZbUpUZUJFTS1rQklCMGR6N085aVNCd2NEU1JzZTVCQmoyczZRRHEtMVFZdnZ1SWcxZ3pmRGxIQTFyNUlfSGJTejRRRXkwMlZhT21kV25MaUxDd1p5VXlseFpyc0tqU3ZyalR1U2dlNXpYbzlGbXR0OGItNEw2aUh0dnZ4ekVRYlJrTE5CcnfSAc4BQVVfeXFMTlE3QmlKMm85U1o5Y0tpOTVOY2hZc1lQMEVJdi1UQ2N4X1dVUkhLUEUwek16ZmR5QTJrQzNsWnJJVmc3YTJRLVNid1pJN05oa0kySkVLb1FQaHFGUVp5THIzaXpHR29wQVByTkVjckpRcHJWVnhGM3VMV2tac0I3eGxXcXc5ZFJsM3BIUVFFY3VCRmtVelFRaXVmX2tmOGVfOHlPUUFRUHhPTGFwaDFpd29ybmc5RDBINEFzNFRUMFFrV3dlYkZBWUNCNGVEV2c?oc=5) - NDTV Profit
+- [deals] [Pine Labs Limited (PINELABS.NS) stock price, news, quote and history - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HUE9jY0xfNERlZG9ha2F3cXA2RkFOVmNGTXZacmkyX2JCYTd1eGZsZE5WYXN2MkhnMS1OVk5veGJqODlXQUFmemRMT3pQaHU5QjJiQTRPZDg0TTA?oc=5) - Yahoo Finance UK
 
 _Automated research, not financial advice._

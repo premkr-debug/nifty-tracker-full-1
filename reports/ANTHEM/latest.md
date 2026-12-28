@@ -1,16 +1,16 @@
-# Anthem Biosciences Limited (ANTHEM) - 28 Dec 2026, 23:28 IST
+# Anthem Biosciences Limited (ANTHEM) - 29 Dec 2026, 01:45 IST
 **Why it is on the watchlist:** Score 6.9: 3M +21%, 6M +39%, fundamentals +3, news +0
 
-## Signal: **BUY**
-Score +6.0 (technical +3, fundamental +3, news +0 x1.5, institutional/market +0)  Confidence: low (no AI analysis)
+## Signal: **HOLD**
+Score -1.0 (technical -3, fundamental +3, news +0 x1.5, institutional/market -1)  Confidence: low (no AI analysis)
 
-**Price:** Rs1067.9  | 1M +8.5% | 3M +20.6% | 1Y +60.1% | 3Y +46.2%
-**Yearly returns:** {'year_-1_to_-0': 60.1}  | Max drawdown 3Y -31% | RSI 44
-**Trend:** price above 200-DMA; 52W range Rs591-1102
+**Price:** Rsnan  | 1M +nan% | 3M +nan% | 1Y +nan% | 3Y +nan%
+**Yearly returns:** {'year_-1_to_-0': nan}  | Max drawdown 3Y -31% | RSI nan
+**Trend:** price below 200-DMA; 52W range Rs591-1102
 
 ## Institutional & market signals
-_Market:_ Nifty 25391 (3M +10.1%) | India VIX 12.9 | FII net last 5 sessions Rs-12,507 cr, DII Rs12,916 cr | Market caution: BUY bar raised by 1
-**Relative strength vs Nifty (3M):** +10.5 pts
+_Market:_ Nifty 25280 (3M +7.8%) | India VIX 12.7 | FII net last 5 sessions Rs-12,507 cr, DII Rs12,916 cr | Market caution: BUY bar raised by 1
+**Relative strength vs Nifty (3M):** +nan pts
 **Ownership:** insiders 80.0%, institutions 13.5%
 **Promoter holding:** 71.40% (-3.29 pts since Dec 2025)
 - Filing (28-Dec-2026 19:32:37): Trading Window - Anthem Biosciences Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015
@@ -27,6 +27,6 @@ Anthem Biosciences Limited operates as a contract research, development, and man
 **Valuation:** PE 98.69686 | P/B 18.353844 | ROE 0.20352 | D/E 1.255 | Analyst target 1015.125
 
 ## New headlines this run (1)
-- [general] [Anthem Biosciences Trading Window Closure January 2027 - Kalkine India](https://news.google.com/rss/articles/CBMizgFBVV95cUxPSjNVSUVmbER6U0p3eGZ5MEVWZHhKTTA2YWJPbjN6RjFPTEtfMnVvRGZkVks1cUlLOVptcXBNT1R0NHFiWE1neS1zckFjVDFnNkpVS1BkZjZ1RU8xMWpjY3hFUU5ZQnZncHpEbjZwdl96OGxUcE41SUlJZlZaRVExckFESDhmMkxRUi03d2FJLXRUNzhYSkRrWWFMN2ptVjZ2d3RvZGRPTTF0SXhoU2NPQTlTQkpWc19sYVJZamVORDgwb2xOVXJKdFkyRmhsUQ?oc=5) - Kalkine India
+- [general] [Anthem Biosciences Announces Trading Window Closure From January 1, 2027 - TipRanks](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYXhsTTFMZHpuOVBwME95S2ZyZjMyQ05XMG4xSElFRG1YR0NoUlhkaWh5RXZpaDdZVDU4Uk5qU0thbGRkaVJQYkQ5U2FzU2tjcHZibzVESW9zMmJnMjNRZ2hhb2lVbFdZQkRKMXVmVVJUQ2llVFNmTjRoMlJmLXhDaVJOdGN4eHdlc25JUkFNWXNVaVRpMGlpS3Z2UVNLYUxNSUtQV2JQQlh1ODU4Ty1oajRLUFg3c2NDOUxaTEJycXM?oc=5) - TipRanks
 
 _Automated research, not financial advice._

@@ -1,16 +1,16 @@
-# Multi Commodity Exchange of India Limited (MCX) - 28 Dec 2026, 23:28 IST
+# Multi Commodity Exchange of India Limited (MCX) - 29 Dec 2026, 01:45 IST
 **Why it is on the watchlist:** Score 6.9: 3M +17%, 6M +39%, fundamentals +3, news +0
 
-## Signal: **BUY**
-Score +6.0 (technical +3, fundamental +3, news +0 x1.5, institutional/market +0)  Confidence: low (no AI analysis)
+## Signal: **HOLD**
+Score +0.0 (technical -3, fundamental +3, news +0 x1.5, institutional/market +0)  Confidence: low (no AI analysis)
 
-**Price:** Rs3827.8  | 1M -1.9% | 3M +11.7% | 1Y +88.6% | 3Y +502.7%
-**Yearly returns:** {'year_-1_to_-0': 88.6, 'year_-2_to_-1': 53.2}  | Max drawdown 3Y -35% | RSI 35
-**Trend:** price above 200-DMA; 52W range Rs2029-4147
+**Price:** Rsnan  | 1M +nan% | 3M +nan% | 1Y +nan% | 3Y +nan%
+**Yearly returns:** {'year_-1_to_-0': nan, 'year_-2_to_-1': 53.2}  | Max drawdown 3Y -35% | RSI nan
+**Trend:** price below 200-DMA; 52W range Rs2029-4147
 
 ## Institutional & market signals
-_Market:_ Nifty 25391 (3M +10.1%) | India VIX 12.9 | FII net last 5 sessions Rs-12,507 cr, DII Rs12,916 cr | Market caution: BUY bar raised by 1
-**Relative strength vs Nifty (3M):** +1.6 pts
+_Market:_ Nifty 25280 (3M +7.8%) | India VIX 12.7 | FII net last 5 sessions Rs-12,507 cr, DII Rs12,916 cr | Market caution: BUY bar raised by 1
+**Relative strength vs Nifty (3M):** +nan pts
 **Ownership:** insiders 15.0%, institutions 56.7%
 **Promoter holding:** 0.00% (+0.00 pts since Mar 2018)
 - Filing (30-Jun-2016 12:06:00): News Verification - The Exchange has sought clarification from Multi Commodity Exchange of India Limited, with respect to recent news item captioned "CME Group may pick up stake in

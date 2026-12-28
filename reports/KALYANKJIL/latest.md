@@ -1,16 +1,16 @@
-# Kalyan Jewellers India Limited (KALYANKJIL) - 28 Dec 2026, 23:28 IST
+# Kalyan Jewellers India Limited (KALYANKJIL) - 29 Dec 2026, 01:45 IST
 **Why it is on the watchlist:** Score 8.0: 3M +23%, 6M +91%, fundamentals +4, news +0
 
-## Signal: **BUY**
-Score +9.0 (technical +3, fundamental +4, news +0 x1.5, institutional/market +2)  Confidence: low (no AI analysis)
+## Signal: **HOLD**
+Score +1.0 (technical -3, fundamental +3, news +0 x1.5, institutional/market +1)  Confidence: low (no AI analysis)
 
-**Price:** Rs713.9  | 1M +8.2% | 3M +24.5% | 1Y +52.2% | 3Y +103.5%
-**Yearly returns:** {'year_-1_to_-0': 52.2, 'year_-2_to_-1': -36.3}  | Max drawdown 3Y -58% | RSI 58
-**Trend:** price above 200-DMA; 52W range Rs329-726
+**Price:** Rsnan  | 1M +nan% | 3M +nan% | 1Y +nan% | 3Y +nan%
+**Yearly returns:** {'year_-1_to_-0': nan, 'year_-2_to_-1': -36.3}  | Max drawdown 3Y -58% | RSI nan
+**Trend:** price below 200-DMA; 52W range Rs329-726
 
 ## Institutional & market signals
-_Market:_ Nifty 25391 (3M +10.1%) | India VIX 12.9 | FII net last 5 sessions Rs-12,507 cr, DII Rs12,916 cr | Market caution: BUY bar raised by 1
-**Relative strength vs Nifty (3M):** +14.4 pts
+_Market:_ Nifty 25280 (3M +7.8%) | India VIX 12.7 | FII net last 5 sessions Rs-12,507 cr, DII Rs12,916 cr | Market caution: BUY bar raised by 1
+**Relative strength vs Nifty (3M):** +nan pts
 **Ownership:** insiders 62.9%, institutions 22.2%
 **Promoter holding:** 62.85% (+0.09 pts since Dec 2025)
 - Filing (22-Dec-2026 15:09:09): Trading Window - Kalyan Jewellers India Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 201
