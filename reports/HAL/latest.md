@@ -1,4 +1,4 @@
-# Hindustan Aeronautics Limited (HAL) - 29 Dec 2026, 21:23 IST
+# Hindustan Aeronautics Limited (HAL) - 29 Dec 2026, 22:58 IST
 **Why it is on the watchlist:** Score 8.4: 3M +17%, 6M +30%, fundamentals +3, news +1
 
 ## Signal: **BUY**
@@ -28,8 +28,8 @@ Hindustan Aeronautics Limited engages in the design, development, manufacture, r
 **Valuation:** PE 38.030132 | P/B 8.287843 | ROE 0.23639 | D/E 0.023 | Analyst target 5835.769
 
 ## New headlines this run (3)
-- [general] [President of India confirms HAL shares are free from encumbrance - scanx.trade](https://news.google.com/rss/articles/CBMivgFBVV95cUxPWlZTS280ZW03TVBmT3VxZVdmM041VER6R1NPOEw5QW1xT2JWeXotdlpiblJhXzRxdEdQc3NEZjIzSGVOeTNrOXRyMUtVU2lpUWUzUS1nVWl1bW92WUJWTnJkTzNxWlpCUjdraHNrZDE4RUF2dkZTekZ3aDNhdW5LWEJRZ0hJckZCbEViNEJfN0p3UERTQTNYeDliWkM3UVZ1VEl3X0NqQjNSWkpEUzNvTlV1MHRjTVhDOGtwUFpB?oc=5) - scanx.trade
-- [general] [HAL Management Change: GM Sandip Barman Superannuation - Kalkine India](https://news.google.com/rss/articles/CBMivAFBVV95cUxQT1duZkl1aGxsSm40bDFhelpLZ3VLcms2NFZZLV9JTzF3dkdfTGllMm5pOHpXc1JKMFgxVnhBWkkzUk1vbGpkWTdvbkJoWHd0WlA0TkJxanR5eWJ2VC1idXNXSDFZbkR0VVE3ZnFNWWctbkhRbTJNTWxxVEk1RWdLU2I0elZzVWxHaDdaN3pZVlFTcHRHTXNITUV1dXBQdjRyMk1xMlZCcGl4VmFHNjBHN2F6ZDF4VS1EZjJ1RA?oc=5) - Kalkine India
-- [deals] [India GE F414 Engine Deal Costs Double to $22 Million - Times of Islamabad](https://news.google.com/rss/articles/CBMimAFBVV95cUxNX19VdVJZc0ZqSno0UFhVN1dzRzhpUUVVdmo4OTlkZTJhZUZxWUVwS2xfUzUwcHphLUZBaDRGNVFWQWg5TkRrQlhGZGVMajBMLWxneHEtVEJFOTJQbUFGWURTdzlROGpwOU1RellLX000allsWXhqRWY2Q2NsRTd3S053WUJ1NzRSZ3JFZGtQX3FLTldsaWZoMw?oc=5) - Times of Islamabad
+- [products] [India clears Tejas Mk1A fighters for induction; Chinese expert flags technology and production challenges - Global Times](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBSR0x6Sk5LVjRCd0NmdzY1MVZhanFXTmxDckl5NXFhcHpuMGdzVXBvYlZUQm1ORjNHalZJYm9nNkp3UWpmTWRJaVdwRjgwTTlEZlJwOXpDcjVZbnh0YXIxRl9B?oc=5) - Global Times
+- [management_regulatory] [PDAS 2026: Chennai to Host Peninsula Defence and Aerospace Summit on November 20 - 21 - LiveChennai](https://news.google.com/rss/articles/CBMiekFVX3lxTE5XR3JBQUIzeWUxaTFyVjVPcXFSWHJnX05MYUpzeUhoaFVvT1g0TXc5Z3M2ZUh1STlqSmxEV2J1OVZOU3FwRDFwYzFjSkpyRXk4Y2RmakdoWGY3cnNLVFJrWTYyX3NOUEtxaVVuS1hWYmRlWGstcEFQZER3?oc=5) - LiveChennai
+- [management_regulatory] [Tejas Mk1A Fighter Jets: IAF clears first 5 aircraft, induction expected by December-end - ET Now](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeTVvVUxQbWRMdExWZE9uZnRqUFIwMnhmcFJPLVVPaDI3MkV3andLRE1fUmpJeHh3TEdYd2FQamZGZUU3alBselF5WmQ0ekxUdXlJSV9UWjNSWDRLQ0hvTWxPMFNmMVdLaFptX0N4ZEJHMXRxUDMyWHN1YjNXb0xxcl9HQ0VNc2tzRWd3bU8tNXdrZUFjS0NUY3NmVk80bWNwOW5BYkQ3enZFLU1wTGxOTkpJMUR5TjgzTmx6RVRpM0J5QUdzVzRGZzJzTnFMaG1T0gHWAUFVX3lxTE1fUDZlQTRrOUhiT05uSkpEeU1KT29wNjVpcFk5blZZa2lkU3dUdk1Najg5X3owTDdHWWxLdDF0SUpGZzlpVmw3V2c3c29MOFJ1aEZrOWYzOUMzbnY3ZzA3aXAtQ1dzVldQeENCX3VGOExPdldfVUxxbU9leElOdlFMaWEySW95dlB1Tm5oRWwxVzR5TDNqZFlxX28zTzZsQ2oxbGh6MmY0d0VGdnZfR3BnckxTOGVuSG5CWGdFVVFrWGNKdG5mN0ZLNDVSX01xQ1NNREhmS0E?oc=5) - ET Now
 
 _Automated research, not financial advice._
