@@ -1,4 +1,4 @@
-# Anthem Biosciences Limited (ANTHEM) - 29 Dec 2026, 16:59 IST
+# Anthem Biosciences Limited (ANTHEM) - 29 Dec 2026, 21:23 IST
 **Why it is on the watchlist:** Score 6.9: 3M +21%, 6M +39%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -9,7 +9,7 @@ Score +6.0 (technical +3, fundamental +3, news +0 x1.5, institutional/market +0)
 **Trend:** price above 200-DMA; 52W range Rs591-1102
 
 ## Institutional & market signals
-_Market:_ Nifty 25275 (3M +9.2%) | India VIX 13.1 | FII net last 5 sessions Rs-12,507 cr, DII Rs12,916 cr | Market caution: BUY bar raised by 1
+_Market:_ Nifty 25275 (3M +9.2%) | India VIX 13.1 | FII net last 5 sessions Rs1,654 cr, DII Rs3,167 cr
 **Relative strength vs Nifty (3M):** +13.0 pts
 **Ownership:** insiders 80.0%, institutions 13.5%
 **Promoter holding:** 71.40% (-3.29 pts since Dec 2025)

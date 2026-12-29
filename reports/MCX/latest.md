@@ -1,15 +1,15 @@
-# Multi Commodity Exchange of India Limited (MCX) - 29 Dec 2026, 16:59 IST
+# Multi Commodity Exchange of India Limited (MCX) - 29 Dec 2026, 21:23 IST
 **Why it is on the watchlist:** Score 6.9: 3M +17%, 6M +39%, fundamentals +3, news +0
 
 ## Signal: **BUY**
-Score +7.0 (technical +3, fundamental +3, news +0 x1.5, institutional/market +1)  Confidence: low (no AI analysis)
+Score +8.5 (technical +3, fundamental +3, news +1 x1.5, institutional/market +1)  Confidence: low (no AI analysis)
 
 **Price:** Rs3869.0  | 1M -5.7% | 3M +16.4% | 1Y +88.1% | 3Y +515.0%
 **Yearly returns:** {'year_-1_to_-0': 88.1, 'year_-2_to_-1': 52.2}  | Max drawdown 3Y -35% | RSI 35
 **Trend:** price above 200-DMA; 52W range Rs2056-4147
 
 ## Institutional & market signals
-_Market:_ Nifty 25275 (3M +9.2%) | India VIX 13.1 | FII net last 5 sessions Rs-12,507 cr, DII Rs12,916 cr | Market caution: BUY bar raised by 1
+_Market:_ Nifty 25275 (3M +9.2%) | India VIX 13.1 | FII net last 5 sessions Rs1,654 cr, DII Rs3,167 cr
 **Relative strength vs Nifty (3M):** +7.1 pts
 **Ownership:** insiders 15.0%, institutions 56.6%
 **Promoter holding:** 0.00% (+0.00 pts since Mar 2018)
@@ -27,7 +27,7 @@ Multi Commodity Exchange of India Limited, a commodity derivatives exchange, pro
 **Valuation:** PE 66.75294 | P/B 19.790586 | ROE 0.44389 | D/E 0.182 | Analyst target 4110.0
 
 ## New headlines this run (2)
-- [products] [MCX shareholders approve ratification of two executive director appointments - scanx.trade](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdlhoUTBnTFJEeS13Z1NZclZ5aG9YWXFzeV95S3NqUnFFcXlPV3JZSy1yNzAxYk9FNmpVQU8xSHlEc2pqQUFYSnJpcG11VXZnWkxZY3owVERjd1JIQU9QYjJfenNoQ25qYllFbVRKVHJBZFBvUGpQTUZlbGFKS1RYNEVXMk5BNVlBNlNGaDJrV3ZRU0ZOMTlZZWdwa1ozTEV2ZkNka3RIY29ZUW1jdElvWW9RSFRxTkpQ?oc=5) - scanx.trade
-- [products] [MCX schedules 24th AGM for September 17, recommends ₹8 dividend - scanx.trade](https://news.google.com/rss/articles/CBMitAFBVV95cUxPTHd0WHhJZmRremxMbkxXQ0ZFMHB5cVVObnJCUW05ZHVLNjBYTks0LVg2cXlCa1ZYaVN5cElFbWVwZWNGcFdNczRMMkdYZ3ZQLUFEMGdmeEw4WGt1R2JOUHREbnBKRlVybUNibmhndmc1cHU4MGR2VGNjeGhxR0N6bFF2dTJ4Rk9jd0t3Qndvb3hJMjdLY3dZODFBVUxNU1NHcjhhei02U3BYb3dDaHN2cjdmTzE?oc=5) - scanx.trade
+- [general] [MCX plans ₹200 crore investment to launch coal and mineral trading platforms - scanx.trade](https://news.google.com/rss/articles/CBMixAFBVV95cUxPM0F0cmVFRFlQdENMQ0JydFhCWExTS1ZicnRYcEYtNU5WUEhfMkZOVGtwSWNnLWNFUW9wQksyNExEMl9mM1ltSTloSlJTRHozWjNOMXZzanpWZ21lZkpvcW5KZ3FKM3lQYjdJVXdGQS1CR3RjT0pmWW5pTzN3YzZRVEZBV2MzT1c2eXVVQWhSY0QzZm0wQVg0WTF1cUdoU2FxZWFGbFBHRFZmSnlqeF9QOEd2eW5LdXhXcC0ya2NRMWh5eDFP?oc=5) - scanx.trade
+- [management_regulatory] [MCX revenue surges 88% to ₹702 crore in Q1FY27 on strong ADT growth - scanx.trade](https://news.google.com/rss/articles/CBMitwFBVV95cUxQN3VBb1VOUmF5VGpxWFhCSkpwWkZDd2o4aVNNQkVsXy16M1RtZHI4dVEtZmhQNHZMWmJWeW52aFhZT2tYbmZ2b0gxaU5UenpjVy1Zd0FHN25jV21jMDNfU3BMOWs1MjBxTnctbGpuMDFsbGNfOVVHcE5SNzd6VzRvMURJVklSbDE3UGc5dm1DZW5YZ1V3eFM1eWgzUTlPaXZPNzdLTVJ0UXBva2Z0ZHRaMDlGSGJPWG8?oc=5) - scanx.trade
 
 _Automated research, not financial advice._
