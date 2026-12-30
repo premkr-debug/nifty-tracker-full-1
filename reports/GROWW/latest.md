@@ -1,16 +1,16 @@
-# Billionbrains Garage Ventures Limited (GROWW) - 30 Dec 2026, 22:43 IST
+# Billionbrains Garage Ventures Limited (GROWW) - 31 Dec 2026, 01:51 IST
 **Why it is on the watchlist:** Score 6.9: 3M +27%, 6M +20%, fundamentals +3, news +0
 
-## Signal: **BUY**
-Score +8.0 (technical +3, fundamental +3, news +0 x1.5, institutional/market +2)  Confidence: low (no AI analysis)
+## Signal: **HOLD**
+Score +1.0 (technical -3, fundamental +3, news +0 x1.5, institutional/market +1)  Confidence: low (no AI analysis)
 
-**Price:** Rs253.88  | 1M +12.5% | 3M +38.4% | 1Y +52.8% | 3Y +84.4%
-**Yearly returns:** {'year_-1_to_-0': 52.8}  | Max drawdown 3Y -24% | RSI 65
-**Trend:** price above 200-DMA; 52W range Rs149-254
+**Price:** Rsnan  | 1M +nan% | 3M +nan% | 1Y +nan% | 3Y +nan%
+**Yearly returns:** {'year_-1_to_-0': nan}  | Max drawdown 3Y -24% | RSI nan
+**Trend:** price below 200-DMA; 52W range Rs149-246
 
 ## Institutional & market signals
-_Market:_ Nifty 25079 (3M +10.1%) | India VIX 13.4 | FII net last 5 sessions Rs3,819 cr, DII Rs2,315 cr
-**Relative strength vs Nifty (3M):** +28.3 pts
+_Market:_ Nifty 25275 (3M +9.2%) | India VIX 13.1 | FII net last 5 sessions Rs3,819 cr, DII Rs2,315 cr
+**Relative strength vs Nifty (3M):** +nan pts
 **Ownership:** insiders 41.1%, institutions 45.6%
 **Latest quarter YoY:** revenue +47%, net profit +54%
 
