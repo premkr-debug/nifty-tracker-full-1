@@ -1,11 +1,11 @@
-# Summary - 30 Dec 2026, 02:24 IST
+# Summary - 30 Dec 2026, 13:57 IST
 
 Ranked best -> weakest:
 
 | symbol     |   price | signal   | action   |   score |   inst |   new |
 |:-----------|--------:|:---------|:---------|--------:|-------:|------:|
-| HAL        |     nan | HOLD     | HOLD     |     2.5 |      1 |     0 |
-| MCX        |     nan | HOLD     | HOLD     |     1.5 |      0 |     0 |
-| KALYANKJIL |     nan | HOLD     | HOLD     |     1   |      1 |     0 |
-| GROWW      |     nan | HOLD     | HOLD     |    -0.5 |      1 |     0 |
-| ANTHEM     |     nan | HOLD     | HOLD     |    -1   |     -1 |     0 |
+| KALYANKJIL |  724.15 | BUY      | BUY      |     9   |      2 |     0 |
+| HAL        | 5419    | BUY      | BUY      |     8.5 |      1 |     2 |
+| MCX        | 3823    | BUY      | BUY      |     8.5 |      1 |     1 |
+| GROWW      |  242.46 | BUY      | BUY      |     8   |      2 |     0 |
+| ANTHEM     | 1079    | BUY      | BUY      |     5   |      0 |     1 |

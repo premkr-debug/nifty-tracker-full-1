@@ -1,16 +1,16 @@
-# Kalyan Jewellers India Limited (KALYANKJIL) - 30 Dec 2026, 02:24 IST
+# Kalyan Jewellers India Limited (KALYANKJIL) - 30 Dec 2026, 13:57 IST
 **Why it is on the watchlist:** Score 8.0: 3M +23%, 6M +91%, fundamentals +4, news +0
 
-## Signal: **HOLD**
-Score +1.0 (technical -3, fundamental +3, news +0 x1.5, institutional/market +1)  Confidence: low (no AI analysis)
+## Signal: **BUY**
+Score +9.0 (technical +3, fundamental +4, news +0 x1.5, institutional/market +2)  Confidence: low (no AI analysis)
 
-**Price:** Rsnan  | 1M +nan% | 3M +nan% | 1Y +nan% | 3Y +nan%
-**Yearly returns:** {'year_-1_to_-0': nan, 'year_-2_to_-1': -38.1}  | Max drawdown 3Y -58% | RSI nan
-**Trend:** price below 200-DMA; 52W range Rs329-726
+**Price:** Rs724.15  | 1M +2.9% | 3M +28.4% | 1Y +49.8% | 3Y +101.5%
+**Yearly returns:** {'year_-1_to_-0': 49.8, 'year_-2_to_-1': -35.7}  | Max drawdown 3Y -58% | RSI 55
+**Trend:** price above 200-DMA; 52W range Rs329-726
 
 ## Institutional & market signals
-_Market:_ Nifty 25391 (3M +10.1%) | India VIX 12.9 | FII net last 5 sessions Rs1,654 cr, DII Rs3,167 cr
-**Relative strength vs Nifty (3M):** +nan pts
+_Market:_ Nifty 25067 (3M +10.0%) | India VIX 13.6 | FII net last 5 sessions Rs1,654 cr, DII Rs3,167 cr
+**Relative strength vs Nifty (3M):** +18.4 pts
 **Ownership:** insiders 62.9%, institutions 22.0%
 **Promoter holding:** 62.85% (+0.09 pts since Dec 2025)
 - Filing (22-Dec-2026 15:09:09): Trading Window - Kalyan Jewellers India Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 201
@@ -24,7 +24,7 @@ _Market:_ Nifty 25391 (3M +10.1%) | India VIX 12.9 | FII net last 5 sessions Rs1
 Kalyan Jewellers India Limited, together with its subsidiaries, engages in the manufacture and retail of various gold and precious stone studded jewelry products in India, the Middle East, the United states of America, and United Kingdom, and internationally. It offers gold, diamond, silver, platinum, gemstone, and white and rose gold jewelry, including wedding, staple regional, aspirational, studded, and other jewelries. The company also provides chains, necklaces, bangles, bracelets, nose studs, choker, jewelry, and moti sets, daily wear, vaddanam, rings, earrings, pendants, anklets, pearls, studs, jhumka, lockets, harams, kadas, payals, and second studs. It offers its products under MUDHRA, NIMAH, ANOKHI, RANG, TEJASVI, ZIAH, LAYA, GLO, CANDERE, VEDHA, APOORVA, HERA, and MUHURAT brand names. Further, it sells its products through an online platform, candere.com. Kalyan Jewellers India Limited was founded in 1993 and is headquartered in Thrissur, India.
 
 **Management:** Mr. Sanjay  Raghuraman - Chief Executive Officer; Mr. Seetharama Iyer Thrikur Kalyanaraman - Founder, MD & Executive Director; Mr. V.  Swaminathan - Chief Financial Officer; Mr. Jishnu  Retnavilasam Gopinathan Nair - Company Secretary & Compliance Officer; Mr. Ramesh Trikkur Kalyanaraman - Whole-Time Director; Mr. Seetharam Trikkur Kalyanaraman - Whole-Time Director
-**Valuation:** PE 46.86895 | P/B 11.282752 | ROE 0.26738 | D/E 92.305 | Analyst target 827.7
+**Valuation:** PE 46.74952 | P/B 11.254002 | ROE 0.26738 | D/E 92.305 | Analyst target 827.7
 
 ## New headlines this run (0)
 
