@@ -1,4 +1,4 @@
-# Billionbrains Garage Ventures Limited (GROWW) - 31 Dec 2026, 16:56 IST
+# Billionbrains Garage Ventures Limited (GROWW) - 31 Dec 2026, 21:00 IST
 **Why it is on the watchlist:** Score 6.9: 3M +27%, 6M +20%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -9,7 +9,7 @@ Score +8.0 (technical +3, fundamental +3, news +0 x1.5, institutional/market +2)
 **Trend:** price above 200-DMA; 52W range Rs149-254
 
 ## Institutional & market signals
-_Market:_ Nifty 25310 (3M +11.4%) | India VIX 13.4 | FII net last 5 sessions Rs3,819 cr, DII Rs2,315 cr
+_Market:_ Nifty 25310 (3M +11.4%) | India VIX 13.4 | FII net last 5 sessions Rs5,297 cr, DII Rs3,437 cr
 **Relative strength vs Nifty (3M):** +24.3 pts
 **Ownership:** insiders 41.1%, institutions 45.6%
 **Latest quarter YoY:** revenue +47%, net profit +54%
@@ -20,7 +20,6 @@ Billionbrains Garage Ventures Limited develops a direct-to-customer digital inve
 **Management:** Mr. Lalit  Keshre - CEO & Whole Time Director; Mr. Ishan  Bansal - CFO & Whole-Time Director; Mr. Harsh  Jain - COO & Whole-Time Director; Mr. Neeraj  Singh - CTO & Whole-Time Director; Kunalraj Singh Chhabra - Head of Investor Relations; Mr. Ashutosh Ashok Naik - Chief Compliance Officer
 **Valuation:** PE 58.177567 | P/B 13.349774 | ROE 0.28331 | D/E 0.661 | Analyst target 241.66667
 
-## New headlines this run (1)
-- [general] [Groww Shares Slip a Day After Hitting Record High - Equitypandit](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdUp6YlA2UzNhVWVoaDFDSEZYWGtEbmpvYkxYN1NiT0pFTGwtSFF2SUNkTmwwZmtZLUpOUTNvX1ZrOWZ3d0NEOGVEc2E2TkN5Q3c3akQ2UjVqbjNYQ3pLVXpvdFVIU0RYU0ZOSmtDWVBLUXlSSDhWaTZtVWJMQTU4bl84YUVIM0JNb1VYcHRiaGlJZw?oc=5) - Equitypandit
+## New headlines this run (0)
 
 _Automated research, not financial advice._

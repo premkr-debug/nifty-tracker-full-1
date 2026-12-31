@@ -1,4 +1,4 @@
-# Multi Commodity Exchange of India Limited (MCX) - 31 Dec 2026, 16:56 IST
+# Multi Commodity Exchange of India Limited (MCX) - 31 Dec 2026, 21:00 IST
 **Why it is on the watchlist:** Score 6.9: 3M +17%, 6M +39%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -9,7 +9,7 @@ Score +7.0 (technical +3, fundamental +3, news +0 x1.5, institutional/market +1)
 **Trend:** price above 200-DMA; 52W range Rs2160-4147
 
 ## Institutional & market signals
-_Market:_ Nifty 25310 (3M +11.4%) | India VIX 13.4 | FII net last 5 sessions Rs3,819 cr, DII Rs2,315 cr
+_Market:_ Nifty 25310 (3M +11.4%) | India VIX 13.4 | FII net last 5 sessions Rs5,297 cr, DII Rs3,437 cr
 **Relative strength vs Nifty (3M):** +9.5 pts
 **Ownership:** insiders 15.0%, institutions 56.9%
 **Promoter holding:** 0.00% (+0.00 pts since Mar 2018)
@@ -26,6 +26,7 @@ Multi Commodity Exchange of India Limited, a commodity derivatives exchange, pro
 **Management:** Ms. Praveena  Rai - MD, CEO & Director; Mr. Chandresh  Shah - Chief Financial Officer; Mr. Sunil Gianchand Batra - Chief Technology Officer; Mr. Manoj  Jain - Executive Director of Regulatory, Compliance, Risk Management & Investor Grievances & Director; Ms. Kavita  Shrivastav - Chief Human Resources Officer; Mr. Dalvani Ganapathi Praveen - Chief Risk Officer
 **Valuation:** PE 67.422806 | P/B 19.992634 | ROE 0.44389 | D/E 0.182 | Analyst target 4110.0
 
-## New headlines this run (0)
+## New headlines this run (1)
+- [products] [MCX subsidiary pays ₹1 crore disincentive for Oct 2026 technical glitches - scanx.trade](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM013cjloZzJLeXFNcElUcExrYU43bkFoZzR0WnRzUGs2SDVQXzNkSGstYS0xUnZGYkVEUFR3MTRUeWtlUmVmWktNb1FiV0VIcHdQRFNqU0FSZDVJYm5YOTNDVTJ1NFBCZHIwdEFvYXc5VWloei14SnFnRlFsNUxiZ2xfbkw0eG9LU3NtT1dGQWIwQ0FTckVEazFZT3p1eTA1QmhtNVRHWXJHQm5McHhzc1ktcWgyUFY1YWJIR3VNbHVmTlU?oc=5) - scanx.trade
 
 _Automated research, not financial advice._

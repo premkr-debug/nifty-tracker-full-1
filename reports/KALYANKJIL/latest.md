@@ -1,4 +1,4 @@
-# Kalyan Jewellers India Limited (KALYANKJIL) - 31 Dec 2026, 16:56 IST
+# Kalyan Jewellers India Limited (KALYANKJIL) - 31 Dec 2026, 21:00 IST
 **Why it is on the watchlist:** Score 8.0: 3M +23%, 6M +91%, fundamentals +4, news +0
 
 ## Signal: **BUY**
@@ -9,7 +9,7 @@ Score +9.0 (technical +3, fundamental +4, news +0 x1.5, institutional/market +2)
 **Trend:** price above 200-DMA; 52W range Rs329-726
 
 ## Institutional & market signals
-_Market:_ Nifty 25310 (3M +11.4%) | India VIX 13.4 | FII net last 5 sessions Rs3,819 cr, DII Rs2,315 cr
+_Market:_ Nifty 25310 (3M +11.4%) | India VIX 13.4 | FII net last 5 sessions Rs5,297 cr, DII Rs3,437 cr
 **Relative strength vs Nifty (3M):** +10.7 pts
 **Ownership:** insiders 62.9%, institutions 22.1%
 **Promoter holding:** 62.85% (+0.09 pts since Dec 2025)
