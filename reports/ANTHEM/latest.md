@@ -1,16 +1,16 @@
-# Anthem Biosciences Limited (ANTHEM) - 31 Dec 2026, 22:56 IST
+# Anthem Biosciences Limited (ANTHEM) - 01 Jan 2027, 02:08 IST
 **Why it is on the watchlist:** Score 6.9: 3M +21%, 6M +39%, fundamentals +3, news +0
 
-## Signal: **BUY**
-Score +6.0 (technical +3, fundamental +3, news +0 x1.5, institutional/market +0)  Confidence: low (no AI analysis)
+## Signal: **HOLD**
+Score -1.0 (technical -3, fundamental +3, news +0 x1.5, institutional/market -1)  Confidence: low (no AI analysis)
 
-**Price:** Rs1063.5  | 1M +4.7% | 3M +22.3% | 1Y +59.2% | 3Y +45.6%
-**Yearly returns:** {'year_-1_to_-0': 59.2}  | Max drawdown 3Y -31% | RSI 62
-**Trend:** price above 200-DMA; 52W range Rs591-1102
+**Price:** Rsnan  | 1M +nan% | 3M +nan% | 1Y +nan% | 3Y +nan%
+**Yearly returns:** {'year_-1_to_-0': nan}  | Max drawdown 3Y -31% | RSI nan
+**Trend:** price below 200-DMA; 52W range Rs591-1102
 
 ## Institutional & market signals
-_Market:_ Nifty 25310 (3M +11.4%) | India VIX 13.4 | FII net last 5 sessions Rs5,297 cr, DII Rs3,437 cr
-**Relative strength vs Nifty (3M):** +10.9 pts
+_Market:_ Nifty 25079 (3M +10.1%) | India VIX 13.4 | FII net last 5 sessions Rs5,297 cr, DII Rs3,437 cr
+**Relative strength vs Nifty (3M):** +nan pts
 **Ownership:** insiders 80.0%, institutions 13.6%
 **Promoter holding:** 71.40% (-3.29 pts since Dec 2025)
 - Filing (28-Dec-2026 19:32:37): Trading Window - Anthem Biosciences Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015

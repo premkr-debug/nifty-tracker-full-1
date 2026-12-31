@@ -1,16 +1,16 @@
-# Billionbrains Garage Ventures Limited (GROWW) - 31 Dec 2026, 22:56 IST
+# Billionbrains Garage Ventures Limited (GROWW) - 01 Jan 2027, 02:08 IST
 **Why it is on the watchlist:** Score 6.9: 3M +27%, 6M +20%, fundamentals +3, news +0
 
-## Signal: **BUY**
-Score +8.0 (technical +3, fundamental +3, news +0 x1.5, institutional/market +2)  Confidence: low (no AI analysis)
+## Signal: **HOLD**
+Score +1.0 (technical -3, fundamental +3, news +0 x1.5, institutional/market +1)  Confidence: low (no AI analysis)
 
-**Price:** Rs249.0  | 1M +10.1% | 3M +35.7% | 1Y +54.8% | 3Y +80.8%
-**Yearly returns:** {'year_-1_to_-0': 54.8}  | Max drawdown 3Y -24% | RSI 63
-**Trend:** price above 200-DMA; 52W range Rs149-254
+**Price:** Rsnan  | 1M +nan% | 3M +nan% | 1Y +nan% | 3Y +nan%
+**Yearly returns:** {'year_-1_to_-0': nan}  | Max drawdown 3Y -24% | RSI nan
+**Trend:** price below 200-DMA; 52W range Rs149-254
 
 ## Institutional & market signals
-_Market:_ Nifty 25310 (3M +11.4%) | India VIX 13.4 | FII net last 5 sessions Rs5,297 cr, DII Rs3,437 cr
-**Relative strength vs Nifty (3M):** +24.3 pts
+_Market:_ Nifty 25079 (3M +10.1%) | India VIX 13.4 | FII net last 5 sessions Rs5,297 cr, DII Rs3,437 cr
+**Relative strength vs Nifty (3M):** +nan pts
 **Ownership:** insiders 41.1%, institutions 45.6%
 **Latest quarter YoY:** revenue +47%, net profit +54%
 
@@ -20,6 +20,8 @@ Billionbrains Garage Ventures Limited develops a direct-to-customer digital inve
 **Management:** Mr. Lalit  Keshre - CEO & Whole Time Director; Mr. Ishan  Bansal - CFO & Whole-Time Director; Mr. Harsh  Jain - COO & Whole-Time Director; Mr. Neeraj  Singh - CTO & Whole-Time Director; Kunalraj Singh Chhabra - Head of Investor Relations; Mr. Ashutosh Ashok Naik - Chief Compliance Officer
 **Valuation:** PE 58.177567 | P/B 13.349774 | ROE 0.28331 | D/E 0.661 | Analyst target 241.66667
 
-## New headlines this run (0)
+## New headlines this run (2)
+- [general] [Billionbrains Garage Ventures Limited Archives - Equitypandit](https://news.google.com/rss/articles/CBMie0FVX3lxTE9HajV3d0VnVGhva2d6VnNPMldwcmZ4dllRaWVoU0JEaE81dXlNX2dvelpjcThtWDMwRy1yZS1nRWgwa2ZHRG9YZlpjY0E4SFhsUkRQZndyamdiaDRMaVJTSzI0bnFpNGx4eG9UNTFCZEJpN3pDeThLWi1YQQ?oc=5) - Equitypandit
+- [products] [Top 10 Best Wealthtech Companies In India In 2027 - Inventiva](https://news.google.com/rss/articles/CBMijgFBVV95cUxPa1pzQTU3NVVVYXJlMC01a0pJSmFtUGVhQUs1SHBQTjVTVjltR01icGxFYWxRUDZISXItTVA1cFlROWp0M2ZxSG1JdEhiZUJGUHN2T1FZQmFaWXBLTXFQVmxPbDF4RUJCTG52UWM0OEoybzBDZkE0OTNpdnZvUzZVNWFBNlliZ1ZabkpFQkxR?oc=5) - Inventiva
 
 _Automated research, not financial advice._
