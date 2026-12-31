@@ -1,16 +1,16 @@
-# Anthem Biosciences Limited (ANTHEM) - 31 Dec 2026, 01:51 IST
+# Anthem Biosciences Limited (ANTHEM) - 31 Dec 2026, 14:00 IST
 **Why it is on the watchlist:** Score 6.9: 3M +21%, 6M +39%, fundamentals +3, news +0
 
-## Signal: **HOLD**
-Score -1.0 (technical -3, fundamental +3, news +0 x1.5, institutional/market -1)  Confidence: low (no AI analysis)
+## Signal: **BUY**
+Score +6.0 (technical +3, fundamental +3, news +0 x1.5, institutional/market +0)  Confidence: low (no AI analysis)
 
-**Price:** Rsnan  | 1M +nan% | 3M +nan% | 1Y +nan% | 3Y +nan%
-**Yearly returns:** {'year_-1_to_-0': nan}  | Max drawdown 3Y -31% | RSI nan
-**Trend:** price below 200-DMA; 52W range Rs591-1102
+**Price:** Rs1059.4  | 1M +2.2% | 3M +24.5% | 1Y +55.9% | 3Y +45.0%
+**Yearly returns:** {'year_-1_to_-0': 55.9}  | Max drawdown 3Y -31% | RSI 55
+**Trend:** price above 200-DMA; 52W range Rs591-1102
 
 ## Institutional & market signals
-_Market:_ Nifty 25275 (3M +9.2%) | India VIX 13.1 | FII net last 5 sessions Rs3,819 cr, DII Rs2,315 cr
-**Relative strength vs Nifty (3M):** +nan pts
+_Market:_ Nifty 25159 (3M +10.8%) | India VIX 13.5 | FII net last 5 sessions Rs3,819 cr, DII Rs2,315 cr
+**Relative strength vs Nifty (3M):** +13.7 pts
 **Ownership:** insiders 80.0%, institutions 13.6%
 **Promoter holding:** 71.40% (-3.29 pts since Dec 2025)
 - Filing (28-Dec-2026 19:32:37): Trading Window - Anthem Biosciences Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015
@@ -24,7 +24,7 @@ _Market:_ Nifty 25275 (3M +9.2%) | India VIX 13.1 | FII net last 5 sessions Rs3,
 Anthem Biosciences Limited operates as a contract research, development, and manufacturing organization in India, rest of Asia, North America, Europe, and internationally. It operates in two segments: Contract Manufacturing, Development & Discovery Services; and Speciality Ingredients. The company offers contract research development and manufacturing services, such as end-to-end services across the new chemical entity and new biological entity lifecycles, as well as engages in contract research, development, and manufacturing of development batches of molecules used for clinical trials up to commercial manufacturing for small molecules and biologics. It also manufactures and sells specialized fermentation-based active pharmaceutical ingredients, including probiotics, enzymes, peptides, nutritional actives, vitamin analogues, and biosimilars. The company was incorporated in 2006 and is based in Bengaluru, India.
 
 **Management:** Mr. Ajay  Bhardwaj B.Tech., M.S - Founder, Chairman, MD & CEO; Mr. Ishaan  Bhardwaj - President; Mr. K. Ravindra Chandrappa - Co-Founder, COO, Whole-Time Director & Executive Director; Mr. Mohammed Gawir Baig - Chief Financial Officer; Dr. Ganesh  Sambasivam - Chief Scientific Officer, Whole-time Director & Executive Director; Ms. Divya  Prasad - Company Secretary & Compliance Officer
-**Valuation:** PE 99.36229 | P/B 18.477589 | ROE 0.20352 | D/E 1.255 | Analyst target 1015.125
+**Valuation:** PE 97.91128 | P/B 18.207756 | ROE 0.20352 | D/E 1.255 | Analyst target 1015.125
 
 ## New headlines this run (0)
 
