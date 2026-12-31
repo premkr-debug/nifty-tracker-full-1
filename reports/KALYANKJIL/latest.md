@@ -1,16 +1,16 @@
-# Kalyan Jewellers India Limited (KALYANKJIL) - 31 Dec 2026, 14:00 IST
+# Kalyan Jewellers India Limited (KALYANKJIL) - 31 Dec 2026, 16:56 IST
 **Why it is on the watchlist:** Score 8.0: 3M +23%, 6M +91%, fundamentals +4, news +0
 
 ## Signal: **BUY**
 Score +9.0 (technical +3, fundamental +4, news +0 x1.5, institutional/market +2)  Confidence: low (no AI analysis)
 
-**Price:** Rs689.95  | 1M -3.0% | 3M +21.3% | 1Y +41.9% | 3Y +92.0%
-**Yearly returns:** {'year_-1_to_-0': 41.9, 'year_-2_to_-1': -35.5}  | Max drawdown 3Y -58% | RSI 45
+**Price:** Rs694.75  | 1M -2.3% | 3M +22.1% | 1Y +42.8% | 3Y +93.3%
+**Yearly returns:** {'year_-1_to_-0': 42.8, 'year_-2_to_-1': -35.5}  | Max drawdown 3Y -58% | RSI 46
 **Trend:** price above 200-DMA; 52W range Rs329-726
 
 ## Institutional & market signals
-_Market:_ Nifty 25159 (3M +10.8%) | India VIX 13.5 | FII net last 5 sessions Rs3,819 cr, DII Rs2,315 cr
-**Relative strength vs Nifty (3M):** +10.5 pts
+_Market:_ Nifty 25310 (3M +11.4%) | India VIX 13.4 | FII net last 5 sessions Rs3,819 cr, DII Rs2,315 cr
+**Relative strength vs Nifty (3M):** +10.7 pts
 **Ownership:** insiders 62.9%, institutions 22.1%
 **Promoter holding:** 62.85% (+0.09 pts since Dec 2025)
 - Filing (22-Dec-2026 15:09:09): Trading Window - Kalyan Jewellers India Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 201
@@ -24,9 +24,8 @@ _Market:_ Nifty 25159 (3M +10.8%) | India VIX 13.5 | FII net last 5 sessions Rs3
 Kalyan Jewellers India Limited, together with its subsidiaries, engages in the manufacture and retail of various gold and precious stone studded jewelry products in India, the Middle East, the United states of America, and United Kingdom, and internationally. It offers gold, diamond, silver, platinum, gemstone, and white and rose gold jewelry, including wedding, staple regional, aspirational, studded, and other jewelries. The company also provides chains, necklaces, bangles, bracelets, nose studs, choker, jewelry, and moti sets, daily wear, vaddanam, rings, earrings, pendants, anklets, pearls, studs, jhumka, lockets, harams, kadas, payals, and second studs. It offers its products under MUDHRA, NIMAH, ANOKHI, RANG, TEJASVI, ZIAH, LAYA, GLO, CANDERE, VEDHA, APOORVA, HERA, and MUHURAT brand names. Further, it sells its products through an online platform, candere.com. Kalyan Jewellers India Limited was founded in 1993 and is headquartered in Thrissur, India.
 
 **Management:** Mr. Sanjay  Raghuraman - Chief Executive Officer; Mr. Seetharama Iyer Thrikur Kalyanaraman - Founder, MD & Executive Director; Mr. V.  Swaminathan - Chief Financial Officer; Mr. Jishnu  Retnavilasam Gopinathan Nair - Company Secretary & Compliance Officer; Mr. Ramesh Trikkur Kalyanaraman - Whole-Time Director; Mr. Seetharam Trikkur Kalyanaraman - Whole-Time Director
-**Valuation:** PE 44.54164 | P/B 10.7225 | ROE 0.26738 | D/E 92.305 | Analyst target 827.7
+**Valuation:** PE 44.851517 | P/B 10.797097 | ROE 0.26738 | D/E 92.305 | Analyst target 827.7
 
-## New headlines this run (1)
-- [general] [Why are Kalyan Jewellers shares falling over 7% today? Explained - Business Upturn](https://news.google.com/rss/articles/CBMisAFBVV95cUxNaWV1ay1uUjVmSWRidl95bGJNUktlNWpmcU5SZTAtZUhBZVplQnNha3pmS0dNVG9jbzEzTHF6cDgzd2xIVmxha1BjUzh5czZQRmJ0OE1RLXQzZTdzZmFIY3RTLXdBb0dtU0lvZy1YYmJOc2VpZlE1V1E4Z2xZU3JaUGprN2ZoUWczdjNyRnZGRHo2NTBZbVVoa3lLd3d2SkJOLVZDSWR6NGlJSG1reEFYSA?oc=5) - Business Upturn
+## New headlines this run (0)
 
 _Automated research, not financial advice._
