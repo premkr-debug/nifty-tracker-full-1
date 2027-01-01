@@ -1,4 +1,4 @@
-# Multi Commodity Exchange of India Limited (MCX) - 01 Jan 2027, 17:10 IST
+# Multi Commodity Exchange of India Limited (MCX) - 01 Jan 2027, 21:25 IST
 **Why it is on the watchlist:** Score 6.9: 3M +17%, 6M +39%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -9,7 +9,7 @@ Score +7.0 (technical +3, fundamental +3, news +0 x1.5, institutional/market +1)
 **Trend:** price above 200-DMA; 52W range Rs2160-4147
 
 ## Institutional & market signals
-_Market:_ Nifty 25276 (3M +11.7%) | India VIX 13.4 | FII net last 5 sessions Rs5,297 cr, DII Rs3,437 cr
+_Market:_ Nifty 25276 (3M +11.7%) | India VIX 13.4 | FII net last 5 sessions Rs6,469 cr, DII Rs10 cr
 **Relative strength vs Nifty (3M):** +10.2 pts
 **Ownership:** insiders 15.0%, institutions 56.9%
 **Promoter holding:** 0.00% (+0.00 pts since Mar 2018)
