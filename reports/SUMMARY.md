@@ -1,11 +1,11 @@
-# Summary - 01 Jan 2027, 23:09 IST
+# Summary - 02 Jan 2027, 02:27 IST
 
 Ranked best -> weakest:
 
-| symbol     |   price | signal   | action   |   score |   inst |   new |
-|:-----------|--------:|:---------|:---------|--------:|-------:|------:|
-| KALYANKJIL |  695    | BUY      | BUY      |       9 |      2 |     0 |
-| GROWW      |  248.95 | BUY      | BUY      |       8 |      2 |     0 |
-| HAL        | 5380.5  | BUY      | BUY      |       7 |      1 |     1 |
-| MCX        | 4023    | BUY      | BUY      |       7 |      1 |     0 |
-| ANTHEM     | 1041.1  | BUY      | BUY      |       6 |      0 |     0 |
+| symbol   |   price | signal   | action   |   score |   inst |   new |
+|:---------|--------:|:---------|:---------|--------:|-------:|------:|
+| LTTS     |     nan | HOLD     | HOLD     |     1.5 |      0 |    10 |
+| GROWW    |     nan | HOLD     | HOLD     |     1   |      1 |     0 |
+| INDHOTEL |     nan | HOLD     | HOLD     |     0   |      0 |    17 |
+| TECHM    |     nan | HOLD     | HOLD     |     0   |      0 |    12 |
+| ANTHEM   |     nan | HOLD     | HOLD     |     0   |      0 |     0 |
