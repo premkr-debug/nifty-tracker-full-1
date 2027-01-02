@@ -1,4 +1,4 @@
-# Tech Mahindra Limited (TECHM) - 02 Jan 2027, 21:59 IST
+# Tech Mahindra Limited (TECHM) - 03 Jan 2027, 00:30 IST
 **Why it is on the watchlist:** Score 6.9: 3M +23%, 6M +39%, fundamentals +3, news +0
 
 ## Signal: **BUY**

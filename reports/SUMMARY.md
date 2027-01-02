@@ -1,4 +1,4 @@
-# Summary - 02 Jan 2027, 21:59 IST
+# Summary - 03 Jan 2027, 00:30 IST
 
 Ranked best -> weakest:
 
@@ -6,6 +6,6 @@ Ranked best -> weakest:
 |:---------|--------:|:---------|:---------|--------:|-------:|------:|
 | GROWW    |  248.95 | BUY      | BUY      |     8   |      2 |     0 |
 | LTTS     | 4415.8  | BUY      | BUY      |     7.5 |      1 |     0 |
-| INDHOTEL |  911    | BUY      | BUY      |     7   |      1 |     3 |
+| INDHOTEL |  911    | BUY      | BUY      |     7   |      1 |     0 |
 | TECHM    |  914.5  | BUY      | BUY      |     7   |      1 |     0 |
 | ANTHEM   | 1041.1  | BUY      | BUY      |     7   |      1 |     0 |

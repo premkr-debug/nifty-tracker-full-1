@@ -1,4 +1,4 @@
-# Anthem Biosciences Limited (ANTHEM) - 02 Jan 2027, 21:59 IST
+# Anthem Biosciences Limited (ANTHEM) - 03 Jan 2027, 00:30 IST
 **Why it is on the watchlist:** Score 6.8: 3M +22%, 6M +39%, fundamentals +3, news +0
 
 ## Signal: **BUY**
