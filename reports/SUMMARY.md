@@ -1,11 +1,11 @@
-# Summary - 02 Jan 2027, 13:49 IST
+# Summary - 02 Jan 2027, 16:13 IST
 
 Ranked best -> weakest:
 
 | symbol   |   price | signal   | action   |   score |   inst |   new |
 |:---------|--------:|:---------|:---------|--------:|-------:|------:|
-| LTTS     |     nan | HOLD     | HOLD     |     1.5 |      0 |     2 |
-| GROWW    |     nan | HOLD     | HOLD     |     1   |      1 |     0 |
-| INDHOTEL |     nan | HOLD     | HOLD     |     0   |      0 |     1 |
-| TECHM    |     nan | HOLD     | HOLD     |     0   |      0 |     0 |
-| ANTHEM   |     nan | HOLD     | HOLD     |     0   |      0 |     1 |
+| GROWW    |  248.95 | BUY      | BUY      |     8   |      2 |     0 |
+| LTTS     | 4415.8  | BUY      | BUY      |     7.5 |      1 |     1 |
+| INDHOTEL |  911    | BUY      | BUY      |     7   |      1 |     1 |
+| TECHM    |  914.5  | BUY      | BUY      |     7   |      1 |     1 |
+| ANTHEM   | 1041.1  | BUY      | BUY      |     7   |      1 |     0 |

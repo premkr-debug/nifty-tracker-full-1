@@ -1,16 +1,16 @@
-# The Indian Hotels Company Limited (INDHOTEL) - 02 Jan 2027, 13:49 IST
+# The Indian Hotels Company Limited (INDHOTEL) - 02 Jan 2027, 16:13 IST
 **Why it is on the watchlist:** Score 6.9: 3M +30%, 6M +29%, fundamentals +3, news +0
 
-## Signal: **HOLD**
-Score +0.0 (technical -3, fundamental +3, news +0 x1.5, institutional/market +0)  Confidence: low (no AI analysis)
+## Signal: **BUY**
+Score +7.0 (technical +3, fundamental +3, news +0 x1.5, institutional/market +1)  Confidence: low (no AI analysis)
 
-**Price:** Rsnan  | 1M +nan% | 3M +nan% | 1Y +nan% | 3Y +nan%
-**Yearly returns:** {'year_-1_to_-0': nan, 'year_-2_to_-1': -15.9}  | Max drawdown 3Y -36% | RSI nan
-**Trend:** price below 200-DMA; 52W range Rs568-925
+**Price:** Rs911.0  | 1M +1.0% | 3M +25.0% | 1Y +23.6% | 3Y +110.1%
+**Yearly returns:** {'year_-1_to_-0': 23.6, 'year_-2_to_-1': -15.9}  | Max drawdown 3Y -36% | RSI 47
+**Trend:** price above 200-DMA; 52W range Rs568-925
 
 ## Institutional & market signals
 _Market:_ Nifty 25276 (3M +11.7%) | India VIX 13.4 | FII net last 5 sessions Rs6,469 cr, DII Rs10 cr
-**Relative strength vs Nifty (3M):** +nan pts
+**Relative strength vs Nifty (3M):** +13.3 pts
 **Ownership:** insiders 39.4%, institutions 35.6%
 **Promoter holding:** 38.12% (+0.00 pts since Dec 2025)
 - Filing (21-Dec-2026 12:03:33): Trading Window - The Indian Hotels Company Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 
@@ -28,6 +28,6 @@ The Indian Hotels Company Limited, together with its subsidiaries, owns, operate
 **Valuation:** PE 58.660656 | P/B 9.506715 | ROE 0.16541 | D/E 22.018 | Analyst target 905.5714
 
 ## New headlines this run (1)
-- [products] [IHCL Signs 115-Key Gateway Vellore in Tamil Nadu - Hotel Online](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdkZGNFV2RXBlSkItNWoxQldiSTZ6STRPdUkxNjJJcG8wXy1VbmN4SUU2QlFIWlN2SHlXdmZKempmTDBMZWpVUko0WUlnMkd1UTlaT2c2NEdIWTZzaGZXNEFjNDJud2lfUk5BdWptTkYzc0V6cTVsU2s4QzNBc3QwbTZzcDRMY0x5cVE?oc=5) - Hotel Online
+- [general] [IHCL Opens Tree of Life Shambala in Yercaud, Tamil Nadu - https://safariindia.com/](https://news.google.com/rss/articles/CBMia0FVX3lxTE5rVVNSRVhhT3hMOHRmUk1nMW5WVFkxZnZuZUEycjY2TGRHVEI4OW8zVVJNTjFGeEFuVlRWYUNwRFpMd1NpdnlvNWU4YVFuanZVbkFaYUFPQXZoal92RGdiYzBLS3ZfVFJqbGtZ?oc=5) - https://safariindia.com/
 
 _Automated research, not financial advice._

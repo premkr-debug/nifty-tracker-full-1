@@ -1,16 +1,16 @@
-# Anthem Biosciences Limited (ANTHEM) - 02 Jan 2027, 13:49 IST
+# Anthem Biosciences Limited (ANTHEM) - 02 Jan 2027, 16:13 IST
 **Why it is on the watchlist:** Score 6.8: 3M +22%, 6M +39%, fundamentals +3, news +0
 
-## Signal: **HOLD**
-Score +0.0 (technical -3, fundamental +3, news +0 x1.5, institutional/market +0)  Confidence: low (no AI analysis)
+## Signal: **BUY**
+Score +7.0 (technical +3, fundamental +3, news +0 x1.5, institutional/market +1)  Confidence: low (no AI analysis)
 
-**Price:** Rsnan  | 1M +nan% | 3M +nan% | 1Y +nan% | 3Y +nan%
-**Yearly returns:** {'year_-1_to_-0': nan}  | Max drawdown 3Y -31% | RSI nan
-**Trend:** price below 200-DMA; 52W range Rs591-1102
+**Price:** Rs1041.1  | 1M +2.0% | 3M +21.3% | 1Y +56.3% | 3Y +42.5%
+**Yearly returns:** {'year_-1_to_-0': 56.3}  | Max drawdown 3Y -31% | RSI 55
+**Trend:** price above 200-DMA; 52W range Rs591-1102
 
 ## Institutional & market signals
 _Market:_ Nifty 25276 (3M +11.7%) | India VIX 13.4 | FII net last 5 sessions Rs6,469 cr, DII Rs10 cr
-**Relative strength vs Nifty (3M):** +nan pts
+**Relative strength vs Nifty (3M):** +9.5 pts
 **Ownership:** insiders 80.0%, institutions 12.1%
 **Latest quarter YoY:** revenue +8%, net profit +22%
 
@@ -20,7 +20,6 @@ Anthem Biosciences Limited operates as a contract research, development, and man
 **Management:** Mr. Ajay  Bhardwaj B.Tech., M.S - Founder, Chairman, MD & CEO; Mr. Ishaan  Bhardwaj - President; Mr. K. Ravindra Chandrappa - Co-Founder, COO, Whole-Time Director & Executive Director; Mr. Mohammed Gawir Baig - Chief Financial Officer; Dr. Ganesh  Sambasivam - Chief Scientific Officer, Whole-time Director & Executive Director; Ms. Divya  Prasad - Company Secretary & Compliance Officer
 **Valuation:** PE 94.21719 | P/B 17.893236 | ROE 0.20352 | D/E 1.255 | Analyst target 1015.125
 
-## New headlines this run (1)
-- [results] [Laurus Labs (NSEI:LAURUSLABS) Stock Forecast & Analyst Predictions - Simply Wall St](https://news.google.com/rss/articles/CBMinAFBVV95cUxQc1BfME10RGxDZjFaWkZoT1dfVE9nSWVyY2V2TTliUUpXT3ZGb1JhdzFqZ25hbkhIMXVOeUFZZDR0SnRSOGtXMy1iQkZEbEJMOW04ODJHNElmVl93UmFZRmgzamZkYjNMRnpwS2c5NDZrWHNHRGpycnh3WjUyRk1Xb1NhRkxscTRIY2M3TXZnZy1rMVBrZVg0MFBNTno?oc=5) - Simply Wall St
+## New headlines this run (0)
 
 _Automated research, not financial advice._

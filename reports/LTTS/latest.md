@@ -1,16 +1,16 @@
-# L&T Technology Services Limited (LTTS) - 02 Jan 2027, 13:49 IST
+# L&T Technology Services Limited (LTTS) - 02 Jan 2027, 16:13 IST
 **Why it is on the watchlist:** Score 7.5: 3M +43%, 6M +45%, fundamentals +2, news +1
 
-## Signal: **HOLD**
-Score +1.5 (technical -3, fundamental +3, news +1 x1.5, institutional/market +0)  Confidence: low (no AI analysis)
+## Signal: **BUY**
+Score +7.5 (technical +3, fundamental +2, news +1 x1.5, institutional/market +1)  Confidence: low (no AI analysis)
 
-**Price:** Rsnan  | 1M +nan% | 3M +nan% | 1Y +nan% | 3Y +nan%
-**Yearly returns:** {'year_-1_to_-0': nan, 'year_-2_to_-1': -6.6}  | Max drawdown 3Y -46% | RSI nan
-**Trend:** price below 200-DMA; 52W range Rs3026-4710
+**Price:** Rs4415.8  | 1M +1.3% | 3M +37.5% | 1Y -2.6% | 3Y -11.4%
+**Yearly returns:** {'year_-1_to_-0': -2.6, 'year_-2_to_-1': -6.6}  | Max drawdown 3Y -46% | RSI 48
+**Trend:** price above 200-DMA; 52W range Rs3026-4710
 
 ## Institutional & market signals
 _Market:_ Nifty 25276 (3M +11.7%) | India VIX 13.4 | FII net last 5 sessions Rs6,469 cr, DII Rs10 cr
-**Relative strength vs Nifty (3M):** +nan pts
+**Relative strength vs Nifty (3M):** +25.7 pts
 **Ownership:** insiders 73.5%, institutions 13.6%
 **Promoter holding:** 73.51% (-0.07 pts since Dec 2025)
 - Filing (01-Jan-2027 08:09:21): Bagging/Receiving of orders/contracts - L&T Technology Services Limited ("LTTS") has secured a USD 68.62 million five-year agreement with a global enterprise software leader. Intimation in this regard
@@ -27,8 +27,7 @@ L&T Technology Services Limited operates as an engineering research and developm
 **Management:** Mr. Amit Pal Singh Chadha - CEO, MD & Whole Time Director; Mr. Rajeev Trilokinath Gupta - Chief Financial Officer & Executive Director; Mr. Prasad Vishnu Shanbhag - Company Secretary & Compliance Officer; Mr. Alind  Saxena - President of Strategic Initiatives & Growth Markets and Executive Director; Mr. Mritunjay Kumar Singh - Chief Operating Officer; Mr. Ashish  Khushu - Chief Technology Officer
 **Valuation:** PE 34.63644 | P/B 6.616303 | ROE 0.20207001 | D/E 7.863 | Analyst target 3984.5483
 
-## New headlines this run (2)
-- [general] [LTTS Deal: $68.6M Five-Year Contract, Client Unnamed - shattered.io](https://news.google.com/rss/articles/CBMilwFBVV95cUxPSHJsWjBsUnRlOWRsdjJUc1V2bDZzbUFmeVhfQVZyR3JYcWRUazBkeGhfd3QzeGw3azhnY1E0UnFhUmdoRlBSbFVOLUFoX3B0WElReGRubGtuZnZBWkg3OUdYaDFuamktVUhlZ2wwcnA3Y19POE9IXzB0dG5RVzJWQ0JoTjdFejljLWE5c2M3am1mcldnNzdj?oc=5) - shattered.io
-- [deals] [L&T Technology Services shares in focus as firm wins inks five-year agreement from a global player - Business Today](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNd3BQbzg0a2EtbnJWQUNRR2JJQnM0YXBySDBibVdQcVQ0SGYxMFhGNWVTcE1FSUVGa0dYV2ZwZW1rVE96UXc3TWItbWlvQmNhY0xzMnlMaTJlWEV1NktDWUpUaEtQbWwzTnNCNVh1NlZNUFl3VzNoS3p3OXFsdDBOLWxfSUdqdExfQnh5M0IzWWw2X0tqLURiMnNVci1uSjMxTVhtV2NZUVc0dXhXT0paWmE5ZHFaNHo2N29WZENOdC12VUpTZmgxNV8wa0R1eHJDaTc1bU8tMFV5ZUN6LTJxbElKdUtaVlg0WUlzYk8tOGJBX2JhcExB0gH8AUFVX3lxTE1MYXRGQ3BDaU9BMV9USHpOSThFNUgwV1VIZkZMajVRcWdNNEdyczBBRHRMMFg5WWxKN19ybmVXVWRZTEtfQWtrWjU3OVVEaHhaWm5hTndQMlNLNTBURXV3TnNvRVVoMXk3QUQ1R053eHd6RllFVzRZeU01U2NDR29yNmp5MEw1anFodWpYa1p0T1EwQ0JkbWI4VzJPLU92djY2ZE1iQlZLMkI2UF9vREtReHQ4NXdBejFxdkRSekRaSDcwLVFaR3pBODctV2FDLVpzV1NjSkhqSGFxRWR2SGd2S1RVYlJ0eGlGSHZuVi1ZNUEzWVZyeDMtVWd4OA?oc=5) - Business Today
+## New headlines this run (1)
+- [management_regulatory] [Nifty IT Today: Close, Stocks & Performance - Univest](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sNTY1TWY0Snoxbl9PWll6Yk9zTWpEdWhBYUNTMndtQUpsd1RSMENpSDYzRkJrX1ZneHJ4OXYwUDNtdDI3ZVJZVmpDSmJ2eG5XNEpkYnpZX0otLWJMRXBuU2k3Slk0dzA?oc=5) - Univest
 
 _Automated research, not financial advice._
