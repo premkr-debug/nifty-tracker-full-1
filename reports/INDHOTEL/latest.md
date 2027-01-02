@@ -1,4 +1,4 @@
-# The Indian Hotels Company Limited (INDHOTEL) - 02 Jan 2027, 20:12 IST
+# The Indian Hotels Company Limited (INDHOTEL) - 02 Jan 2027, 21:59 IST
 **Why it is on the watchlist:** Score 6.9: 3M +30%, 6M +29%, fundamentals +3, news +0
 
 ## Signal: **BUY**
@@ -27,6 +27,9 @@ The Indian Hotels Company Limited, together with its subsidiaries, owns, operate
 **Management:** Mr. Puneet  Chhatwal - MD, CEO & Executive Director; Mr. Ankur  Dalwani - Executive VP & CFO; Mr. Rajendra  Misra - Executive VP & General Counsel; Ms. Melisa  Alva - Senior VP, Compliance Officer & Company Secretary; Ms. Deepika  Rao - Executive Vice President of Select Service Business & Corporate Communications; Mr. Prabhat S. Verma - Chief People Officer
 **Valuation:** PE 58.660656 | P/B 9.506715 | ROE 0.16541 | D/E 22.018 | Analyst target 905.5714
 
-## New headlines this run (0)
+## New headlines this run (3)
+- [management_regulatory] [Vivanta Opens New Hotel Near Visakhapatnam Airport - https://safariindia.com/](https://news.google.com/rss/articles/CBMiekFVX3lxTE5tWXFXdkVzVWtVSU5HVW9GWFJtV00tZFlhc2Z2bDVidG9fVEtwd29RS0RZQUVBY21qMXJZLU84UzJXQzlPajQ5ZGpWVjNCMFhaWUhIREJoNGVveTdMWFpMODljeEphZkY3aDZENUlYeXVJNzJFQ3RTYUVn?oc=5) - https://safariindia.com/
+- [management_regulatory] [Taj Puri Resort & Spa turns 2 and celebrates with coastal Christmas magic, festive experiences & community engagement - ODISHA RAY](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZ002alM0aTRuQ2QxY29IS3dneld2eG9vRmFnWUs3WWdKbXVfQlRlRGRCOWRqSkFTZUlaM2VFTDVJWTc1U3JqaDI3RFc3dVUwY2hQVVRhNzM0RnhseHNKcmFOc1VPWURSNDliYUVQcHc5Q3FxYU9hSTFjVXpPU1F5c2Y3R2o1ckt1T2djMlM5Q0dHSTN4SDUyckJ3b1NoSnFNY3VRcmxQRjlvOEpfcDBGWkRvcXpiTVVBMV91ZGFCVnlyV3ZkMzNuWGRPWDdrS0p1?oc=5) - ODISHA RAY
+- [management_regulatory] [Goa reports strong festive demand across hotels, weddings and dining - Travel Daily News Asia-Pacific](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUFQ5Z0x2Z21yeURxOW1oTjVVb1RUT2Nsa3V5YWZBSWt5eThxT0hYUjZMeGRtX2pseEx0Vzh5R2o3MXBGdm1FZVpyXzlSdnpTUjZoVERQQjB1ZjhRM1JQOU1vTUpaQXlFMmtKOXh6WHFuR3B5UThYQWhZS0J0TzNHNEJVV0FFRzg4SGtxQ3RCOW82LXBESlZ5c3BLV090czFi?oc=5) - Travel Daily News Asia-Pacific
 
 _Automated research, not financial advice._
