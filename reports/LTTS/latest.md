@@ -1,4 +1,4 @@
-# L&T Technology Services Limited (LTTS) - 02 Jan 2027, 16:13 IST
+# L&T Technology Services Limited (LTTS) - 02 Jan 2027, 20:12 IST
 **Why it is on the watchlist:** Score 7.5: 3M +43%, 6M +45%, fundamentals +2, news +1
 
 ## Signal: **BUY**
@@ -27,7 +27,6 @@ L&T Technology Services Limited operates as an engineering research and developm
 **Management:** Mr. Amit Pal Singh Chadha - CEO, MD & Whole Time Director; Mr. Rajeev Trilokinath Gupta - Chief Financial Officer & Executive Director; Mr. Prasad Vishnu Shanbhag - Company Secretary & Compliance Officer; Mr. Alind  Saxena - President of Strategic Initiatives & Growth Markets and Executive Director; Mr. Mritunjay Kumar Singh - Chief Operating Officer; Mr. Ashish  Khushu - Chief Technology Officer
 **Valuation:** PE 34.63644 | P/B 6.616303 | ROE 0.20207001 | D/E 7.863 | Analyst target 3984.5483
 
-## New headlines this run (1)
-- [management_regulatory] [Nifty IT Today: Close, Stocks & Performance - Univest](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sNTY1TWY0Snoxbl9PWll6Yk9zTWpEdWhBYUNTMndtQUpsd1RSMENpSDYzRkJrX1ZneHJ4OXYwUDNtdDI3ZVJZVmpDSmJ2eG5XNEpkYnpZX0otLWJMRXBuU2k3Slk0dzA?oc=5) - Univest
+## New headlines this run (0)
 
 _Automated research, not financial advice._
